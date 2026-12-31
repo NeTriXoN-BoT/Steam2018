@@ -284,8 +284,60 @@
 }
 
 .MSDmMwRUhl8- .YLKRbLP83xg- {
+    margin-bottom: 2px;
     padding-block: 0;
-    line-height: 21px;
+    line-height: 17px;
+}
+
+/* ---- The + of the narrow list: it stands still, the scrollbar begins below it ---- */
+
+.lg6-cwV02aQ- {
+    position: relative;
+}
+
+.lg6-cwV02aQ- ::-webkit-scrollbar-button:single-button:vertical:decrement {
+    height: 40px;
+    background-position: 5px 29px, 2px 22px;
+}
+
+.s18-plus {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    inset-inline-end: 0;
+    width: 19px;
+    height: 20px;
+    padding: 0;
+    color: #aaa8a8;
+    background:
+        linear-gradient(currentColor, currentColor) 7px 6px / 2px 8px no-repeat,
+        linear-gradient(currentColor, currentColor) 4px 9px / 8px 2px no-repeat;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-plus:is(:hover, :focus-visible) {
+    color: #f2f2f2;
+}
+
+.s18-extra .lg6-cwV02aQ- .-RwMs73Mz64- {
+    position: relative;
+}
+
+.s18-extra .lg6-cwV02aQ- .-RwMs73Mz64- > .UKRxXJKPRQ4- {
+    padding-inline-end: var(--s18-extra-width);
+}
+
+.s18-cells {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    display: grid;
+    grid-template-columns: var(--s18-extra-columns);
+    overflow: hidden;
+    color: inherit;
+    font: 400 11px/18px var(--s18-font);
+    white-space: nowrap;
 }
 
 /* ---- VIEW buttons (js/layout.js) ---- */

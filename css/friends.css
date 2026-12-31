@@ -57,12 +57,119 @@
     border-radius: 2px 2px 0 0;
 }
 
-.chatWindow .chatEntry {
+html.friendsui-container .chatWindow .chatEntry {
     padding-inline: 10px 6px;
 }
 
 .chatWindow .chatEntry form {
     margin-bottom: 0;
+}
+
+/* lines, light edges and capitals that were added later */
+.friendsui-container .titleBarContainer.ChatTabs,
+.friendsui-container .ChatTabsBackButton {
+    border: 0;
+    box-shadow: none;
+}
+
+.friendsui-container .friendListFooter {
+    box-shadow: none;
+}
+
+.friendsui-container .ChatRoomListGroupItem.ShowAllChannels .detailsView {
+    border-bottom: 0;
+}
+
+.friendsui-container .msg .gameInviteAccepted {
+    filter: none;
+}
+
+.friendsui-container .ConnectionTroubleContent .DialogButton {
+    text-transform: none;
+}
+
+/* ---- Cards in the chat: links, pictures, invitations ---- */
+
+.friendsui-container .msg :is(div.ChatMessageOpenGraph, div.SteamPublishedFile) {
+    margin-top: 0;
+}
+
+.friendsui-container .msg a.OpenGraphImgContainer {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+/* the frame belongs to the picture. The box around it is as wide as the chat today */
+.friendsui-container .chatImageContainer:has(> .BBCodeImageWrapper) {
+    min-height: 0;
+    margin-bottom: 16px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+}
+
+.friendsui-container .chatImageContainer > .BBCodeImageWrapper {
+    padding: 2px;
+    background: rgb(44, 48, 54);
+    box-shadow: 0 6px 14px 1px rgba(0, 0, 0, 0.39);
+}
+
+.friendsui-container .ChatMessageInvite .groupName {
+    line-height: normal;
+}
+
+.friendsui-container .ChatMessageInvite:not(.InviteLink, .Inviter, .GroupAlreadyJoined, .DirectInvite, .VoiceChannelInvite) .groupName {
+    margin-bottom: 10px;
+}
+
+.friendsui-container .ChatMessageInvite.InviteExpired {
+    box-shadow: none;
+}
+
+.friendsui-container .ChatMessageInvite:not(.Inviter) .inviteButton {
+    margin-top: 0;
+}
+
+/* ---- Group chat ---- */
+
+.friendsui-container .chatRoomGroupHeaderName {
+    font-weight: 100;
+}
+
+.friendsui-container .CompactFriendsList .friend .playerName {
+    font-size: 12px;
+}
+
+/* ---- The line to write in: "chatEntryControls", "chatSubmitButton", "EmbedButton" of 2018 ---- */
+
+.chatWindow .chatEntry .pvP8JT4e7EA- {
+    max-width: 720px;
+    padding-inline-end: 0;
+}
+
+.chatWindow .chatEntry .kzKCSSWaRZ4-.kzKCSSWaRZ4-,
+.chatWindow .chatEntry .kzKCSSWaRZ4-.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-) {
+    background: rgb(61, 66, 75);
+    border: 1px solid rgb(27, 28, 32);
+    border-radius: 0;
+}
+
+.chatWindow .chatEntry .kzKCSSWaRZ4-.kzKCSSWaRZ4-._4X5-n9MaD8g-,
+.chatWindow .chatEntry .kzKCSSWaRZ4-.kzKCSSWaRZ4-:is(.KRQYA30hbUE-, ._1zsmA-mI3cU-):not(:hover, :focus) {
+    background: rgb(44, 48, 54);
+}
+
+.chatWindow .chatEntry .kzKCSSWaRZ4- .SVGIcon_Submit path {
+    fill: rgb(133, 146, 165);
+}
+
+.chatWindow .chatEntry .kzKCSSWaRZ4-:not(._4X5-n9MaD8g-):hover .SVGIcon_Submit path {
+    fill: rgb(255, 255, 255);
+    stroke: rgb(255, 255, 255);
+}
+
+.chatWindow .chatEntry .kzKCSSWaRZ4-:is(.KRQYA30hbUE-, ._1zsmA-mI3cU-):not(:hover, :focus) svg {
+    color: rgb(132, 146, 164);
 }
 
 /* ---- Windows such as "Create a new chat" ---- */

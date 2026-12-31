@@ -7,9 +7,9 @@ What Steam has added since then stays in place and works. It is drawn in the old
 
 ## What it covers
 
-- **Library**: narrow game list, Play box, achievements, DLC table, links and categories. VIEW buttons for details, list and grid
-- **Downloads, settings, game properties, login, dialogs, menus**: laid out as they were then
-- **Friends and chat** as of June 2018
+- **Library**: narrow game list, Play box, achievements, DLC table, links and categories. VIEW buttons for details, list and grid. The small + adds columns such as last played, play time or size on disk, in the narrow list as well
+- **Downloads, settings, game properties, screenshots, backups, login, dialogs, menus**: laid out as they were then
+- **Friends and chat** as of June 2018, with links, pictures, invitations and group chats
 - **Shop and community**: the narrow pages with the blue menu bar, dark menus and a matching search list
 - **In-game overlay** (Shift+Tab): the old start screen with clock, play times and boxes, words at the bottom, the old web browser window
 - **Big Picture**: dark blue and teal, with the old start page of big tiles, usable with a controller
@@ -35,7 +35,7 @@ What Steam has added since then stays in place and works. It is drawn in the old
 - Works with every interface scaling and window size. The few words of its own are there in 30 languages, in the wording of the old client.
 - If Steam changes a part the theme builds by itself, such as the start screen of the overlay, today's version of that part is shown instead.
 - The menus and the search list of the shop are dark. In 2018 they were light, which dazzles with everything the shop puts there today.
-- Made and tested on Windows. Nothing in it depends on Windows, but it has not been tried on Linux yet.
+- Made and tested on Windows. Nothing in it depends on Windows, and without Arial it uses Liberation Sans or Steam's own font, but it has not been tried on Linux yet.
 - The theme sends nothing anywhere. It asks Steam only for what Steam shows itself.
 
 ## Plugins

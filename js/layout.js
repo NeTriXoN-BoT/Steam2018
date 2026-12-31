@@ -8,6 +8,8 @@
 (() => {
     if (window.__s18Layout) return;
     const ROW = 18;
+    const HEAD = 20;        // a group's heading, 19px of it are filled
+    const TOP = 2;          // air above the first line
     const GROUP_GAP = 10;   // air above every group but the first
     const steam = window.opener || window;
     const root = document.documentElement;
@@ -167,9 +169,9 @@
         const rows = list.visibleRows;
         const plain = rows.length > 1 && rows[0].bIsCollection && rows.filter(r => r.bIsCollection).length === 1;
         const height = ({ index }) => {
-            if (index === 0) return root.classList.contains("s18-plain") ? 1 : ROW;
+            if (index === 0) return root.classList.contains("s18-plain") ? TOP : TOP + HEAD;
             const row = list.visibleRows[index];
-            return row && row.bIsCollection ? ROW + GROUP_GAP : ROW;
+            return row && row.bIsCollection ? HEAD + GROUP_GAP : ROW;
         };
         if (table.__s18Rows !== ROW) {
             const draw = Object.getPrototypeOf(table).render;
@@ -327,6 +329,98 @@
         size: [() => word("size", "#Library_SortBySizeOnDisk", "Size on disk"), a => size(a.size_on_disk), a => -(a.size_on_disk || 0), 13]
     };
 
+    function chooseColumns(box, button, isOn, toggle) {
+        const open = box.querySelector(":scope > .s18-menu");
+        if (open) return open.remove();
+        const list = make("div", "s18-menu", box);
+        for (const id of Object.keys(COLUMNS).slice(1)) {
+            const entry = make("button", isOn(id) ? "on" : "", list);
+            entry.textContent = COLUMNS[id][0]();
+            entry.addEventListener("click", () => { list.remove(); toggle(id); });
+        }
+        const away = e => {
+            if (list.contains(e.target) || button.contains(e.target)) return;
+            list.remove();
+            document.removeEventListener("pointerdown", away, true);
+        };
+        document.addEventListener("pointerdown", away, true);
+    }
+
+    // ---- the narrow list has the + as well. It stands still above the scrollbar, and its columns stand behind the names ----
+
+    const NAME_ROOM = 96;   // so much stays for the names, columns that do not fit wait until the list is wider
+    const measured = {};
+    let extra = null;
+
+    function appOf(row) {
+        const key = Object.keys(row).find(k => k.startsWith("__reactFiber$"));
+        for (let f = key && row[key], i = 0; f && i < 16; f = f.return, i++) {
+            const item = f.memoizedProps && f.memoizedProps.item;
+            if (item && item.appid && item.display_name) return item;
+        }
+        return null;
+    }
+
+    // as wide as the longest text of any game
+    function widthOf(id) {
+        const all = steam.collectionStore.allGamesCollection.allApps || [], known = measured[id];
+        if (known && known.games === all.length && Date.now() - known.at < 60000) return known.width;
+        const pen = (measured.pen ||= document.createElement("canvas").getContext("2d"));
+        pen.font = `11px ${getComputedStyle(root).getPropertyValue("--s18-font") || "Arial"}`;
+        let width = 0;
+        for (const value of new Set(all.map(a => String(COLUMNS[id][1](a))))) width = Math.max(width, pen.measureText(value).width);
+        measured[id] = { games: all.length, at: Date.now(), width: Math.ceil(width) + 1 };
+        return measured[id].width;
+    }
+
+    function narrowColumns() {
+        const list = document.querySelector(".lg6-cwV02aQ-");
+        if (!list) return;
+        if (!extra) try { extra = JSON.parse(recall("s18-extra", "[]")).filter(id => id !== "name" && COLUMNS[id]); } catch { extra = []; }
+        if (!list.querySelector(":scope > .s18-plus")) {
+            const plus = make("button", "s18-plus", list);
+            plus.setAttribute("aria-label", word("view", "#Menu_View", "View"));
+            plus.addEventListener("click", e => {
+                e.stopPropagation();
+                chooseColumns(list, plus, id => extra.includes(id), id => {
+                    extra = Object.keys(COLUMNS).filter(c => (c === id) !== extra.includes(c));
+                    keep("s18-extra", JSON.stringify(extra));
+                    narrowColumns();
+                });
+            });
+        }
+        let room = list.clientWidth - 23 - NAME_ROOM;
+        const fit = [];
+        for (const id of extra) {
+            const width = widthOf(id) + 10;
+            if (width > room) break;
+            room -= width;
+            fit.push([id, width]);
+        }
+        root.classList.toggle("s18-extra", fit.length > 0);
+        list.style.setProperty("--s18-extra-columns", fit.map(f => f[1] + "px").join(" "));
+        list.style.setProperty("--s18-extra-width", fit.reduce((sum, f) => sum + f[1], 0) + "px");
+        for (const row of list.querySelectorAll(".-RwMs73Mz64-")) {
+            const old = row.querySelector(":scope > .s18-cells"), app = fit.length ? appOf(row) : null;
+            if (!app) { old?.remove(); continue; }
+            const values = fit.map(f => String(COLUMNS[f[0]][1](app))), now = values.join("\n");
+            if (old && old.dataset.is === now) continue;
+            const cells = old || make("span", "s18-cells", row);
+            cells.dataset.is = now;
+            cells.replaceChildren(...values.map((value, i) => {
+                const cell = make("span");
+                cell.textContent = value;
+                cell.title = COLUMNS[fit[i][0]][0]();
+                return cell;
+            }));
+        }
+    }
+    // the edge of the list was moved, or the window
+    if (window.__s18Widen) { document.removeEventListener("pointerup", window.__s18Widen, true); removeEventListener("resize", window.__s18Widen); }
+    window.__s18Widen = () => setTimeout(narrowColumns, 60);
+    document.addEventListener("pointerup", window.__s18Widen, true);
+    addEventListener("resize", window.__s18Widen);
+
     function openList() {
         const box = openPanel("list", "s18-list");
         if (!box) return;
@@ -361,6 +455,7 @@
             least.name = Math.max(least.name, 120);
             spread();
             const choose = make("button", "s18-list-choose", head);
+            choose.setAttribute("aria-label", word("view", "#Menu_View", "View"));
             choose.addEventListener("click", e => { e.stopPropagation(); chooser(choose); });
         }
 
@@ -387,30 +482,14 @@
         }
 
         // the + at the right end: which columns are shown
-        function chooser(button) {
-            const open = box.querySelector(".s18-menu");
-            if (open) return open.remove();
-            const list = make("div", "s18-menu", box);
-            for (const id of Object.keys(COLUMNS).slice(1)) {
-                const entry = make("button", hidden.includes(id) ? "" : "on", list);
-                entry.textContent = COLUMNS[id][0]();
-                entry.addEventListener("click", () => {
-                    hidden = hidden.includes(id) ? hidden.filter(h => h !== id) : [...hidden, id];
-                    keep("s18-hidden", JSON.stringify(hidden));
-                    if (hidden.includes(state.sort)) { state.sort = "name"; state.down = true; }
-                    list.remove();
-                    headings();
-                    fill();
-                    box.focus({ preventScroll: true });
-                });
-            }
-            const away = e => {
-                if (list.contains(e.target) || button.contains(e.target)) return;
-                list.remove();
-                document.removeEventListener("pointerdown", away, true);
-            };
-            document.addEventListener("pointerdown", away, true);
-        }
+        const chooser = button => chooseColumns(box, button, id => !hidden.includes(id), id => {
+            hidden = hidden.includes(id) ? hidden.filter(h => h !== id) : [...hidden, id];
+            keep("s18-hidden", JSON.stringify(hidden));
+            if (hidden.includes(state.sort)) { state.sort = "name"; state.down = true; }
+            headings();
+            fill();
+            box.focus({ preventScroll: true });
+        });
 
         function heading(group) {
             const line = make("div", "s18-list-group" + (group.shut ? " shut" : ""));
@@ -851,6 +930,7 @@
         }
         searchLabel();
         tightenRows(gameList());
+        try { narrowColumns(); } catch (e) { console.warn("Steam 2018:", e); }
         follow();
         watchNews();
         picture();

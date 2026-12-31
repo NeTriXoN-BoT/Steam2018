@@ -477,7 +477,7 @@
 :is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(> .VG45c-H2PHw- .afIqIzaVohw-):not(:has(.ax09xz49Grs-)) > .VG45c-H2PHw- {
     flex: none;
     align-self: flex-start;
-    padding-top: 1px;
+    padding-top: 0;
 }
 
 /* ---- Groups: a thin line that fades out, then the name ---- */
@@ -2465,10 +2465,24 @@
     --s18-lift: 56px;
 }
 
-._4mFaLvKZA4g-,
+._4mFaLvKZA4g-._4mFaLvKZA4g-,
 .-dCPFzqi5TY-.xI3gQjrwuDA-,
-.Bu1Bm5LcsfQ- {
+.Bu1Bm5LcsfQ-.Bu1Bm5LcsfQ- {
     background: var(--s18-dialog);
+}
+
+.ModalDialogPopup .ASeGpOxEMuk-.DialogContent {
+    padding: 0;
+    background: var(--s18-dialog);
+}
+
+.ModalDialogPopup .ASeGpOxEMuk-.DialogContent > .DialogContent_InnerWidth {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
 }
 
 ._4mFaLvKZA4g- .rsRuk1J11Tk-.rsRuk1J11Tk- {
@@ -2509,6 +2523,36 @@
 ._4mFaLvKZA4g- .rsRuk1J11Tk- ._0pNUsQOnsQ4-._0pNUsQOnsQ4-:first-child {
     flex: 0 1 auto;
     min-width: 0;
+}
+
+/* the search box of the list view */
+._4mFaLvKZA4g- .rsRuk1J11Tk- .VaFyiTEL6FQ-.VaFyiTEL6FQ- {
+    box-sizing: border-box;
+    flex: 0 1 auto;
+    gap: 5px;
+    width: 230px;
+    min-width: 60px;
+    height: 24px;
+    padding: 0 6px;
+    background: var(--s18-almost-black);
+    border: 1px solid var(--s18-border-disabled);
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.VaFyiTEL6FQ-.VaFyiTEL6FQ- > svg {
+    flex: none;
+    width: 12px;
+    height: 12px;
+    color: var(--s18-icon-colour);
+}
+
+.VaFyiTEL6FQ-.VaFyiTEL6FQ- > input {
+    min-width: 0;
+    height: 20px;
+    padding: 0;
+    color: var(--s18-text);
+    font: 400 11px/20px var(--s18-font);
 }
 
 /* buttons of this window and of the list of games */
@@ -2636,6 +2680,56 @@
     background: var(--s18-button-hover);
 }
 
+/* the question before pictures are deleted: a small message box, the buttons at the right end */
+._9IDsFDeACa0-._9IDsFDeACa0- {
+    background: var(--s18-dialog);
+    border: 1px solid var(--s18-divider);
+    border-radius: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+._9IDsFDeACa0- .sziWSva-HHs-.sziWSva-HHs- {
+    display: none;
+}
+
+._9IDsFDeACa0- .FKQa--duP9w-.FKQa--duP9w- {
+    padding: 12px 14px;
+}
+
+._9IDsFDeACa0- .rV85V2Yv93c-.rV85V2Yv93c- {
+    margin: 0 0 10px;
+    color: var(--s18-text-hover);
+    font: 400 13px/17px var(--s18-font);
+}
+
+._9IDsFDeACa0- :is(.ELL-aMGmpMg-, .SH8kWSMw-ms-) {
+    margin: 0 0 6px;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+._9IDsFDeACa0- :is(.uEY2dfdFtyw-, ._9zgBqiLrUzo-) {
+    color: rgb(215, 90, 90);
+}
+
+._9IDsFDeACa0- .Yxvs81K0J3I-.Yxvs81K0J3I- {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    margin: 14px 0 0;
+}
+
+._9IDsFDeACa0- .Yxvs81K0J3I- > .DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I- {
+    flex: none;
+    min-width: 92px;
+    max-width: 100%;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+}
+
+._9IDsFDeACa0- .Yxvs81K0J3I- > .DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-:hover {
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
 /* the pictures */
 .eUcR1aVoP0g-.eUcR1aVoP0g- {
     flex: none;
@@ -2733,7 +2827,7 @@
     backdrop-filter: none;
 }
 
-:is(.r1-tQ07YuwY-, .z-K9JZnpdAc-) {
+:is(.r1-tQ07YuwY-.r1-tQ07YuwY-, .z-K9JZnpdAc-.z-K9JZnpdAc-) {
     color: var(--s18-label);
     font: 400 12px/16px var(--s18-font);
 }
@@ -2792,7 +2886,7 @@
     height: 16px;
 }
 
-.vL1p-jKV8Zg- .Ph-K5Jq4-Us- {
+.vL1p-jKV8Zg-.vL1p-jKV8Zg- .Ph-K5Jq4-Us-.Ph-K5Jq4-Us- {
     color: var(--s18-text-hover);
     font: 400 11px/16px var(--s18-font);
 }

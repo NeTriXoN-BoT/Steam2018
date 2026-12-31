@@ -40,8 +40,9 @@
 }
 
 .PROq4LY5wsU- .PIL45o0G4NE- {
-    margin: 0 -2px;
+    margin: 0;
     padding: 0;
+    border-inline-width: 0;
     border-radius: 0;
     transition: none;
 }
@@ -53,6 +54,12 @@
     margin: 0;
     padding: 0 8px;
     background: linear-gradient(90deg, var(--s18-border-disabled), transparent);
+}
+
+/* without a size of its own the line is measured with Steam's larger letters and the text sinks */
+.jJwiIDfMuJE- > .eCWb5Fu1Hbw- {
+    height: 22px;
+    font: 400 11px/22px var(--s18-font);
 }
 
 .jJwiIDfMuJE- :is(.E-VA5n4h1iQ-, ._5WsGYqGq2Qk-) {

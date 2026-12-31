@@ -1,7 +1,8 @@
 /* Colours and sizes of the 2017-2019 client. Names follow the old style file. */
 :root {
-    /* Liberation Sans has the same letter widths and stands in for Arial on Linux */
-    --s18-font: Arial, "Liberation Sans", Helvetica, "Noto Sans", sans-serif;
+    /* Liberation Sans and Arimo have the same letter widths and stand in for Arial on Linux.
+       Steam brings Motiva Sans along, so it is always there */
+    --s18-font: Arial, "Liberation Sans", Arimo, Helvetica, "Motiva Sans", "Noto Sans", sans-serif;
 
     /* text */
     --s18-text: rgb(200, 208, 220);
