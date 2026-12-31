@@ -1,0 +1,1449 @@
+/* Exact sizes and positions of the main window, measured in a picture of the June 2018 client on Windows at 100 %.
+   Loaded last. Everything about size and place of the main window belongs here. */
+
+:root {
+    --s18-frame-left: 11px;
+    --s18-frame-right: 9px;
+    --s18-gap: 7px;              /* between the list and the page */
+    --s18-bar-height: 26px;
+    --s18-footer-height: 62.2px;
+    --s18-line: rgb(112, 120, 136);
+}
+
+/* ==== Frame around list and pages ==== */
+
+.XE0-5ReyAJc- {
+    padding-inline: var(--s18-frame-left) var(--s18-frame-right);
+}
+
+/* ==== Menus and tabs ==== */
+
+.VDQJuFEEWG0- {
+    gap: 0;
+    padding-left: 3.5px;
+}
+
+.ytSNyYnMij4- {
+    padding: 4px 7px 0;
+    line-height: 16px;
+}
+
+.oLRWSnXHl10- .wea-05Lcymo- {
+    margin-top: 0;
+}
+
+.AvYYV-KXj-0- {
+    height: 41px;
+    min-height: 41px;
+    box-sizing: border-box;
+    padding: 3.8px 0 0;
+}
+
+._9i6wly5eFP8- {
+    padding: 0 9.6px;
+}
+
+._9i6wly5eFP8-:first-of-type,
+._9i6wly5eFP8-:first-child {
+    padding-left: 9.6px;
+}
+
+._9i6wly5eFP8- ._7Ncqx72nJZs- {
+    line-height: 37.2px;
+}
+
+/* ==== Search bar and VIEW bar ==== */
+
+.HlxcAb-IEBU-.Bxv-rzq11qA- ._1vRnipgcEJM- {
+    height: 0;
+    min-height: 0;
+}
+
+.jMO7czlJARs- {
+    margin: 0 0 5px;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase {
+    padding-inline-start: 23px;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper,
+.jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper:focus-within {
+    background-position: 4px center;
+}
+
+.O6-bj2KvXcU- {
+    width: var(--s18-gap);
+    min-width: var(--s18-gap);
+}
+
+.OMX-rn-oGME- {
+    inset-inline-start: calc(100% + var(--s18-gap));
+    width: calc(100vw - 100% - var(--s18-gap) - var(--s18-frame-left) - var(--s18-frame-right) - 1.2px);
+    padding: 0 4px;
+}
+
+/* ==== Game list ==== */
+
+.-RwMs73Mz64- {
+    font-size: 12px;
+}
+
+.-RwMs73Mz64- .UKRxXJKPRQ4- {
+    height: 18px;
+    line-height: 18px;
+}
+
+/* group headers: 18px, 10px of air above every group but the first */
+.jsz9DAW75D8- [role="gridcell"]:has(> .MSDmMwRUhl8-) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: end;
+}
+
+.MSDmMwRUhl8- {
+    height: 18px;
+    margin: 0;
+    border: 0;
+    align-items: center;
+}
+
+.MSDmMwRUhl8- .FaUYZVAae0c- {
+    flex: 0 0 24px;
+    height: 18px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    color: var(--s18-label);
+}
+
+.MSDmMwRUhl8- .FaUYZVAae0c-:hover {
+    color: #fff;
+}
+
+.MSDmMwRUhl8- .FaUYZVAae0c- .SVGIcon_PlusCircle {
+    display: none;
+}
+
+/* Keep Steam's click target and collapsed state, draw the flat minus or plus. */
+.MSDmMwRUhl8- .FaUYZVAae0c-::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin-inline-start: 2px;
+    background: linear-gradient(currentColor, currentColor) center / 9px 1.5px no-repeat;
+}
+
+.MSDmMwRUhl8- .FaUYZVAae0c-.B2AQ1VG-f9Y-::before {
+    background:
+        linear-gradient(currentColor, currentColor) center / 1.5px 9px no-repeat,
+        linear-gradient(currentColor, currentColor) center / 9px 1.5px no-repeat;
+}
+
+.MSDmMwRUhl8- .YLKRbLP83xg- {
+    align-items: center;
+    padding-inline: 0 4px;
+}
+
+.MSDmMwRUhl8- ._4QGmbBWRPhs-,
+.MSDmMwRUhl8- .ESzo3D8iDho- {
+    height: 18px;
+    font: 400 11px/18px var(--s18-font);
+    letter-spacing: normal;
+}
+
+.MSDmMwRUhl8- .ESzo3D8iDho- {
+    margin: 0 4px;
+    color: var(--s18-label);
+    visibility: hidden;
+}
+
+.MSDmMwRUhl8-:is(:hover, :focus-within) .ESzo3D8iDho- {
+    visibility: visible;
+}
+
+/* ==== Game page: title box and Play box ==== */
+
+.e7kJUePEtDg- {
+    grid-template-columns: minmax(0, 983px) 150px;
+    column-gap: 21px;
+    justify-content: start;
+}
+
+.e7kJUePEtDg- > .Aq5NYlWgszU- {
+    margin: 0 0 48px 2px;
+    max-width: min(100% - 2px, 1140px);
+}
+
+.Aq5NYlWgszU- .gQL2XzFZqMo- {
+    height: 50px;
+    padding: 0 10px;
+}
+
+.Aq5NYlWgszU- .NSmu54j2n44- {
+    align-items: flex-start;
+    height: 50px;
+}
+
+.Aq5NYlWgszU- ._1U-YrJoaZK4- {
+    height: 24px;
+    margin-top: 10.4px;
+    margin-inline-end: 0;
+}
+
+.-hiWGIFEsJs-,
+.-hiWGIFEsJs-._9gONNZuvStI-,
+.-hiWGIFEsJs-.xOVid-mQ-To- {
+    min-width: 0 !important;
+    height: 24px;
+}
+
+.KdVXoRuMVqo- {
+    height: 24px;
+    padding: 0 8px 0 8.6px;
+}
+
+.KdVXoRuMVqo- > svg {
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    margin-inline-end: 7px;
+    padding: 0;
+    color: #fff;
+}
+
+.ylRSLFomuFU- > .KdVXoRuMVqo- > svg {
+    display: none;
+}
+
+.KdVXoRuMVqo- .YlC8r-Sh-6g- {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    line-height: 24px;
+}
+
+/* white triangle for everything that starts a game; "Install", "Update" and so on keep their own sign */
+.ylRSLFomuFU- > .KdVXoRuMVqo- .YlC8r-Sh-6g-::before {
+    content: "";
+    margin-inline-end: 9.8px;
+    border: solid transparent;
+    border-width: 6px 0 6px 10px;
+    border-inline-start-color: #fff;
+}
+
+.HAmKIz4fv-I- {
+    width: 19px;
+    height: 24px;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- {
+    max-height: none;
+    min-width: 0;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- .Uk-wRb-fCww- {
+    min-width: 0;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- {
+    grid-auto-rows: 16px;
+    column-gap: 8px;
+    align-self: flex-start;
+    min-height: 32px;
+    margin-block-start: 7.5px;
+    margin-inline-start: 10px;
+    grid-template-columns: none;
+    grid-template-rows: repeat(2, 16px);
+    grid-auto-flow: column;
+    justify-content: start;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > *,
+.Aq5NYlWgszU- .DX26wbzR1iU- .pcJlQbCSw0s-,
+.Aq5NYlWgszU- .DX26wbzR1iU- .gQw-04bIsx0- {
+    height: 16px;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- .uTs6uvkNsJc- {
+    font-size: 11px !important;
+    line-height: 16px;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- ._2a1N51LfkC0- {
+    font-size: 11px !important;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.Aq5NYlWgszU- .adOMewsWMfo- {
+    align-self: center;
+    margin-inline-start: 10px;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- {
+    height: 46px;
+    padding: 0 9.4px;
+}
+
+/* ==== Sections ==== */
+
+.e7kJUePEtDg- > .HXrEg6CEJKI- {
+    padding: 0 0 10px 2px;
+}
+
+/* requests such as "would you recommend this game" come last */
+.HXrEg6CEJKI- > .kfyQ13Ys17s- {
+    order: 3;
+    padding: 0;
+}
+
+.HXrEg6CEJKI- .pPDrGEY0Zu4- {
+    margin-bottom: 10px;
+    padding: 10.6px 10px 16px;
+}
+
+.JGvla4ojsWc-,
+.zt9a8XZk-Pw- > .dAbleiHmMlo- .JGvla4ojsWc-::before,
+.dK5e9X-GnA8- ._7Ul8rpgfZss-::before {
+    font-size: 15px;
+    line-height: 16px;
+}
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4- {
+    margin-top: 8px;
+}
+
+button.DialogButton.d3J8HVSgp8Y-,
+button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
+    min-height: 20px;
+    height: 20px;
+    padding: 0 6px !important;
+    font-size: 10px !important;
+    line-height: 20px !important;
+}
+
+/* ---- Achievements ---- */
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) {
+    margin-top: 0;
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- {
+    height: 69px;
+    margin: 15.4px 0 16px 2px;
+}
+
+.WDeStG3BNfE- .dc7pWlMQLmU-,
+.WDeStG3BNfE- .dc7pWlMQLmU- img {
+    width: 70px !important;
+    height: 70px !important;
+}
+
+.WDeStG3BNfE- ._5uKxIzwAE-U- {
+    padding: 0 0 0 4.6px;
+}
+
+.WDeStG3BNfE- ._5uKxIzwAE-U-::before {
+    font-size: 15px;
+    line-height: 17px;
+}
+
+.WDeStG3BNfE- .wbX1SNFc-dk- {
+    margin: 0;
+    padding: 0;
+    font-size: 13px !important;
+    font-weight: 400;
+    line-height: 16px;
+}
+
+.EbDIB4Z1fD4-:has(.WDeStG3BNfE-) > .z6sl2O9fNqw- .XBJQJ9hzHpI- {
+    top: 51px;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+._53OO-O0YPtI- {
+    width: calc(100% - 44px);
+    margin: 0;
+}
+
+._53OO-O0YPtI- ._3HgSSqEdwS4- .sa-yPhXDpWI- {
+    height: 18px;
+    padding: 2px;
+    border-color: var(--s18-line);
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ * {
+    margin-block: 0;
+}
+
+.EbDIB4Z1fD4- ._5Hx3QdjAWRs- .dc7pWlMQLmU-,
+.EbDIB4Z1fD4- ._5Hx3QdjAWRs- .dc7pWlMQLmU- img {
+    width: 44px !important;
+    height: 44px !important;
+}
+
+/* The last achievement tile shows the number of remaining icons. */
+.e7kJUePEtDg- ._5Hx3QdjAWRs- .oDEFTUumdv8- {
+    font-family: var(--s18-font);
+}
+
+/* ---- News ---- */
+
+/* Steam puts a featured story in a separate panel before the news heading. */
+.zt9a8XZk-Pw-.DZe7GzEXXpM-:has(.SpRtv0wS-7M-)::before {
+    content: var(--s18-t-news, "News");
+    display: block;
+    color: var(--s18-blue);
+    font: 700 15px/16px var(--s18-font);
+    text-transform: uppercase;
+}
+
+.riCKCQMfuLI- .gD19oc1L2Rg-.iu02kPaiRx4-.G-ZtQEPcmLk- {
+    background: none;
+}
+
+.r-tPXWVPjIQ-:has(+ .r-tPXWVPjIQ- > .zt9a8XZk-Pw-) > .DZe7GzEXXpM-:has(.SpRtv0wS-7M-) {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.r-tPXWVPjIQ-:has(> .DZe7GzEXXpM- .SpRtv0wS-7M-) + .r-tPXWVPjIQ- > .zt9a8XZk-Pw- {
+    padding-top: 0;
+}
+
+.r-tPXWVPjIQ-:has(> .DZe7GzEXXpM- .SpRtv0wS-7M-) + .r-tPXWVPjIQ- > .zt9a8XZk-Pw- > .dAbleiHmMlo- {
+    display: none;
+}
+
+.r-tPXWVPjIQ-:has(> .DZe7GzEXXpM- .SpRtv0wS-7M-) + .r-tPXWVPjIQ- > .zt9a8XZk-Pw- > .EbDIB4Z1fD4- {
+    margin-top: 0;
+}
+
+.BGEtRLmyj4E-:has([data-s18-date]) > h4 {
+    display: none !important;
+}
+
+.riCKCQMfuLI- ._6-wHo76az40- {
+    font-size: 15px;
+    line-height: 18px;
+}
+
+.riCKCQMfuLI- ._6-wHo76az40-::after {
+    font-size: 11px;
+    line-height: 16px;
+}
+
+.riCKCQMfuLI- .wbXOK7LMIF8- {
+    max-width: 800px;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.riCKCQMfuLI- .SpRtv0wS-7M- {
+    padding-bottom: 28px;
+}
+
+/* ---- Links ---- */
+
+.dK5e9X-GnA8- {
+    padding: 10px 0;
+}
+
+.dK5e9X-GnA8- ._7Ul8rpgfZss-::before {
+    margin-bottom: 2px;
+}
+
+.dK5e9X-GnA8- ._7f4Zwi0wQiQ- {
+    gap: 0;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo-,
+.dK5e9X-GnA8- .uvXRQ054wNo- ._3SZtknmYAk4- {
+    height: 19px;
+    line-height: 19px;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo- .ZoCZEWLduxk- {
+    font-size: 12px;
+}
+
+/* ==== Bottom bar ==== */
+
+._--1xTZwIX4E- {
+    position: relative;
+    padding: 0 24.2px 0 15.2px;
+}
+
+.HlivdmRReCw- {
+    gap: 7px;
+    padding: 0;
+}
+
+.HlivdmRReCw- .XdrecRFvT7Y- {
+    line-height: 16px;
+    translate: 0 -0.4px;
+}
+
+.kQa4r1iuV-g- {
+    padding: 0;
+}
+
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::before,
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::after {
+    font-size: 11px;
+    line-height: 13.4px;
+}
+
+.h6ztqgqtW-M- {
+    gap: 8px;
+    padding: 0;
+    margin-inline-start: auto;
+}
+
+.h6ztqgqtW-M- .XdrecRFvT7Y-::before {
+    font-size: 11px;
+    line-height: 13px;
+    display: block;
+}
+
+.lTKivHuJlDM- ._3pKfin8hHyw-.g6Q-3IUe2mE-,
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc- {
+    box-sizing: border-box;
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+}
+
+/* ---- Fine placing ---- */
+
+._74kpZ34FrZw- .RcfQhG7l5pc- {
+    padding-top: 2px;
+}
+
+.EbDIB4Z1fD4- .H8XUB95CsZU- ._5Hx3QdjAWRs- {
+    margin: 6.6px 0 0 3.2px !important;
+    grid-auto-rows: 44px;
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ .DialogButton,
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ * > .DialogButton {
+    margin-top: 10px;
+}
+
+.HlivdmRReCw- .zxdpjCqJYFQ-,
+.h6ztqgqtW-M- .zxdpjCqJYFQ- {
+    translate: 0 -1.3px;
+}
+
+/* "+14" at the end of the locked ones: a button like the others */
+.H8XUB95CsZU- .LXuyTO7ejPo- {
+    box-sizing: border-box;
+    width: 44px !important;
+    height: 44px !important;
+    color: var(--s18-text2);
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet)) !important;
+    border: 0 !important;
+}
+
+.H8XUB95CsZU- .LXuyTO7ejPo- > span {
+    font: 400 15px var(--s18-font);
+}
+
+/* downloads in the middle of the window, whatever stands beside it */
+.sefPSwJDinI- {
+    position: absolute;
+    inset: 0;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.sefPSwJDinI- > * {
+    flex: none;
+    pointer-events: auto;
+}
+
+.h6ztqgqtW-M- .XdrecRFvT7Y- {
+    line-height: 13px;
+}
+
+/* playing times of the HLTB plugin in the same panel look */
+.hltb-info {
+    background: var(--s18-panel) !important;
+}
+
+.hltb-info .hltb-gametime {
+    color: var(--s18-text) !important;
+    font: 400 13px var(--s18-font) !important;
+}
+
+.hltb-info .hltb-label {
+    color: var(--s18-blue) !important;
+    font: 700 10px var(--s18-font) !important;
+}
+
+.hltb-info .hltb-details-btn {
+    color: var(--s18-text) !important;
+    font: 400 11px var(--s18-font) !important;
+}
+
+/* ==== Small windows: Steam's compact mode keeps the same sizes ==== */
+
+.e7kJUePEtDg- .HXrEg6CEJKI- .LcjeGTqjtIs-,
+.e7kJUePEtDg- .HXrEg6CEJKI- ._55I3oyLe33U- {
+    float: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.Aq5NYlWgszU- .KdVXoRuMVqo- .YlC8r-Sh-6g- {
+    font-size: 13px !important;
+    line-height: 24px !important;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- ._2a1N51LfkC0- {
+    line-height: 16px !important;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- input::placeholder {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ==== Play box: always two lines high, everything further goes beside them ==== */
+
+/* Each visible stat adds one label/value pair. Empty columns also create
+   gaps in CSS Grid, so there are no reserved columns for optional plugins. */
+
+.Aq5NYlWgszU- .DX26wbzR1iU-:not(:has(> :not(:empty, .YvbUiZ0gOVA-, .HKa8vVMXnTk-))) {
+    margin-inline-start: 0;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > * {
+    grid-row: auto !important;
+    grid-column: span 2 !important;
+    order: 1;
+    margin-inline: 0 !important;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > .lMK7gi3by4c- {
+    order: -2;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > .tool-tip-source {
+    order: -1;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > .lMK7gi3by4c- ~ .lMK7gi3by4c- {
+    order: 2;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > .lMK7gi3by4c- ~ .lMK7gi3by4c- .uTs6uvkNsJc-,
+.Aq5NYlWgszU- .DX26wbzR1iU- > [data-size-on-disk-root] .uTs6uvkNsJc- {
+    padding-inline-start: 12px;
+}
+
+/* INSTALL, UPDATE, PAUSE and so on: an arrow down to a line instead of the triangle */
+.-hiWGIFEsJs-:not(.ylRSLFomuFU-) .KdVXoRuMVqo- .YlC8r-Sh-6g-::before {
+    width: 11px;
+    height: 12px;
+    background: #fff;
+    border: 0;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='12'%3E%3Cpath d='M4 0h3v4h3L5.5 8.6 1 4h3zM0 10h11v2H0z'/%3E%3C/svg%3E") center no-repeat;
+}
+
+/* ==== No achievement yet: count and bar first, then the locked ones ==== */
+
+.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) > ._7Ul8rpgfZss- > * {
+    order: 3;
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- {
+    order: 1;
+}
+
+.EbDIB4Z1fD4-:not(:has(.WDeStG3BNfE-)) > .z6sl2O9fNqw- {
+    margin: 10px 0 0;
+}
+
+.EbDIB4Z1fD4-:not(:has(.WDeStG3BNfE-)) > .z6sl2O9fNqw- .XBJQJ9hzHpI- {
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.EbDIB4Z1fD4-:not(:has(.WDeStG3BNfE-)) .DialogButton {
+    margin-top: 10px !important;
+}
+
+/* the same space below the bar as in games with unlocked ones */
+.EbDIB4Z1fD4- .H8XUB95CsZU-:not(.W-ZPULm0AOI-) {
+    padding-top: 8px;
+}
+
+.EbDIB4Z1fD4- .mMpcOlH36Rc- {
+    color: var(--s18-text);
+}
+
+/* with exactly two unlocked Steam shows both this way; there was only one "Most Recent" */
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ .WDeStG3BNfE- {
+    display: none;
+}
+
+/* ==== Upper part of the window ==== */
+
+/* the plain gradient of the window, darker in the left half, a faint shimmer at the very top */
+.sVA9AvgOey4- {
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(rgb(25, 32, 46), rgb(42, 46, 51) 175px) rgb(42, 46, 51);
+}
+
+.sVA9AvgOey4-::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: 175px;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 210px 34px at 270px 2px, rgba(40, 95, 95, 0.2), transparent),
+        radial-gradient(ellipse 260px 34px at 600px 2px, rgba(70, 55, 90, 0.18), transparent),
+        linear-gradient(rgba(33, 32, 34, 0.1), rgba(31, 31, 30, 0.4) 30px, rgba(31, 31, 30, 0.65) 68px, rgba(31, 31, 30, 0.6) 101px, rgba(36, 38, 40, 0));
+    -webkit-mask: linear-gradient(90deg, #000 800px, transparent 1080px);
+}
+
+/* a blue line along the top edge */
+.sVA9AvgOey4-::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0 0 auto;
+    height: 1px;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgb(34, 46, 70), rgb(27, 45, 64) 320px, rgb(25, 38, 54) 800px, rgb(21, 30, 45) 1400px, rgb(20, 26, 38));
+}
+
+/* menus: darker while another window is in front */
+.ytSNyYnMij4- {
+    color: rgb(75, 84, 102);
+}
+
+.WindowFocus .ytSNyYnMij4- {
+    color: rgb(109, 115, 126);
+}
+
+/* ---- Arrows: light when there is a way, dark when there is none ---- */
+
+.TeJUR2Ktcfk- > svg {
+    box-sizing: border-box;
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0 !important;
+    color: rgb(198, 198, 198);
+}
+
+.TeJUR2Ktcfk- > svg:first-child {
+    margin-inline: 12px 17px;
+}
+
+.TeJUR2Ktcfk- > svg:nth-child(2) {
+    margin-inline-end: 8px;
+}
+
+.TeJUR2Ktcfk- > svg:hover {
+    color: #fff;
+}
+
+.TeJUR2Ktcfk- > svg.bCgE577BMXA- {
+    color: rgb(70, 70, 70);
+}
+
+.TeJUR2Ktcfk- > svg > path {
+    d: path("M8.4 .8 15 7.8 8.4 14.8M.5 7.8h14");
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.3px;
+    stroke-linecap: round;
+}
+
+/* ---- Right: news, mail, account, full screen, window buttons ---- */
+
+.lTKivHuJlDM- {
+    align-items: flex-start;
+    height: 33px;
+    margin: 0 15px 0 0;
+    padding-top: 9px;
+}
+
+.lTKivHuJlDM- ._3pKfin8hHyw-.g6Q-3IUe2mE-,
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc- {
+    position: relative;
+    height: 24px;
+    background-color: rgb(26, 43, 60) !important;
+}
+
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc- {
+    min-width: 30px;
+    width: 30px;
+}
+
+.lTKivHuJlDM- .g6Q-3IUe2mE- svg,
+.lTKivHuJlDM- .NrXJnE7n0oc- svg,
+.lTKivHuJlDM- ._-7-qiduVay0- svg {
+    display: none;
+}
+
+.lTKivHuJlDM- .g6Q-3IUe2mE-::before,
+.lTKivHuJlDM- .NrXJnE7n0oc-::before,
+.lTKivHuJlDM- ._-7-qiduVay0-::before {
+    content: "";
+    display: block;
+    background: rgb(168, 172, 179);
+    -webkit-mask: var(--s18-icon) center no-repeat;
+}
+
+.lTKivHuJlDM- .g6Q-3IUe2mE-::before {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='9'%3E%3Cpath d='M11 0v8.4L4 6.6V8.6L2.2 8V6.2L0 5.6V3.4z'/%3E%3C/svg%3E");
+    width: 11px;
+    height: 9px;
+}
+
+.lTKivHuJlDM- .NrXJnE7n0oc-::before {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath opacity='.6' d='M5 0h1l4.6 4.4L5.5 8 .4 4.4z'/%3E%3Cpath d='M0 5l4.6 3.4h1.8L11 5v5.2L7.6 7.9l-.6.5L10.2 11H.8L4 8.4l-.6-.5L0 10.2z'/%3E%3C/svg%3E");
+    width: 11px;
+    height: 11px;
+}
+
+/* 8px from the left and 5px from the top of its box, not in the middle */
+.lTKivHuJlDM- .NrXJnE7n0oc-::before {
+    translate: -1.5px -1.5px;
+}
+
+.lTKivHuJlDM- .g6Q-3IUe2mE-:hover::before,
+.lTKivHuJlDM- .NrXJnE7n0oc-:hover::before,
+.lTKivHuJlDM- ._-7-qiduVay0-:hover::before {
+    background: #fff;
+}
+
+/* full screen: a light screen with two arrows */
+.lTKivHuJlDM- ._-7-qiduVay0- {
+    box-sizing: border-box;
+    min-width: 0;
+    width: 18px;
+    height: 24px;
+    margin: 0 0 0 7px;
+    padding: 6px 0;
+}
+
+.lTKivHuJlDM- ._-7-qiduVay0-::before {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12'%3E%3Cpath fill-rule='evenodd' d='M0 0h18v12H0zM10.9 2H16v5.4l-1.5-2-4 3.7-.8-.9 3.9-3.8zM7.1 10H2V4.6l1.5 2 4-3.7.8.9L4.4 7.6z'/%3E%3C/svg%3E");
+    width: 18px;
+    height: 12px;
+    background: var(--s18-icon-colour);
+}
+
+/* account: picture with the status line, name and arrow in one dark blue box */
+.lTKivHuJlDM- .VqBHOVNze5M- {
+    height: 24px;
+    padding: 0;
+    padding-inline-end: 8px;
+    gap: 0;
+    font-size: 11px;
+    line-height: 24px;
+    border-radius: 0;
+}
+
+/* the picture fills the box from edge to edge */
+.lTKivHuJlDM- .VqBHOVNze5M- .avatarHolder {
+    position: relative;
+    flex: none;
+    height: 24px;
+    transition: none;
+    transform: none;
+    width: 24px;
+    margin: 0;
+    margin-inline-end: 12px;
+    overflow: visible;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- .avatarStatus {
+    display: none;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M-:is(.online, .ingame):not(.offline, .invisible) .avatarHolder::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 100%;
+    top: 0;
+    width: 2px;
+    height: 24px;
+    background: linear-gradient(90deg, var(--s18-persona), var(--s18-dialog));
+}
+
+/* arrow of 6 x 3, 11px from the top */
+.lTKivHuJlDM- .VqBHOVNze5M- .xwVQiHw96As- {
+    flex: none;
+    width: 8px;
+    height: 24px;
+    margin: 0;
+    margin-inline: 6px 2px;
+    padding: 0;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='3'%3E%3Cpath d='M0 0h1.5L3 1.3 4.5 0H6v.7L3.7 3H2.3L0 .7z'/%3E%3C/svg%3E") 0 11px no-repeat;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- .xwVQiHw96As- > * {
+    display: none;
+}
+
+.lTKivHuJlDM- .NrXJnE7n0oc- > *,
+.lTKivHuJlDM- .g6Q-3IUe2mE- > :not(.menu) {
+    position: absolute;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- :has(> img) {
+    height: 24px;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- img {
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+}
+
+/* window buttons */
+.oLRWSnXHl10- ._4YWFTMJvaL0- {
+    flex: 0 0 78px;
+}
+
+.oLRWSnXHl10- .title-bar-actions {
+    gap: 0;
+    height: 40px;
+    max-height: none;
+    margin: 0;
+    translate: -11.2px 0;
+}
+
+.oLRWSnXHl10- .title-area-icon {
+    display: grid;
+    place-items: center;
+    width: 22px !important;
+    height: 41px !important;
+    background: none !important;
+}
+
+.oLRWSnXHl10- .title-area-icon-inner {
+    width: 10px;
+    height: 9px;
+    background: var(--s18-icon-colour);
+    -webkit-mask: var(--s18-icon) center no-repeat;
+}
+
+.oLRWSnXHl10- .title-area-icon-inner > * {
+    display: none;
+}
+
+.oLRWSnXHl10- .title-area-icon:hover .title-area-icon-inner {
+    background: #f2f2f2;
+}
+
+.oLRWSnXHl10- .closeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-close);
+}
+
+.oLRWSnXHl10- .maximizeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-max);
+}
+
+.oLRWSnXHl10- .restoreButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-restore);
+}
+
+.oLRWSnXHl10- .minimizeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-min);
+}
+
+/* ==== One background behind list and page, the game's picture in it ==== */
+
+:has(> .uht8-6ZJUF0-) {
+    position: relative;
+    isolation: isolate;
+}
+
+:has(> .uht8-6ZJUF0-)::before,
+:has(> .uht8-6ZJUF0-)::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 31px 0 0;
+    pointer-events: none;
+}
+
+:has(> .uht8-6ZJUF0-)::before {
+    z-index: -2;
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
+}
+
+/* 1024 x 550, starting 157px left of the page, so it runs under the list */
+.OnJ8dHEJeWk- {
+    position: relative;
+}
+
+:has(> .uht8-6ZJUF0-)::after {
+    display: none;
+}
+
+.OnJ8dHEJeWk-::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 32px;
+    left: -157px;
+    width: min(1024px, calc(100% + 157px));
+    height: min(550px, calc(100% - 32px));
+    pointer-events: none;
+    background: var(--s18-hero, none) center top / cover no-repeat;
+    opacity: 0.5;
+    clip-path: inset(0 2px);
+    -webkit-mask: linear-gradient(90deg, transparent 90px, #000 330px, #000 600px, transparent 990px), linear-gradient(#000 30%, transparent 95%);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+}
+
+.shMQ9aPAAXY- {
+    background: transparent !important;
+}
+
+.jsz9DAW75D8-,
+._5vCM-W9orgY- {
+    background: transparent;
+}
+
+/* the picture inside the page is not needed any more */
+.Eduj5UGA4kg- .rzNYjeGJ-u8- {
+    display: none;
+}
+
+.Eduj5UGA4kg- {
+    height: 76.6px !important;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- .nottVSCFmRA- {
+    translate: 0 0.8px;
+}
+
+/* view buttons as large as in the picture */
+.s18-view {
+    gap: 6px;
+    padding-inline: 6px 2px;
+}
+
+.s18-view button {
+    width: 18px;
+    -webkit-mask-size: 14px 10.5px;
+}
+
+.s18-view-label {
+    margin-inline-end: 6px;
+}
+
+/* old order: friends, achievements, DLC, then the rest */
+.LcjeGTqjtIs- > .r-tPXWVPjIQ-:has(> .yg9gutbsEq0-) {
+    order: -3;
+}
+
+.LcjeGTqjtIs- > .r-tPXWVPjIQ-:has(.z6sl2O9fNqw-) {
+    order: -2;
+}
+
+.LcjeGTqjtIs- > .r-tPXWVPjIQ-:has(> .B3X4R97bY4U-) {
+    order: -1;
+}
+
+/* ==== DLC (js/layout.js) ==== */
+
+.s18-has-dlc > .EbDIB4Z1fD4- {
+    display: none;
+}
+
+.s18-dlc {
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: 256px minmax(0, 1fr);
+    gap: 10px;
+    font-size: 11px;
+    line-height: 16px;
+    color: var(--s18-text);
+}
+
+.s18-dlc-picture {
+    height: 120px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.s18-dlc-picture img {
+    display: block;
+    width: 256px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.s18-dlc-date {
+    margin-top: 11px;
+    color: rgb(143, 152, 160);
+}
+
+.s18-dlc-table {
+    height: 120px;
+    background: linear-gradient(rgba(42, 46, 51, 0.5), rgba(20, 22, 26, 0.7));
+}
+
+.s18-dlc-head,
+.s18-dlc-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(var(--s18-dlc-state, 0px), 186px) 26px minmax(var(--s18-dlc-date, 0px), 160px);
+}
+
+.s18-dlc-head {
+    height: 19px;
+    padding-inline-end: 18px;
+    line-height: 19px;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: rgb(170, 175, 182);
+    background: rgb(52, 55, 61);
+}
+
+.s18-dlc-head > :first-child {
+    padding-inline-start: 11px;
+}
+
+.s18-dlc-head > :last-child {
+    grid-column: 4;
+}
+
+.s18-dlc-head > :hover {
+    color: #fff;
+}
+
+.s18-dlc-head > [data-sorted]::after {
+    content: "";
+    display: inline-block;
+    margin-inline-start: 5px;
+    vertical-align: 2px;
+    border: 4px solid transparent;
+    border-top-color: currentColor;
+    border-bottom-width: 0;
+}
+
+.s18-dlc-head > [data-sorted="up"]::after {
+    border-width: 0 4px 4px;
+    border-bottom-color: currentColor;
+}
+
+.s18-dlc-body {
+    height: 101px;
+    overflow-y: scroll;
+    padding-top: 2px;
+    box-sizing: border-box;
+}
+
+.s18-dlc-row {
+    height: 16px;
+    color: rgb(130, 136, 144);
+}
+
+.s18-dlc-row.on {
+    color: rgb(200, 205, 210);
+}
+
+.s18-dlc-row:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.s18-dlc-row > div {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.s18-dlc-row > :first-child {
+    margin-inline-start: 6px;
+    padding-inline-start: 5px;
+    background: linear-gradient(transparent, transparent) left / 3px 14px no-repeat;
+}
+
+.s18-dlc-row.on > :first-child {
+    background-image: linear-gradient(rgb(78, 134, 165), rgb(78, 134, 165));
+}
+
+.s18-dlc-row input {
+    --s18-check-size: 13px;
+    display: block;
+    margin: 1px 0 0;
+}
+
+.s18-dlc-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 9px;
+}
+
+.s18-dlc-buttons .DialogButton {
+    flex: none;
+    width: auto;
+    min-height: 20px;
+    height: 20px;
+    padding: 0 6px;
+    font-size: 10px;
+    line-height: 20px;
+}
+
+/* ==== Categories below the links (js/layout.js) ==== */
+
+.dK5e9X-GnA8- .s18-categories {
+    margin-top: 14px;
+    background: none !important;
+}
+
+.s18-categories h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    text-transform: uppercase;
+    color: var(--s18-blue);
+}
+
+.s18-categories :is(a, button) {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    background: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    text-align: start;
+    text-decoration: none;
+    overflow: hidden;
+    font: 400 12px/19px var(--s18-font);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: rgb(200, 205, 210);
+    cursor: pointer;
+}
+
+.s18-categories :is(a, button):is(:hover, :focus-visible) {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ==== Friends who play: a row of pictures ==== */
+
+.yg9gutbsEq0- .Xhjwo1mbHNs- {
+    margin: 0 0 9px;
+    font-size: 13px;
+    line-height: 16px;
+    color: rgb(143, 152, 160);
+    text-transform: none;
+}
+
+.yg9gutbsEq0- .oqE06HzhifA- {
+    margin: 0 0 14px;
+    padding: 0;
+}
+
+.yg9gutbsEq0- ._4Fm2n1rTRik-,
+.yg9gutbsEq0- .vCvJiVpiDZU-,
+.yg9gutbsEq0- .vCvJiVpiDZU- > div:not([class*="button" i]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    max-height: none !important;
+}
+
+.yg9gutbsEq0- ._4Fm2n1rTRik- {
+    padding-inline-start: 4px;
+}
+
+.yg9gutbsEq0- .E6PH4y7-F5w- {
+    display: block;
+    width: 36px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* names and hours show when the mouse is over a picture, as Steam does it today */
+.yg9gutbsEq0- .IfX3paMpqxY- {
+    display: none;
+}
+
+.yg9gutbsEq0- .avatarHolder {
+    box-sizing: border-box;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    padding: 2px;
+    background: rgb(106, 108, 109);
+    border-radius: 0;
+}
+
+.yg9gutbsEq0- .online .avatarHolder,
+.yg9gutbsEq0- .avatarHolder.online {
+    background: rgb(103, 156, 180);
+}
+
+.yg9gutbsEq0- .ingame .avatarHolder,
+.yg9gutbsEq0- .avatarHolder.ingame {
+    background: rgb(144, 186, 60);
+}
+
+.yg9gutbsEq0- .avatarHolder .avatarStatus {
+    display: none;
+}
+
+.yg9gutbsEq0- .avatarHolder .avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 0;
+}
+
+/* community pictures: a heading like all the others */
+.HXrEg6CEJKI- .HuknN6Nq7JE- {
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+/* ==== Scrolling: nothing changes its size, no "back to top" button ==== */
+
+.Aq5NYlWgszU-.Lh7dHPO6x9M- .nXL8r1X8zLo- {
+    padding: 0 !important;
+}
+
+.Aq5NYlWgszU-.Lh7dHPO6x9M- ._1U-YrJoaZK4- {
+    height: 24px;
+}
+
+.e8-rf3Iuvpw-.ceAsvWIygUQ- {
+    display: none;
+}
+
+/* the window itself never scrolls */
+html:has(.sVA9AvgOey4-),
+html:has(.sVA9AvgOey4-) body {
+    overflow: clip !important;
+}
+
+.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) .DialogButton.d3J8HVSgp8Y- {
+    translate: 0 1.2px;
+}
+
+/* small windows: a smaller picture and tighter columns */
+.B3X4R97bY4U- {
+    container-type: inline-size;
+}
+
+@container (max-width: 720px) {
+    .s18-dlc {
+        grid-template-columns: 150px minmax(0, 1fr);
+    }
+
+    .s18-dlc-picture,
+    .s18-dlc-picture img {
+        width: 150px;
+        height: 70px;
+    }
+
+    .s18-dlc-date {
+        line-height: 14px;
+    }
+
+    .s18-dlc-head,
+    .s18-dlc-row {
+        grid-template-columns: minmax(0, 1fr) max(62px, var(--s18-dlc-state, 0px)) 24px max(126px, var(--s18-dlc-date, 0px));
+    }
+
+    .s18-dlc-head > div {
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .s18-dlc-buttons {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+}
+
+/* ==== Small mode, a window with nothing but the list ("Games List"): gamespage_mini.layout ==== */
+
+.XE0-5ReyAJc-:has(> .jsz9DAW75D8-) {
+    padding-block: 6px 18px;
+}
+
+.XE0-5ReyAJc- > .jsz9DAW75D8- {
+    height: auto;
+    background: linear-gradient(transparent 28px, var(--s18-almost-black) 177px);
+}
+
+.XE0-5ReyAJc- > .jsz9DAW75D8- .jMO7czlJARs- {
+    margin-bottom: 2px;
+}
+
+/* the filter is brighter there and has an arrow */
+.XE0-5ReyAJc- > .jsz9DAW75D8- .RcfQhG7l5pc- {
+    color: rgba(228, 233, 240, 0.92);
+    text-shadow: 0 0 3px var(--s18-glow-hover);
+}
+
+.XE0-5ReyAJc- > .jsz9DAW75D8- .oQ-z1kroQ10- {
+    display: block;
+    flex: none;
+    width: 7px;
+    height: 4px;
+    margin: 0;
+    margin-inline-start: 5px;
+    background: var(--s18-i-down) center no-repeat;
+}
+
+.XE0-5ReyAJc- > .jsz9DAW75D8- .oQ-z1kroQ10- > * {
+    display: none;
+}
+
+/* the menus take a second line before one of them is cut off */
+.sVA9AvgOey4-:has(> .XE0-5ReyAJc- > .jsz9DAW75D8-) :is(.d6lC1DgobB8-, .oLRWSnXHl10-) {
+    height: auto;
+    min-height: 32px;
+}
+
+.sVA9AvgOey4-:has(> .XE0-5ReyAJc- > .jsz9DAW75D8-) .VDQJuFEEWG0- {
+    flex: 0 1 auto;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    min-width: 0;
+    height: auto;
+    overflow: visible;
+}
+
+.sVA9AvgOey4-:has(> .XE0-5ReyAJc- > .jsz9DAW75D8-) .ytSNyYnMij4- {
+    height: 24px;
+}

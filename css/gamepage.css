@@ -1,0 +1,925 @@
+/* Game page: Play panel, sections on the left, Links column on the right. */
+
+.e7kJUePEtDg- {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--s18-links-width);
+    column-gap: 10px;
+    font-family: var(--s18-font);
+}
+
+.e7kJUePEtDg- > * {
+    grid-column: 1 / -1;
+}
+
+.e7kJUePEtDg- > .HXrEg6CEJKI- {
+    grid-row: 5;
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 10px 5px;
+    background: transparent;
+}
+
+.e7kJUePEtDg- > .dK5e9X-GnA8- {
+    grid-row: 5;
+    grid-column: 2;
+}
+
+/* one column: friends, achievements, DLC, then news */
+.e7kJUePEtDg- .LcjeGTqjtIs-,
+.e7kJUePEtDg- ._55I3oyLe33U- {
+    float: none;
+    width: 100%;
+    margin: 0;
+}
+
+/* ---- Play panel ---- */
+
+.Aq5NYlWgszU- {
+    width: fit-content;
+    max-width: 100%;
+    margin: 10px 0 10px 5px;
+    background: var(--s18-play-panel);
+}
+
+.gQL2XzFZqMo- {
+    padding: 10px;
+}
+
+.-hiWGIFEsJs- {
+    min-width: 87px;
+    height: 30px;
+}
+
+.KdVXoRuMVqo- {
+    justify-content: flex-start;
+    padding: 0 10px 0 9px;
+    color: #fff;
+    font-family: var(--s18-font);
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    border-radius: 0 !important;
+}
+
+.ucMtLnTJ6s4-,
+.ylRSLFomuFU- > .ucMtLnTJ6s4-,
+.ylRSLFomuFU- > .ucMtLnTJ6s4-.HAmKIz4fv-I- {
+    background: linear-gradient(var(--s18-launch-top), var(--s18-launch)) !important;
+    border-radius: 0;
+    transition: none;
+}
+
+:not(._8cNcWBbOI1g-) > .ucMtLnTJ6s4-:hover,
+:not(._8cNcWBbOI1g-) > .ylRSLFomuFU- > .ucMtLnTJ6s4-:hover {
+    background: linear-gradient(var(--s18-launch-hover), var(--s18-launch)) !important;
+}
+
+:not(._8cNcWBbOI1g-) > .ucMtLnTJ6s4-:active,
+:not(._8cNcWBbOI1g-) > .ylRSLFomuFU- > .ucMtLnTJ6s4-:active {
+    background: linear-gradient(var(--s18-focus), var(--s18-launch)) !important;
+}
+
+._8cNcWBbOI1g- > .ucMtLnTJ6s4- {
+    color: var(--s18-text-disabled);
+    background: var(--s18-face-disabled) !important;
+}
+
+.HAmKIz4fv-I- {
+    margin-left: 0;
+}
+
+/* YOU'VE PLAYED / LAST PLAYED */
+.pcJlQbCSw0s- .mm2G4jPX0l0- {
+    display: none;
+}
+
+.uTs6uvkNsJc- {
+    color: var(--s18-blue);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+._2a1N51LfkC0-,
+.-VCaHeSjjEY- ._4EzdSLE1Rtk- {
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 11px;
+}
+
+._9bDYflwE-1c- {
+    background-color: transparent;
+    border-radius: 0;
+}
+
+._9bDYflwE-1c-:hover {
+    background-color: var(--s18-button-hover);
+}
+
+/* ---- Sections ---- */
+
+.HXrEg6CEJKI- .pPDrGEY0Zu4- {
+    margin-bottom: 10px;
+    padding: 10px;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    background: var(--s18-panel);
+}
+
+.HXrEg6CEJKI- .dAbleiHmMlo-.OhK0egJc6q0- {
+    padding: 0;
+}
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4- {
+    margin: 6px 0 0;
+    border: 0;
+    border-radius: 0;
+}
+
+.EbDIB4Z1fD4-.zWuReAvfrRg- {
+    background: none;
+    border-image: none;
+    box-shadow: none;
+}
+
+.d3J8HVSgp8Y- {
+    width: fit-content;
+}
+
+/* ---- Links column ---- */
+
+.dK5e9X-GnA8- {
+    margin: 0;
+    padding: 10px 0;
+}
+
+.dK5e9X-GnA8- .EbDIB4Z1fD4-.zWuReAvfrRg- {
+    margin: 0;
+    background: none !important;
+    border: 0;
+    box-shadow: none;
+}
+
+.dK5e9X-GnA8- ._7Ul8rpgfZss- {
+    padding: 0;
+    display: block;
+}
+
+.dK5e9X-GnA8- ._7f4Zwi0wQiQ- {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: auto !important;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo- {
+    position: static !important;
+    /* Steam puts overflow links behind their flex container with inline z-index: -100. */
+    z-index: auto !important;
+    margin: 0;
+    padding: 0;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo- [role="link"] {
+    cursor: pointer;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo- ._3SZtknmYAk4-,
+.dK5e9X-GnA8- .uvXRQ054wNo- .ZoCZEWLduxk- {
+    padding: 0;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 13px;
+    text-align: start;
+    text-transform: none;
+    background: none;
+}
+
+.dK5e9X-GnA8- .uvXRQ054wNo- [role="link"]:is(:hover, :focus-visible) .ZoCZEWLduxk- {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.dK5e9X-GnA8- ._7Ul8rpgfZss-::before {
+    content: var(--s18-t-links, "Links");
+    display: block;
+    margin-bottom: 6px;
+    color: var(--s18-blue);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    text-transform: uppercase;
+}
+
+/* every link is in the column, so the overflow menu is not needed */
+.dK5e9X-GnA8- .bmNe8VVYDpk- {
+    display: none;
+}
+
+/* the Play panel draws its own background */
+.nXL8r1X8zLo-,
+._1SWAgrbh1FA-.nXL8r1X8zLo- {
+    margin: 0;
+    background: none;
+}
+
+/* ---- Section titles ---- */
+
+.JGvla4ojsWc- {
+    color: var(--s18-blue);
+    font-family: var(--s18-font);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+button.DialogButton.d3J8HVSgp8Y-,
+button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+/* ---- Picture behind the page, title box and Play panel on top of it ---- */
+
+.Eduj5UGA4kg- {
+    z-index: 0;
+    height: 76px !important;
+    overflow: visible !important;
+}
+
+.Eduj5UGA4kg- > .i9KcRmbfbvg- {
+    position: absolute !important;
+    inset: 0 0 auto !important;
+    height: 550px !important;
+    max-height: none !important;
+}
+
+.Eduj5UGA4kg- .rzNYjeGJ-u8- {
+    width: 100% !important;
+    height: 550px !important;
+    max-height: none !important;
+    overflow: hidden;
+    -webkit-mask: linear-gradient(#000 30%, transparent), linear-gradient(90deg, transparent, #000 160px, #000 calc(100% - 160px), transparent);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+    opacity: 0.45;
+}
+
+.Eduj5UGA4kg- .rzNYjeGJ-u8- ._1SO3fzpXZMg-,
+.Eduj5UGA4kg- .rzNYjeGJ-u8- ._1SO3fzpXZMg- > img {
+    width: 100% !important;
+    height: 550px !important;
+    max-height: none !important;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* the blurred copies around the picture */
+.Eduj5UGA4kg- .rzNYjeGJ-u8- .EqH7klwhYE0- {
+    display: none;
+}
+
+/* playing times from the HLTB plugin: beside the title box */
+.Eduj5UGA4kg- > .i9KcRmbfbvg- > div:has(> .hltb-info) {
+    top: 20px !important;
+    bottom: auto !important;
+    z-index: 2;
+}
+
+/* the name is in the title box, so no logo on the picture */
+.Eduj5UGA4kg- .C-aKiFBaz1Q- {
+    display: none;
+}
+
+.Eduj5UGA4kg- + * {
+    position: relative;
+    z-index: 1;
+}
+
+.e7kJUePEtDg- .Qk5VHyLKkwI- {
+    display: none;
+}
+
+.e7kJUePEtDg- > .Aq5NYlWgszU- {
+    position: relative !important;
+    margin-top: 0;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM-,
+.Aq5NYlWgszU- .Uk-wRb-fCww- {
+    position: static !important;
+    overflow: visible !important;
+}
+
+/* Steam's small title for the scrolled page, used as the old title box */
+.Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- {
+    position: absolute;
+    inset: auto auto calc(100% + 10px) 0;
+    width: auto;
+    height: 46px;
+    padding: 0 10px;
+    opacity: 1;
+    background: var(--s18-panel);
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- .zhzFqFL3K2s- {
+    margin-inline-end: 10px;
+    border-radius: 0;
+}
+
+.Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- .nottVSCFmRA- {
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 21px;
+    font-weight: 400;
+    text-transform: none;
+}
+
+.KdVXoRuMVqo- .YlC8r-Sh-6g- {
+    font-family: var(--s18-font);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0;
+}
+
+/* ---- Play panel as wide as its content, times in two rows ---- */
+
+.-hiWGIFEsJs-,
+.-hiWGIFEsJs-._9gONNZuvStI- {
+    min-width: 0;
+}
+
+/* ---- Boxes inside a section have no box of their own ---- */
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4- ._7Ul8rpgfZss-,
+.HXrEg6CEJKI- .EbDIB4Z1fD4- .xHIANR30EtQ-,
+.HXrEg6CEJKI- .uSPWpZWGB-M- {
+    padding-inline: 0;
+    background: none !important;
+    box-shadow: none !important;
+}
+
+/* progress: an outlined bar, filled in dark blue */
+._53OO-O0YPtI- ._3HgSSqEdwS4- .sa-yPhXDpWI- {
+    box-sizing: border-box;
+    height: 18px;
+    padding: 3px;
+    background: transparent !important;
+    border: 1px solid var(--s18-border);
+}
+
+._53OO-O0YPtI- ._3HgSSqEdwS4- .sa-yPhXDpWI- > * {
+    height: 100%;
+    background: transparent !important;
+}
+
+._53OO-O0YPtI- ._3HgSSqEdwS4- .sa-yPhXDpWI- > .tfw018uk03s- {
+    background: var(--s18-focus) !important;
+}
+
+/* "Would you recommend this game?" */
+.uSPWpZWGB-M- .kz0P-9LLVOU- {
+    background: var(--s18-panel);
+}
+
+/* ==== Play box: PLAY and two short lines, right-aligned label and value ==== */
+
+.Aq5NYlWgszU- .NSmu54j2n44- {
+    align-items: center;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- {
+    overflow: hidden;
+    opacity: 1 !important;
+    transform: none !important;
+    flex-wrap: nowrap;
+    width: auto;
+    display: grid;
+    grid-auto-columns: minmax(0, max-content) max-content;
+    grid-auto-rows: 20px;
+    align-content: center;
+    align-self: center;
+    align-items: start;
+    column-gap: 10px;
+    height: auto;
+    min-height: 40px;
+    max-height: none;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > :empty,
+.Aq5NYlWgszU- .DX26wbzR1iU- > .YvbUiZ0gOVA-,
+.Aq5NYlWgszU- .DX26wbzR1iU- > .HKa8vVMXnTk- {
+    display: none !important;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > *,
+.Aq5NYlWgszU- .DX26wbzR1iU- .pcJlQbCSw0s-,
+.Aq5NYlWgszU- .DX26wbzR1iU- .gQw-04bIsx0- {
+    display: grid;
+    grid-column: 1 / span 2;
+    grid-template-columns: subgrid;
+    align-items: start;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- .uTs6uvkNsJc- {
+    margin: 0;
+    padding: 0;
+    text-align: end;
+    line-height: 20px;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- ._2a1N51LfkC0- {
+    line-height: 20px;
+}
+
+/* time played first, then the last time */
+.Aq5NYlWgszU- .DX26wbzR1iU- > .lMK7gi3by4c- {
+    order: -1;
+}
+
+/* gear, info and favourite: quiet until the mouse is on the box */
+.Aq5NYlWgszU- .adOMewsWMfo- {
+    opacity: 0.35;
+}
+
+.Aq5NYlWgszU-:hover .adOMewsWMfo- {
+    opacity: 1;
+}
+
+._9bDYflwE-1c- {
+    width: 24px;
+    height: 24px;
+    margin-inline-end: 4px;
+    padding: 4px;
+}
+
+/* the whole page scrolls, nothing sticks to the top */
+.Aq5NYlWgszU-:not(.e7kJUePEtDg- > *) {
+    display: none;
+}
+
+/* ==== Achievements: most recent one, bar, one row of locked ones ==== */
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) > ._7Ul8rpgfZss- {
+    display: contents;
+}
+
+.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) > .z6sl2O9fNqw- {
+    position: static;
+    order: 2;
+    margin: 0;
+    padding: 0;
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- {
+    order: 1;
+    align-items: flex-start;
+    height: 68px;
+    margin: 2px 0 8px;
+}
+
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ * {
+    order: 3;
+}
+
+/* the row of unlocked ones; they are all behind the button */
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- + ._5Hx3QdjAWRs- {
+    display: none;
+}
+
+.dc7pWlMQLmU- .pZot2CAG0rQ- {
+    display: none;
+}
+
+.dc7pWlMQLmU- img {
+    box-sizing: border-box;
+    border: 2px solid rgb(82, 84, 88) !important;
+    border-radius: 0;
+    box-shadow: none !important;
+}
+
+.WDeStG3BNfE- .dc7pWlMQLmU-,
+.WDeStG3BNfE- .dc7pWlMQLmU- img {
+    width: 68px !important;
+    height: 68px !important;
+}
+
+.WDeStG3BNfE- ._5uKxIzwAE-U- {
+    margin: 0;
+    padding: 2px 0 0 10px;
+}
+
+.WDeStG3BNfE- ._5uKxIzwAE-U-::before {
+    content: var(--s18-t-recent, "Most Recent");
+    display: block;
+    color: var(--s18-text);
+    font-size: 13px;
+    line-height: 18px;
+}
+
+.WDeStG3BNfE- .wbX1SNFc-dk- {
+    color: var(--s18-text);
+    font-size: 11px;
+    line-height: 16px;
+}
+
+.WDeStG3BNfE- .ZwALGlXkFIw- {
+    display: none !important;
+}
+
+/* "50/78 (64 %)" stands below the name */
+.EbDIB4Z1fD4-:has(.WDeStG3BNfE-) > .z6sl2O9fNqw- .XBJQJ9hzHpI- {
+    position: absolute;
+    top: 42px;
+    inset-inline-start: 82px;
+    color: var(--s18-label);
+    font-size: 11px;
+}
+
+/* ==== News: headline, date, a few lines of text ==== */
+
+.HXrEg6CEJKI- .zt9a8XZk-Pw- {
+    width: 100%;
+    max-width: none;
+}
+
+.zt9a8XZk-Pw- > .dAbleiHmMlo- .JGvla4ojsWc- {
+    font-size: 0;
+}
+
+.zt9a8XZk-Pw- > .dAbleiHmMlo- .JGvla4ojsWc-::before {
+    content: var(--s18-t-news, "News");
+    font-size: 15px;
+}
+
+.riCKCQMfuLI- {
+    display: flex;
+    flex-direction: column;
+}
+
+/* the box for your own post comes after the news */
+.riCKCQMfuLI- > .jRZeqtrOngw- {
+    order: 2;
+    margin-top: 10px;
+}
+
+/* The featured story sits above the day groups. Both use the same headline and summary. */
+.riCKCQMfuLI- .G-ZtQEPcmLk-:has(.SpRtv0wS-7M-) > .jOrR968-SXs-,
+.riCKCQMfuLI- .SpRtv0wS-7M- .OGViVfMoivg-,
+.riCKCQMfuLI- .SpRtv0wS-7M-:has([data-s18-date]) .A7rEq-tpG-s- {
+    display: none;
+}
+
+.BGEtRLmyj4E-,
+.BGEtRLmyj4E- .gD19oc1L2Rg-,
+.riCKCQMfuLI- .iu02kPaiRx4-,
+.riCKCQMfuLI- .ZuNCnLlCLBQ-,
+.riCKCQMfuLI- .SpRtv0wS-7M-,
+.riCKCQMfuLI- .PrjFLP5YZ5M- {
+    width: 100%;
+    height: auto !important;
+    min-height: 0;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-image: none;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+.riCKCQMfuLI- ._6-wHo76az40- {
+    max-height: none;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 18px;
+}
+
+.riCKCQMfuLI- ._6-wHo76az40-[data-s18-date]::after {
+    content: attr(data-s18-date);
+    display: block;
+    color: var(--s18-label2);
+    font-weight: 400;
+}
+
+.riCKCQMfuLI- .wbXOK7LMIF8- {
+    max-width: 960px;
+    margin-top: 1px;
+    color: var(--s18-label);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    line-height: 18px;
+    text-shadow: none;
+}
+
+.riCKCQMfuLI- .ZuNCnLlCLBQ-:hover ._6-wHo76az40- {
+    color: #fff;
+}
+
+/* votes and comments of a news entry, while the mouse is on it */
+.riCKCQMfuLI- .gD19oc1L2Rg-:has(.SpRtv0wS-7M-) > .A83pAHwLuA8- {
+    height: 0;
+    overflow: visible;
+    opacity: 0;
+    translate: 0 -24px;
+}
+
+.riCKCQMfuLI- .gD19oc1L2Rg-:has(.SpRtv0wS-7M-):is(:hover, :focus-within) > .A83pAHwLuA8- {
+    opacity: 1;
+}
+
+/* ==== Same small gap between and inside all sections ==== */
+
+.HXrEg6CEJKI- .pPDrGEY0Zu4- {
+    margin-bottom: 10px;
+    padding: 10px 10px 12px;
+}
+
+.HXrEg6CEJKI- .EbDIB4Z1fD4- > ._7Ul8rpgfZss- {
+    padding-block: 0;
+}
+
+/* picture: darker, so the text stays readable as on the old pages */
+
+/* no line above the locked ones */
+.EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- ~ * {
+    border: 0;
+}
+
+/* ==== All achievements of a game. In 2018 this was a page of its own in the main window (Styles/Community/playerstats_generic.css):
+   no blurred picture behind it, a column in the middle, rows of 64px with the picture beside a dark box. ==== */
+
+.Zq-h9GbGs8Y-.Zq-h9GbGs8Y- {
+    background: #1b2838;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+}
+
+.Zq-h9GbGs8Y-.Zq-h9GbGs8Y- .VYkhSm5FPfE- {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+}
+
+.Zq-h9GbGs8Y- .VYkhSm5FPfE- > div:first-child,
+.Zq-h9GbGs8Y- .VYkhSm5FPfE- > div:first-child > .LXuyTO7ejPo- {
+    background: none !important;
+}
+
+.Zq-h9GbGs8Y- .VYkhSm5FPfE- > ._0QXPdJFkA68- {
+    max-height: none !important;
+}
+
+.Zq-h9GbGs8Y- .VYkhSm5FPfE- > div {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.Zq-h9GbGs8Y- .LGdQvqwvKH0- {
+    display: none;
+}
+
+/* the scrolling area: 926px of content in the middle */
+.Zq-h9GbGs8Y- ._7b4cEwhjmXQ- {
+    --icon-size: 64px !important;
+    box-sizing: border-box;
+    padding: 30px max(16px, calc(50% - 463px)) 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Zq-h9GbGs8Y-.Zq-h9GbGs8Y- .gXgENsjUNSk- {
+    box-sizing: border-box;
+    top: 6px;
+    right: 24px;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    padding: 6px;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.Zq-h9GbGs8Y-.Zq-h9GbGs8Y- .gXgENsjUNSk- svg {
+    display: block;
+    width: 10px;
+    height: 10px;
+}
+
+.Zq-h9GbGs8Y- .gXgENsjUNSk- svg line {
+    stroke: #8f98a0 !important;
+    stroke-width: 34px !important;
+}
+
+.Zq-h9GbGs8Y- .gXgENsjUNSk-:hover svg line {
+    stroke: #fff !important;
+}
+
+/* name of the game, how many are done */
+.Zq-h9GbGs8Y- h1:not(.cR6P2y5vl7Q-) {
+    color: #c6d4df;
+    font: 400 26px/30px Arial, Helvetica, sans-serif;
+    letter-spacing: 0;
+}
+
+/* the big cover next to it is new, the old page had only the name */
+.Zq-h9GbGs8Y- div:has(> .VOVyhMzD2JI-) {
+    display: none;
+}
+
+.Zq-h9GbGs8Y- div:has(> div > .VOVyhMzD2JI-) {
+    grid-template: "title" auto "header" auto / minmax(0, 1fr) !important;
+    gap: 14px 0 !important;
+}
+
+.Zq-h9GbGs8Y- .HEEsuypcul0- {
+    padding: 10px 10px 12px;
+    color: #747474;
+    font-size: 12px;
+    background: #000;
+    border-radius: 3px;
+}
+
+.Zq-h9GbGs8Y- .HEEsuypcul0- .RIS7imY3rYQ- > span {
+    color: #747474;
+    font-size: inherit;
+}
+
+.Zq-h9GbGs8Y- .HEEsuypcul0- .RIS7imY3rYQ- {
+    color: #e0e0e0;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.Zq-h9GbGs8Y- .HEEsuypcul0- .zANRA1HSa28- {
+    height: 12px;
+    padding: 1px;
+    background: #3a3a3a;
+    border: 1px solid #aeaeae;
+    border-radius: 0;
+    box-sizing: border-box;
+}
+
+.Zq-h9GbGs8Y- .HEEsuypcul0- .zANRA1HSa28- > div:first-child {
+    background: #aeaeae;
+    border-radius: 0;
+}
+
+/* two ticks, two lists and the search field in one line */
+.Zq-h9GbGs8Y- .x0oPABf8fXY- > div {
+    flex-direction: row-reverse;
+}
+
+.Zq-h9GbGs8Y- .x0oPABf8fXY- span,
+.Zq-h9GbGs8Y- [role="combobox"] span {
+    color: #8f98a0;
+    font-size: 12px;
+}
+
+.Zq-h9GbGs8Y- ._5OOtTZ06SOY- {
+    flex: 0 1 165px;
+    min-width: 140px;
+}
+
+.Zq-h9GbGs8Y- .cD3sooLYRIw- {
+    box-sizing: border-box;
+    height: 26px;
+    min-height: 0;
+    font-size: 12px;
+}
+
+/* headings of the parts */
+.Zq-h9GbGs8Y- .JI70sNXU-F0- > span:only-child {
+    display: block;
+    padding: 0 0 8px;
+    color: #e1e1e1;
+    font: 400 17px/22px Arial, Helvetica, sans-serif;
+}
+
+.Zq-h9GbGs8Y- .JI70sNXU-F0-,
+.Zq-h9GbGs8Y- .JI70sNXU-F0-.el0rQTeK5JM- {
+    padding-inline: 0;
+}
+
+/* one achievement */
+.Zq-h9GbGs8Y- .FG2fskqwjdY- {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+}
+
+.Zq-h9GbGs8Y- .gEM5qnbRU58-,
+.Zq-h9GbGs8Y- .hA-ldQzzhLQ- {
+    box-sizing: border-box;
+    gap: 7px;
+    min-height: 64px;
+    margin: 0;
+    padding: 0 12px 0 0;
+    background: linear-gradient(to right, transparent 71px, rgba(0, 0, 0, 0.5) 71px);
+    border: 0;
+    border-radius: 0;
+}
+
+.Zq-h9GbGs8Y- .hA-ldQzzhLQ-:hover {
+    background: linear-gradient(to right, transparent 71px, rgba(0, 0, 0, 0.7) 71px);
+}
+
+.Zq-h9GbGs8Y- .gEM5qnbRU58- > div {
+    gap: 7px;
+}
+
+.Zq-h9GbGs8Y- .dc7pWlMQLmU-,
+.Zq-h9GbGs8Y- .dc7pWlMQLmU- > :is(img, div) {
+    box-sizing: border-box;
+    width: 64px;
+    height: 64px;
+    margin: 0;
+    border-radius: 0;
+}
+
+.Zq-h9GbGs8Y- .dc7pWlMQLmU- img {
+    border: 0;
+}
+
+.Zq-h9GbGs8Y- .gKxbRyrbiIU- {
+    display: grid;
+    place-items: center;
+    color: #8f98a0;
+    font: 400 22px/64px Arial, Helvetica, sans-serif;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.Zq-h9GbGs8Y- .gEM5qnbRU58- > div:first-child > div:last-child,
+.Zq-h9GbGs8Y- .hA-ldQzzhLQ- > div:last-child {
+    gap: 2px;
+    justify-content: center;
+    padding: 6px;
+}
+
+.Zq-h9GbGs8Y- h1.cR6P2y5vl7Q- {
+    color: #e1e1e1;
+    font: 700 15px/18px Arial, Helvetica, sans-serif;
+}
+
+.Zq-h9GbGs8Y- h1.cR6P2y5vl7Q- ~ *,
+.Zq-h9GbGs8Y- div:has(> h1.cR6P2y5vl7Q-) ~ span,
+.Zq-h9GbGs8Y- h1.cR6P2y5vl7Q- ~ div .oDEFTUumdv8-,
+.Zq-h9GbGs8Y- .gEM5qnbRU58- > div:last-child span {
+    color: #898989;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+/* how many players have it */
+.Zq-h9GbGs8Y- .gEM5qnbRU58- ._2MnUdIUJr7c- {
+    color: #66c0f4;
+    font-size: 13px;
+}
+
+/* halfway there */
+.Zq-h9GbGs8Y- .HIX9b7ATPfU- {
+    box-sizing: border-box;
+    height: 10px;
+    padding: 1px;
+    background: #3a3a3a;
+    border: 1px solid #aeaeae;
+    border-radius: 0;
+}
+
+.Zq-h9GbGs8Y- .HIX9b7ATPfU-::before,
+.Zq-h9GbGs8Y- .HIX9b7ATPfU-::after,
+.Zq-h9GbGs8Y- .HIX9b7ATPfU- > div {
+    background: #aeaeae;
+    border-radius: 0;
+}
+
+/* no line below the hidden ones */
+.Zq-h9GbGs8Y- .xmt7lsOQz2I- {
+    display: none;
+}

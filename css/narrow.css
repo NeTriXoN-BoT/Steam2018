@@ -1,0 +1,2025 @@
+/* The shop in its old width without js/web.js: takes back every rule for the page class "widestore".
+   Written by preview/gen-narrow.py, see there. */
+
+body.widestore .notice_box_content {
+    width: 584px;
+}
+
+body.widestore #game_highlights {
+    display: revert;
+    flex-direction: revert;
+    backdrop-filter: revert;
+}
+
+body.widestore #game_highlights .rightcol {
+    width: 324px;
+    margin-inline-start: 0px;
+    float: inline-end;
+    flex-grow: revert;
+    flex-shrink: revert;
+}
+
+body.widestore #game_highlights .leftcol {
+    max-width: revert;
+    min-width: revert;
+    width: 65%;
+    float: inline-start;
+    flex-grow: revert;
+    flex-shrink: revert;
+}
+
+body.widestore .glance_ctn {
+    padding: 0px 0px 0px 0px;
+    display: revert;
+    flex-direction: revert;
+    height: revert;
+    justify-content: revert;
+}
+
+body.widestore .glance_ctn .release_date {
+    padding-top: 9px;
+    padding-bottom: 13px;
+    font-size: revert;
+}
+
+body.widestore .glance_ctn .user_reviews {
+    font-size: 12px;
+    color: #556772;
+    margin-top: 10px;
+}
+
+body.widestore .glance_ctn .user_reviews_summary_row {
+    display: flex;
+    line-height: 16px;
+    font-size: revert;
+}
+
+body.widestore .glance_ctn .dev_row {
+    display: flex;
+    line-height: 16px;
+    font-size: revert;
+}
+
+body.widestore .glance_ctn .release_date {
+    display: flex;
+    line-height: 16px;
+    font-size: revert;
+}
+
+body.widestore .glance_ctn .user_reviews .subtitle {
+    text-transform: uppercase;
+    font-size: 10px;
+    padding-inline-end: 10px;
+    min-width: 94px;
+}
+
+body.widestore .glance_ctn .subtitle {
+    text-transform: uppercase;
+    font-size: 10px;
+    padding-inline-end: 10px;
+    min-width: 94px;
+}
+
+body.widestore .glance_ctn .summary.column {
+    min-width: revert;
+}
+
+body.widestore .game_header_image_ctn {
+    margin-bottom: 7px;
+}
+
+body.widestore .game_header_ctn {
+    display: revert;
+    flex-direction: revert;
+    gap: revert;
+}
+
+body.widestore .glance_mid_ctn {
+    display: revert;
+    flex-direction: revert;
+    height: revert;
+    justify-content: revert;
+}
+
+body.widestore img.game_header_image_full {
+    width: 324px;
+    height: 151px;
+}
+
+body.widestore .game_description_snippet {
+    overflow: hidden;
+    font-size: 13px;
+    line-height: 18px;
+    padding-inline-end: 16px;
+    line-clamp: revert;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+}
+
+body.widestore .game_area_description {
+    line-height: 1.5em;
+    font-size: 14px;
+    margin-top: 30px;
+    overflow: hidden;
+    width: 616px;
+    max-width: 100%;
+    font-family: "Motiva Sans", Sans-serif;
+    font-weight: normal;
+}
+
+body.widestore .block .block_content_inner #AwardsDefault img {
+    max-width: 276px;
+}
+
+body.widestore .queue_ctn {
+    max-width: revert;
+    width: 940px;
+    background: rgba( 0, 0, 0, 0.2 );
+    margin: 0px auto;
+    margin-bottom: 16px;
+}
+
+body.widestore .game_area_play_stats {
+    background: linear-gradient(135deg, rgba(97,100,101,0.3) 0%,rgba(226,244,255,0.3) 100%);
+    padding: 0px 16px 16px 16px;
+    margin: 0px auto;
+    margin-bottom: 40px;
+    max-width: 908px;
+}
+
+body.widestore .steam_curator_recommendation {
+    overflow: hidden;
+    min-height: 75px;
+    max-width: 409px;
+    font-size: 13px;
+    color: #C6D4DF;
+}
+
+body.widestore .game_area_dlc_row.dlc_highlight {
+    display: grid;
+    grid-template-columns: 1fr 2fr auto;
+    grid-template-rows: auto;
+    grid-template-areas: "capsule text price";
+}
+
+body.widestore .mature_content_notice {
+    max-width: 908px;
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .game_description_snippet {
+    overflow: hidden;
+    padding-inline-end: 0;
+    margin-bottom: revert;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore #game_highlights {
+    width: auto;
+    height: auto;
+    flex-direction: revert;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore #game_highlights .rightcol {
+    width: auto;
+    height: auto;
+    flex-direction: revert;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore #game_highlights .leftcol {
+    width: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .discoveryqueue_appwidget {
+    height: 50px;
+    margin-bottom: 10px;
+}
+}
+
+body.widestore #review_histogram_rollup_section {
+    width: 605px;
+}
+
+body.widestore #review_histogram_recent_section {
+    width: 335px;
+}
+
+body.widestore .review_box a.vote_header {
+    margin-block: revert;
+    margin-inline: revert;
+}
+
+body.widestore .review_controls .controlblock {
+    margin-inline-end: 30px;
+}
+
+body.widestore .review_received_comp {
+    margin-top: 9px;
+}
+
+body.widestore #review_create .input_box {
+    max-width: 800px;
+}
+
+body.widestore .controls {
+    margin-top: 4px;
+}
+
+body.widestore #review_create {
+    max-width: 908px;
+}
+
+body.widestore .review_controls_row {
+    flex-wrap: revert;
+    gap: revert;
+}
+
+body.widestore #review_create .content {
+    display: revert;
+    gap: revert;
+    justify-content: revert;
+}
+
+body.widestore .review_controls {
+    display: revert;
+    flex-direction: revert;
+    gap: revert;
+    padding: 8px;
+}
+
+body.widestore .review_controls_subctn {
+    display: revert;
+    justify-content: revert;
+    align-items: revert;
+    flex-direction: revert;
+    gap: revert;
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore .recommendation_highlightv2 .header_image {
+    height: revert;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore #review_create .content {
+    width: revert;
+    float: revert;
+    overflow: hidden;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore .friend_reviews .review_box .review_leftcol {
+    width: 184px;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html .friend_reviews.widestore .review_box a.vote_header {
+    margin-inline-start: revert;
+    width: revert;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore .review_box .review_leftcol .review_box .persona_name {
+    width: 140px;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore .review_box .review_rightcol .vote_header {
+    overflow: revert;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore #review_graph_canvas {
+    display: revert;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore #review_histogram_rollup_section {
+    width: 605px;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.v6.widestore #review_histogram_recent_section {
+    width: 335px;
+}
+}
+
+body.v6.widestore .page_content {
+    max-width: unset;
+    width: 940px;
+    margin: 0 auto;
+}
+
+html body.v6.widestore {
+    --store-page-width: 940px;
+}
+
+body.widestore .rightcol {
+    width: 308px;
+}
+
+html body.v6.widestore #store_header {
+    padding: revert;
+}
+
+body.widestore div#store_header .content {
+    max-width: revert;
+    width: 940px;
+}
+
+body.widestore .cart_status_flex {
+    margin-inline-end: revert;
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .actionButtonsCtn {
+    display: revert;
+    flex-wrap: revert;
+    gap: revert;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .actionButtonsCtn {
+    padding: revert;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .leftcol {
+    float: none;
+    width: auto;
+    margin-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .rightcol {
+    float: none;
+    width: auto;
+    margin-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .tab_item_cap_img {
+    width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .arrow {
+    bottom: 0px;
+    top: auto;
+    height: 0px;
+    width: 0;
+    padding: 0px;
+    background: none;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .arrow > div {
+    width: 13px;
+    height: 20px;
+    background-size: cover;
+    display: none;
+    margin: 0 10px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .arrow.left {
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .arrow.left > div {
+    background-position-x: 13px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .arrow.right {
+    inset-inline-end: 0;
+    text-align: inline-end;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .carousel_items > * {
+    position: relative;
+    top: auto;
+    inset-inline-start: auto;
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .specials_under10_content {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .live_streams_ctn {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container .carousel_items:not(.no_paging) {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    box-sizing: content-box;
+    display: flex;
+    flex-wrap: nowrap;
+    padding-bottom: 21px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .carousel_container.maincap .carousel_items:not(.no_paging) {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    box-sizing: content-box;
+    display: flex;
+    flex-wrap: nowrap;
+    padding-bottom: 21px;
+}
+}
+
+body.widestore .page_title_area.game_title_area.page_content .apphub_HomeHeaderContent {
+    max-width: 948px;
+}
+
+body.widestore .game_area_sys_req strong {
+    font-weight: normal;
+    font-size: 10px;
+    color: #bcc6cd;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-inline-end: 4px;
+}
+
+body.widestore .album_metadata_chunk_name {
+    font-weight: normal;
+    font-size: 10px;
+    color: #bcc6cd;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-inline-end: 4px;
+}
+
+body.widestore .game_page_autocollapse_ctn.collapsed {
+    padding-bottom: 20px;
+}
+
+body.widestore .game_page_autocollapse_fade {
+    display: none;
+    position: absolute;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
+    bottom: 0;
+    height: 73px;
+    z-index: 1;
+    background: url( 'data:image/png;base64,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' ) top repeat-x;
+}
+
+body.widestore .game_page_autocollapse_readmore {
+    display: revert;
+    justify-content: revert;
+    gap: revert;
+    width: revert;
+    background: url( 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAJ5JREFUeNpiDK5Z5sjAwFAJxAFrmiO/MUBBSO3yDCBlwAQkjgLxdyDeDBTkQpKsAuJuxv///4ME2ICc1UDMA1IIxEVA7Ag08S4j0ApmIEcOiJ9CFRkBsQMQPwZicRYgYQmVcAXiUCAWA+JXULEXTEBjjgAZxUC8G4jVkCRBIBfsBqjDooBULxBfhjo6FKj5F1wBkqIQII4ASYLEAAIMAPrDNy1EYNLFAAAAAElFTkSuQmCC' ) right center no-repeat;
+    line-height: 20px;
+    cursor: pointer;
+    color: #537ca6;
+    font-size: 10px;
+    padding-inline-end: 12px;
+    inset-inline-end: 0;
+    bottom: 0;
+    height: 20px;
+}
+
+body.widestore .game_page_autocollapse_readmore:hover {
+    color: #ffffff;
+    background: revert;
+}
+
+body.widestore .game_page_autocollapse_ctn.collapsed .game_page_autocollapse_fade {
+    display: block;
+    justify-content: revert;
+    align-items: revert;
+}
+
+body.widestore table.game_language_options {
+    border-collapse: collapse;
+    width: revert;
+}
+
+html body.widestore .notice_box_content strong {
+    font-weight: 500;
+}
+
+html body.widestore .notice_box_content_blue_box strong {
+    font-weight: 500;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+html body.widestore .game_area_description strong {
+    font-weight: bold;
+}
+
+html body.widestore .game_area_sys_req_note strong {
+    font-weight: normal;
+    font-size: 12px;
+    color: #61686D;
+    text-transform: none;
+    margin-inline-end: 1px;
+}
+
+html body.widestore .game_area_description p strong {
+    font-weight: bold;
+}
+
+html body.widestore .game_area_sys_req ul li strong {
+    font-weight: normal;
+    font-size: 12px;
+    color: #61686D;
+    text-transform: none;
+    margin-inline-end: 4px;
+}
+
+html body.widestore .tab_item .release_date {
+    font-size: 11px;
+}
+
+html body.widestore .winterSale2019_title .subtitle {
+    font-size: 10px;
+}
+
+html body.widestore .summerSale2019_title .subtitle {
+    font-size: 10px;
+}
+
+html body.widestore .lunar_sale_supersavings_label .subtitle {
+    font-size: 14px;
+}
+
+html body.widestore .game_area_description.overflow_allowed {
+    overflow: visible;
+}
+
+html body.widestore .review_developer_response_container .rightcol {
+    width: 450px;
+}
+
+html body.widestore div.rightcol.small {
+    width: calc(27% - 14px);
+}
+
+html body.widestore div.rightcol.large {
+    width: 466px;
+}
+
+html body.widestore .screenshot_carousel .recommended_curator p strong {
+    font-weight: 400;
+}
+
+html body.widestore .quadscreenshot_carousel .recommended_curator p strong {
+    font-weight: 400;
+}
+
+html body.v6.widestore .agegate_wizard .subtitle {
+    font-size: 14px;
+}
+
+html body.widestore .glance_ctn .user_reviews .subtitle {
+    text-transform: uppercase;
+    font-size: 10px;
+    padding-inline-end: 10px;
+    min-width: 94px;
+}
+
+html body.widestore .review_controls .controlblock.formattinghelp {
+    margin-inline-end: 0px;
+}
+
+html body.widestore div.early_access_header .heading p.subtitle {
+    text-transform: none;
+    font-size: 15px;
+}
+
+html body.widestore #review_histogram_rollup_section.recent {
+    width: 100%;
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_description_snippet {
+    overflow: hidden;
+    padding-inline-end: 16px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .tab_item .release_date {
+    display: none;
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .game_description_snippet {
+    overflow: hidden;
+    padding-inline-end: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .discoveryqueue_appwidget {
+    height: 50px;
+    margin-bottom: 10px;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.widestore .recommendation_highlight .header_image {
+    height: 215px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .review_developer_response_container .leftcol {
+    float: inline-start;
+    width: 184px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .review_developer_response_container .rightcol {
+    float: inline-start;
+    width: 450px;
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_icon .game_icon_overlay {
+    position: absolute;
+    top: 0px;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_comingsoon .content {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .franchise_notice .background_image {
+    opacity: 0.5;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game.game_area_purchase_game_dropdown_subscription {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game_wrapper .purchase_type_header_wrapper {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game .game_purchase_action {
+    position: absolute;
+    inset-inline-start: 16px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_comingsoon .game_purchase_action {
+    position: absolute;
+    inset-inline-start: 16px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_offsite_purchase .game_purchase_action {
+    position: absolute;
+    inset-inline-start: 16px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_action_qty .btn_quantity_update {
+    position: absolute;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .btn_addtocart .btn_addtocart_left {
+    position: absolute;
+    top: 0px;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .btn_addtocart .btn_addtocart_right {
+    position: absolute;
+    top: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount .discount_prices {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount .discount_original_price {
+    position: absolute;
+    top: 2px;
+    inset-inline-start: 76px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_ctn {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_icons {
+    position: absolute;
+    top: 8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_play_pause {
+    opacity: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_expand {
+    opacity: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_blocks_twoxtwo .friend_block_holder {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_blocks_twoxtwo .friend_block_avatar {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_blocks_twoxtwo .playerAvatar {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_blocks_grid .friend_block_holder {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .package_totals_area .price {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_already_owned .ds_flag {
+    position: relative;
+    top: 10px;
+    inset-inline-start: -8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_already_owned .master_sub {
+    position: relative;
+    top: 7px;
+    inset-inline-start: -8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_area_friends_want .gift_icon {
+    position: absolute;
+    top: 23px;
+    inset-inline-start: 17px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_area_owned_by_family .family_icon {
+    position: absolute;
+    top: 11px;
+    inset-inline-start: 12px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .volume_slider {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .progress_bar_wrapper {
+    position: absolute;
+    top: 21px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .progress_bar_background {
+    position: absolute;
+    top: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .progress_bar_container {
+    position: absolute;
+    top: 2px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .progress_bar {
+    position: absolute;
+    top: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .steam_curators_grid .steam_curator_followed_icon {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .steam_curators_grid .steam_curator_recommendation_icon {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .steam_curators_grid .steam_curator_border {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .screenshot_popup_modal_footer .previous {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .screenshot_popup_modal_footer .next {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .ds_flag.ds_completetheset {
+    top: -4px;
+    inset-inline-start: 18px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sign_in_ctn .btn {
+    position: relative;
+    top: 5px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .series_seasons .season_selector {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .series_episode .ds_flag {
+    top: 6px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .series_seasons .episode_action_col {
+    position: relative;
+    top: -19px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .referring_curator .avatar {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .referring_curator .curator_info_ctn {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .dropdown_container.hover {
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .ds_options {
+    inset-inline-start: 35px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .vr_required {
+    position: relative;
+    inset-inline-start: 2px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .vr_supported {
+    position: relative;
+    inset-inline-start: 2px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .ds_flag {
+    top: 12px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .responsive_search_name_combined .includes_games_results {
+    position: relative;
+    inset-inline-start: 6px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_platforms .platform_img {
+    opacity: 0.3;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider.slider_text {
+    opacity: 0.2;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider_ctn .handle {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider_ctn .slider_left {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider_ctn .slider_right {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider_left.disabled {
+    opacity: 0.4;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .slider_right.disabled {
+    opacity: 0.4;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_horizontal_minislider_ctn .slider_left {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_horizontal_minislider_ctn .slider_right {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block .discount_aria_label {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block .bundle_base_discount {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block_collapsable .discount_collapse_final_price {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .tab_item .basePriceStrikeout {
+    top: 43%;
+    opacity: 0.7;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .lunar_sale_spacer.lunar_rightspacer {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .spotlight_weeklong_ctn .spotlight_text_overlay {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .large .tab_item {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_game_block .game_capsule {
+    position: absolute;
+    top: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .home_friend_game_block .game_capsule {
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .friend_activity .friend_block_text {
+    position: absolute;
+    top: 6px;
+    inset-inline-start: 48px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .app_tag.not_browseable {
+    opacity: 0.6;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .hover_screenshots .screenshot {
+    position: absolute;
+    opacity: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_hover .hover_arrow_left {
+    position: absolute;
+    top: 48px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_hover .hover_arrow_right {
+    position: absolute;
+    top: 48px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .hover_details_specs .icon {
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .tab_item_cap {
+    position: static;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .main_cluster_content .cluster_maincap_fill {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .cluster_maincap_fill .cluster_maincap_fill_bg {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    opacity: 0.5;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .cluster_maincap_fill .cluster_maincap_fill_header {
+    position: absolute;
+    top: 69px;
+    inset-inline-start: 78px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_capsule .capsule {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_capsule .ds_flag {
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .ds_hover.ds_options {
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_page_background.game {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_page_background.bundle {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .mature_content_filtered.sale {
+    position: absolute;
+    top: -25px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .broadcast_live_stream_icon {
+    position: absolute;
+    top: 5px;
+    inset-inline-start: 5px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .spotlight_content .grantedbymastersub {
+    position: absolute;
+    top: -33px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .capsule .grantedbymastersub {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .screenshot_carousel .background_img {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    opacity: 0.35;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .screenshot_carousel .layout_container {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .main {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .bg {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .appTitle {
+    position: absolute;
+    top: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .discount_block_large {
+    position: absolute;
+    top: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .recommendation_reason {
+    position: absolute;
+    top: auto;
+    inset-inline-start: 8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .carousel_container .arrow {
+    position: absolute;
+    top: calc(50% - 54px);
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore.v7menu .responsive_page_template_content {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_details_specs .icon {
+    position: absolute;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .ratingBar .review_award {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .ratingSummaryHeader .review_source {
+    opacity: 0.5;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .ratingSummaryHeader .majority_deck {
+    opacity: 0.5;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .autumn2016_home .live_streams_ctn {
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.leftcol.large {
+    width: 73%;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.leftcol.small {
+    width: 458px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.rightcol.small {
+    width: calc(27% - 14px);
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.rightcol.large {
+    width: 466px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game_dropdown_left_panel div.discount_pct {
+    height: 32px;
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game div.package_contents_capsules_ctn {
+    display: block;
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_purchase_game div.package_contents_capsule {
+    display: inline-block;
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.myactivity_achievement_img.myactivity_achievement_plusmore {
+    width: auto;
+    height: 32px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore div.main_cluster_content {
+    width: auto;
+    height: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .screenshot_carousel .carousel_items > div {
+    height: 345px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .quadscreenshot_carousel .bg > div {
+    width: 46%;
+    height: 50%;
+    background-size: cover;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .carousel_container .carousel_thumbs > div {
+    width: 15px;
+    height: 9px;
+    display: inline-block;
+    margin: 12px 2px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .curator_page .socialmedia > div {
+    display: inline-block;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_details_specs div.name {
+    display: block;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .block div.linkbar {
+    display: block;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.early_access_banner > .img {
+    position: absolute;
+    top: 0px;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.early_access_header .devnotes {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .bundle_contents_preview a.bundle_contents_preview_item {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore a.bundle_contents_preview_item .ds_flag {
+    top: 20px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .referring_curator .avatar img {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .tab_item_details span.platform_img {
+    opacity: 0.5;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .bundle_contents_preview_item.ds_excluded_by_preferences img {
+    opacity: 0.3;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .home_friend_game_block .game_capsule a {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .dselect_container button.trigger {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .dselect_container button.activetrigger {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .main_cluster_content a.cluster_capsule {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_capsule .capsule > img {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and ( max-width: 500px ) {
+html.responsive body.widestore .dlc_highlight.game_area_dlc_row {
+    display: flex;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.widestore .recommendation_highlight.small_header .header_image {
+    height: 136px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .rightcol .review_developer_response_container .rightcol {
+    width: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .carousel_container .arrow.left {
+    background: linear-gradient( to right, rgba( 0, 0, 0, 0.3) 5%,rgba( 0, 0, 0, 0) 95%);
+    inset-inline-start: -46px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .carousel_container .arrow.right {
+    background: linear-gradient( to right, rgba( 0, 0, 0, 0) 5%,rgba( 0, 0, 0, 0.3) 95%);
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount.small .discount_pct {
+    position: absolute;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount.small .discount_original_price {
+    position: absolute;
+    top: 2px;
+    inset-inline-start: 68px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_play_pause.paused {
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_dlc_row.ds_flagged .ds_flag {
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .dlc_page_purchase_dlc.ds_flagged .ds_flag {
+    inset-inline-start: 15px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .queue_ctn.in_queue .queue_actions_ctn {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .game_area_already_owned.master_sub {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .html5_video_overlay .volume_slider .volume_handle {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .game_area_already_owned.page_content {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore > .perf_timing_area .perf_timing_link {
+    position: absolute;
+    inset-inline-start: 15px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match .match_name {
+    position: absolute;
+    top: 8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_app .match_name {
+    inset-inline-start: 128px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_creator .match_name {
+    inset-inline-start: 53px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_tag .match_name {
+    inset-inline-start: 53px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match .match_subtitle {
+    position: absolute;
+    top: 30px;
+    inset-inline-start: 134px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match .debug_spell_correct_info {
+    position: absolute;
+    top: 30px;
+    inset-inline-start: 200px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match .ds_flag {
+    top: 18px;
+    inset-inline-start: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .main .appTitle .additional_cart_discount {
+    top: -38px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .col.additional_cart_discount_container {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount.additional_cart_discount_container .additional_cart_discount {
+    top: -8px;
+    inset-inline-start: 17px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_discount.additional_cart_discount_container .basePriceStrikeout {
+    top: 36%;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle01 .sparkleStar.star1 {
+    top: -2px;
+    inset-inline-start: 10px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle01 .sparkleStar.star2 {
+    top: 38px;
+    inset-inline-start: 58px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle01 .sparkleStar.star3 {
+    top: 17px;
+    inset-inline-start: 15px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle02 .sparkleStar.star1 {
+    top: -5px;
+    inset-inline-start: 10px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle02 .sparkleStar.star2 {
+    top: 10px;
+    inset-inline-start: 15px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .sparkle02 .sparkleStar.star3 {
+    top: 19px;
+    inset-inline-start: 38px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .large .tab_item .ds_options {
+    inset-inline-start: 210px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .carousel_container .arrow {
+    top: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .store_nav .search_area {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .search_area .search_suggest {
+    top: 35px;
+    inset-inline-start: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .cluster_maincap_fill.package .cluster_maincap_fill_header {
+    top: 89px;
+    inset-inline-start: 43px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .main_cluster_ctn .home_btn.home_customize_btn {
+    position: absolute;
+    top: 10px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .store_capsule.price_inline .discount_block {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .cluster_maincap_fill .cluster_maincap_fill_header {
+    top: 19.5%;
+    inset-inline-start: 12%;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .ds_hover.ds_options {
+    opacity: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .carousel_container .carousel_thumbs {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .carousel_container .carousel_items > *.focus {
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .curator_page.ignored .ignored_banner {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .carousel_container .carousel_thumbs > div {
+    height: 2px;
+    display: none;
+    margin: 12px 3px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore div.early_access_header .devnotes .morebutton {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .bundle_contents_preview a.bundle_contents_preview_item.floated {
+    position: absolute;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_app .match_img img {
+    position: absolute;
+    top: 4px;
+    inset-inline-start: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_creator .match_img img {
+    position: absolute;
+    top: 0px;
+    inset-inline-start: 0px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_suggest .match_tag .match_img img {
+    position: absolute;
+    top: 4px;
+    inset-inline-start: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.v6.widestore .user_reviews_header span.right {
+    position: relative;
+    top: -3px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_area_description .bb_img_ctn .bb_img_expand.gpfocus {
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row.ds_flagged.ds_excluded_by_preferences .search_capsule {
+    opacity: 0.3;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block.tab_item_discount.additional_cart_discount_container .additional_cart_discount {
+    top: -8px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block.discount_block_inline.additional_cart_discount_container .additional_cart_discount {
+    top: -28px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .discount_block.discount_block_inline.additional_cart_discount_container .basePriceStrikeout {
+    top: 32%;
+    inset-inline-start: -2px;
+    opacity: .8;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .col.additional_cart_discount_container .additional_cart_discount {
+    top: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .search_result_row .col.additional_cart_discount_container .basePriceStrikeout {
+    top: 41%;
+    opacity: .8;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_price.price.additional_cart_discount_container .additional_cart_discount {
+    top: -8px;
+    inset-inline-start: -56px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .game_purchase_price.price.additional_cart_discount_container .basePriceStrikeout {
+    top: 36%;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore .carousel_container .arrow.left {
+    inset-inline-start: 0;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .cluster_maincap_fill.package .cluster_maincap_fill_bg.cluster_capsule_image {
+    inset-inline-start: -230px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .curator_cluster_expanded.carousel_container .carousel_items > .curator_page {
+    position: relative;
+    opacity: 1;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .bundle_package_item div.tab_item .prepurchase_price_ctn .tab_item_discount {
+    position: static;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore .home_friend_game_block .game_capsule a.ds_flagged .ds_flag {
+    top: 18px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore html.responsive.rn_mobile_app .store_nav .search_area {
+    position: relative;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore html.responsive.rn_mobile_app .search_area .search_suggest {
+    top: 35px;
+    inset-inline-start: 4px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore #game_highlights {
+    width: auto;
+    height: auto;
+}
+}
+
+@media screen and (max-width: 910px) {
+html body.widestore #game_highlights .rightcol {
+    width: 324px;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.widestore #review_histogram_rollup_section.recent {
+    width: 100%;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.widestore div#store_header .content {
+    width: 940px;
+}
+}
+
+@media screen and (max-width: 910px) {
+html.responsive body.widestore #game_highlights .rightcol {
+    width: auto;
+    height: auto;
+}
+}
+
+@media screen and (max-width: 1215px) and (min-width: 500px) {
+html body.widestore html.responsive.rn_mobile_app div#store_header .content {
+    width: auto;
+}
+}

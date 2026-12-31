@@ -1,0 +1,81 @@
+/* Friends list and chat windows. Their look of June 2018 comes from Steam's own style files and friends-2018.css.
+   Here is only what those two do not know: parts that have another name today, and rules Steam added later. */
+
+/* ---- Your own name on top ---- */
+
+.friendListHeaderContainer {
+    box-shadow: none;
+}
+
+.currentUserContainer {
+    padding-inline-end: 0;
+}
+
+.currentUserAvatar,
+.currentUserAvatar img {
+    border-radius: 0;
+}
+
+.currentUserContainer .DiM-YEuAiRQ- {
+    font-size: 15px;
+    font-weight: 400;
+    text-shadow: 1px 1px 4px #000;
+}
+
+/* ---- Bars and groups ---- */
+
+.socialListTab,
+.socialListTab .tabLabel {
+    font-weight: 400;
+}
+
+.friendsListSectionTitle.chatSectionTitle .groupChatSectionTitle {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.friendGroup .groupName {
+    padding-block: 0;
+}
+
+/* ---- Friends who are offline ---- */
+
+.friend.offline .DiM-YEuAiRQ- {
+    color: #7a7a7a;
+}
+
+.friend.offline .KzNkmPbkAaI-,
+.friend.offline .KzNkmPbkAaI- * {
+    color: #555;
+}
+
+/* ---- Chat ---- */
+
+.chatTabList .chatTab {
+    border: 0;
+    border-radius: 2px 2px 0 0;
+}
+
+.chatWindow .chatEntry {
+    padding-inline: 10px 6px;
+}
+
+.chatWindow .chatEntry form {
+    margin-bottom: 0;
+}
+
+/* ---- Windows such as "Create a new chat" ---- */
+
+.friendsui-container .DialogHeader {
+    margin-bottom: 0;
+}
+
+.friendsui-container .DialogInput {
+    font-weight: 400;
+}
+
+.friendsui-container .DialogFooter {
+    margin-inline-end: 26px;
+    padding-top: 0;
+}

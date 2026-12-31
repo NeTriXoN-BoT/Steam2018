@@ -1,0 +1,37 @@
+/* Notifications in the corner: a dark box with a thin blue edge at the bottom and right. */
+
+.CXb21c2ZXTU- {
+    box-sizing: border-box;
+    font-family: var(--s18-font);
+    background:
+        linear-gradient(90deg, var(--s18-client), rgb(24, 53, 82)) 0 100% / 100% 1px no-repeat,
+        linear-gradient(var(--s18-client), rgb(24, 53, 82)) 100% 0 / 1px 100% no-repeat,
+        linear-gradient(var(--s18-client), var(--s18-client)) 0 0 / 100% 1px no-repeat,
+        linear-gradient(var(--s18-client), var(--s18-client)) 0 0 / 1px 100% no-repeat,
+        linear-gradient(var(--s18-dialog), var(--s18-client) 80px);
+    border-radius: 0;
+}
+
+/* no Steam logo glowing behind the text */
+.CXb21c2ZXTU- .FVX0fiKw0DU- {
+    display: none;
+}
+
+/* and no blue glow under the mouse */
+.CXb21c2ZXTU-::before {
+    display: none;
+}
+
+.CXb21c2ZXTU- .eemnb-pzGzA- {
+    color: var(--s18-ingame);
+    font-size: 10px;
+}
+
+.CXb21c2ZXTU- ._3u6u4ZH3VLQ- {
+    color: var(--s18-online);
+}
+
+/* the game's name was blue, as in the original file */
+.CXb21c2ZXTU- .cfYT-RvHPnk- + .uxNRiRH0W-8- {
+    color: var(--s18-online);
+}

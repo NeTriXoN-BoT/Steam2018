@@ -1,0 +1,100 @@
+/* Colours and sizes of the 2017-2019 client. Names follow the old style file. */
+:root {
+    /* Liberation Sans has the same letter widths and stands in for Arial on Linux */
+    --s18-font: Arial, "Liberation Sans", Helvetica, "Noto Sans", sans-serif;
+
+    /* text */
+    --s18-text: rgb(200, 208, 220);
+    --s18-text2: rgb(178, 186, 196);
+    --s18-text-hover: rgb(213, 217, 234);
+    --s18-text-disabled: rgb(102, 106, 112);
+    --s18-label: rgb(168, 172, 179);
+    --s18-label2: rgb(107, 112, 123);
+    --s18-label-disabled: rgb(109, 115, 126);
+    --s18-label-focus: rgb(197, 203, 216);
+    --s18-glow-hover: rgb(100, 110, 125);
+    --s18-glow-selected: rgb(163, 173, 186);
+
+    /* surfaces */
+    --s18-client-top: rgb(25, 32, 46);
+    --s18-client: rgb(18, 26, 42);
+    --s18-grouper: rgb(40, 46, 54);
+    --s18-dialog: rgb(42, 46, 51);
+    --s18-sheet: rgb(50, 55, 61);
+    --s18-almost-black: rgb(22, 25, 28);
+    --s18-panel: rgba(31, 35, 41, 0.706);
+    --s18-play-panel: rgba(0, 13, 40, 0.608);
+    --s18-title-focus: rgba(14, 31, 56, 0.314);
+    --s18-divider: rgb(76, 84, 93);
+
+    /* controls */
+    --s18-button-top: rgb(67, 73, 83);
+    --s18-button-hover: rgb(86, 93, 106);
+    --s18-button-focus: rgb(89, 97, 110);
+    --s18-face: rgba(98, 108, 119, 0.078);
+    --s18-face-disabled: rgba(86, 93, 106, 0.06);
+    --s18-face-hover: rgba(86, 93, 106, 0.94);
+    --s18-gutter: rgb(53, 59, 66);
+    --s18-button-default: rgb(89, 97, 110);
+    --s18-border-disabled: rgb(112, 120, 136);
+    --s18-icon-colour: rgb(176, 174, 174);
+    --s18-border: rgb(75, 84, 102);
+    --s18-border-focus: rgb(125, 133, 148);
+    --s18-glyph: rgb(98, 108, 119);
+    --s18-focus: rgb(25, 55, 84);
+    --s18-progress: rgb(61, 102, 143);
+    --s18-text-select: rgb(73, 86, 110);
+
+    /* menus */
+    --s18-menu-top: rgb(56, 60, 68);
+    --s18-menu: rgb(41, 45, 51);
+    --s18-menu-border: rgb(26, 31, 40);
+
+    /* accents */
+    --s18-blue: rgb(71, 148, 179);
+    --s18-launch-hover: rgb(119, 215, 250);
+    --s18-launch-top: rgb(83, 172, 204);
+    --s18-launch: rgb(54, 125, 153);
+    --s18-updating: rgb(76, 159, 191);
+    --s18-updating-hover: rgb(118, 202, 235);
+    --s18-red: rgb(173, 69, 71);
+    --s18-mail: rgb(27, 44, 61);
+    --s18-mail-hover: rgb(35, 55, 75);
+    --s18-mail-new: rgb(92, 126, 16);
+    --s18-mail-new-hover: rgb(126, 166, 75);
+    --s18-news: rgb(61, 146, 175);
+
+    /* friends */
+    --s18-ingame: rgb(144, 186, 60);
+    --s18-ingame-hover: rgb(182, 235, 76);
+    --s18-online: rgb(84, 165, 196);
+    --s18-online-hover: rgb(104, 203, 242);
+    --s18-offline: rgb(127, 127, 127);
+    --s18-offline-hover: rgb(185, 185, 185);
+    --s18-golden: rgb(255, 255, 99);
+
+    /* small pictures: arrows, grip dots, marks and window buttons in the sizes of the old ones */
+    --s18-i-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' shape-rendering='crispEdges' fill='%23b0aeae'%3E%3Cpath d='M0 0h7v1H6v1H5v1H4v1H3V3H2V2H1V1H0z'/%3E%3C/svg%3E");
+    --s18-i-down-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' shape-rendering='crispEdges' fill='%23e5e4dc'%3E%3Cpath d='M0 0h7v1H6v1H5v1H4v1H3V3H2V2H1V1H0z'/%3E%3C/svg%3E");
+    --s18-i-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' shape-rendering='crispEdges' fill='%23b0aeae'%3E%3Cpath d='M3 0h1v1h1v1h1v1h1v1H0V3h1V2h1V1h1z'/%3E%3C/svg%3E");
+    --s18-i-up-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4' shape-rendering='crispEdges' fill='%23e5e4dc'%3E%3Cpath d='M3 0h1v1h1v1h1v1h1v1H0V3h1V2h1V1h1z'/%3E%3C/svg%3E");
+    --s18-i-left: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7' shape-rendering='crispEdges' fill='%23b0aeae'%3E%3Cpath d='M3 0h1v7H3V6H2V5H1V4H0V3h1V2h1V1h1z'/%3E%3C/svg%3E");
+    --s18-i-left-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7' shape-rendering='crispEdges' fill='%23e5e4dc'%3E%3Cpath d='M3 0h1v7H3V6H2V5H1V4H0V3h1V2h1V1h1z'/%3E%3C/svg%3E");
+    --s18-i-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7' shape-rendering='crispEdges' fill='%23b0aeae'%3E%3Cpath d='M0 0h1v1h1v1h1v1h1v1H3v1H2v1H1v1H0z'/%3E%3C/svg%3E");
+    --s18-i-right-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7' shape-rendering='crispEdges' fill='%23e5e4dc'%3E%3Cpath d='M0 0h1v1h1v1h1v1h1v1H3v1H2v1H1v1H0z'/%3E%3C/svg%3E");
+    --s18-i-grip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' shape-rendering='crispEdges'%3E%3Cpath fill='%23d7d6d5' d='M0 0h1v1H0zM2 0h1v1H2zM4 0h1v1H4zM6 0h1v1H6z'/%3E%3Cpath fill='%23cecdcd' d='M0 2h1v1H0zM2 2h1v1H2zM4 2h1v1H4zM6 2h1v1H6z'/%3E%3Cpath fill='%23c4c3c2' d='M0 4h1v1H0zM2 4h1v1H2zM4 4h1v1H4zM6 4h1v1H6z'/%3E%3Cpath fill='%23b9b8b7' d='M0 6h1v1H0zM2 6h1v1H2zM4 6h1v1H4zM6 6h1v1H6z'/%3E%3C/svg%3E");
+    --s18-i-grip-hover: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' shape-rendering='crispEdges'%3E%3Cpath fill='%23f2f2f2' d='M0 0h1v1H0zM2 0h1v1H2zM4 0h1v1H4zM6 0h1v1H6z'/%3E%3Cpath fill='%23f2f2f2' d='M0 2h1v1H0zM2 2h1v1H2zM4 2h1v1H4zM6 2h1v1H6z'/%3E%3Cpath fill='%23f2f2f2' d='M0 4h1v1H0zM2 4h1v1H2zM4 4h1v1H4zM6 4h1v1H6z'/%3E%3Cpath fill='%23f2f2f2' d='M0 6h1v1H0zM2 6h1v1H2zM4 6h1v1H4zM6 6h1v1H6z'/%3E%3C/svg%3E");
+    --s18-i-radio: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='3.5' fill='%23f2f2f2'/%3E%3C/svg%3E");
+    --s18-i-menu-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9' fill='%23bbb'%3E%3Cpath d='M0 3.4 1.2 3 3.2 5.4 7.6.4 9 .2v2.4L3.6 8.6H3L0 5.6z'/%3E%3C/svg%3E");
+    --s18-i-wait: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' stroke='%23e0dedb' stroke-width='2.4'%3E%3Cpath opacity='1' d='M10.0 5.4 10.0 1.0'/%3E%3Cpath opacity='0.38' d='M13.3 6.7 16.4 3.6'/%3E%3Cpath opacity='0.38' d='M14.6 10.0 19.0 10.0'/%3E%3Cpath opacity='0.38' d='M13.3 13.3 16.4 16.4'/%3E%3Cpath opacity='0.38' d='M10.0 14.6 10.0 19.0'/%3E%3Cpath opacity='0.42' d='M6.7 13.3 3.6 16.4'/%3E%3Cpath opacity='0.5' d='M5.4 10.0 1.0 10.0'/%3E%3Cpath opacity='0.72' d='M6.7 6.7 3.6 3.6'/%3E%3C/svg%3E");
+    --s18-i-close: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='9' fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='m.8.4 8.4 8.2M9.2.4.8 8.6'/%3E%3C/svg%3E");
+    --s18-i-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='9'%3E%3Cpath fill-rule='evenodd' d='M0 0h10v9H0zM1 2v6h8V2z'/%3E%3C/svg%3E");
+    --s18-i-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='9'%3E%3Cpath fill-rule='evenodd' d='M0 2h8v7H0zM1 4v4h6V4z'/%3E%3Cpath opacity='.6' d='M2 0h8v7H8V6h1V1H3v1H2z'/%3E%3C/svg%3E");
+    --s18-i-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='9'%3E%3Cpath d='M1 8h8v1H1z'/%3E%3Cpath opacity='.12' d='M1 7h8v1H1z'/%3E%3C/svg%3E");
+
+    /* old layout sizes */
+    --s18-list-width: 275px;
+    --s18-bar-height: 26px;
+    --s18-footer-height: 60px;
+    --s18-links-width: 150px;
+}

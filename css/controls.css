@@ -1,0 +1,715 @@
+/* Buttons, text boxes, scrollbars and menus, shared by every window. */
+
+/* ---- Text ---- */
+
+body,
+.DialogButton,
+.DialogInput,
+.DialogLabel,
+.DialogBody,
+.DialogHeader,
+.contextMenuItem {
+    font-family: var(--s18-font) !important;
+}
+
+/* Steam's newest parts take their font from here. Friends, chat and Big Picture keep their own */
+:root:not(.friendsui-container):not(:has(> body.kBIL-0iNhLM-)) {
+    --font-family: var(--s18-font);
+}
+
+::selection {
+    color: #fff;
+    background: var(--s18-text-select);
+}
+
+/* ---- Scrollbars ----
+   A column of 19px. What is drawn in it is 13px wide, 2px from the left and 4px from the right:
+   faint boxes for both arrows and the handle, and a gutter that fades out after 200px. */
+
+* {
+    scrollbar-width: auto !important;
+    scrollbar-color: auto !important;
+}
+
+::-webkit-scrollbar {
+    width: 19px !important;
+    height: 19px !important;
+    background: transparent !important;
+}
+
+::-webkit-scrollbar-corner {
+    background: transparent !important;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent !important;
+    border: 0 solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+::-webkit-scrollbar-track:vertical {
+    background: linear-gradient(var(--s18-gutter), transparent) 2px 4px / 13px 194px no-repeat !important;
+}
+
+::-webkit-scrollbar-track:horizontal {
+    background: linear-gradient(90deg, var(--s18-gutter), transparent) 4px 5px / 194px 11px no-repeat !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--s18-face) !important;
+    background-image: var(--s18-i-grip) !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-clip: padding-box !important;
+    border: 0 solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+::-webkit-scrollbar-thumb:vertical {
+    min-height: 30px;
+    border-width: 4px 4px 4px 2px !important;
+}
+
+::-webkit-scrollbar-thumb:horizontal {
+    min-width: 30px;
+    border-width: 5px 1px 3px 2px !important;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+    background-color: var(--s18-face-hover) !important;
+    background-image: var(--s18-i-grip-hover) !important;
+}
+
+::-webkit-scrollbar-button:single-button {
+    --box: var(--s18-face);
+    display: block !important;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+::-webkit-scrollbar-button:single-button:hover {
+    --box: var(--s18-face-hover);
+}
+
+::-webkit-scrollbar-button:single-button:vertical {
+    width: 19px;
+    height: 21px;
+}
+
+::-webkit-scrollbar-button:single-button:horizontal {
+    width: 19px;
+    height: 19px;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background-image: var(--s18-i-up), linear-gradient(var(--box), var(--box));
+    background-position: 5px 10px, 2px 3px;
+    background-size: 7px 4px, 13px 18px;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+    background-image: var(--s18-i-up-hover), linear-gradient(var(--box), var(--box));
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    background-image: var(--s18-i-down), linear-gradient(var(--box), var(--box));
+    background-position: 5px 7px, 2px 0;
+    background-size: 7px 4px, 13px 17px;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:hover {
+    background-image: var(--s18-i-down-hover), linear-gradient(var(--box), var(--box));
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement {
+    background-image: var(--s18-i-left), linear-gradient(var(--box), var(--box));
+    background-position: 8px 7px, 2px 5px;
+    background-size: 4px 7px, 17px 11px;
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement:hover {
+    background-image: var(--s18-i-left-hover), linear-gradient(var(--box), var(--box));
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment {
+    background-image: var(--s18-i-right), linear-gradient(var(--box), var(--box));
+    background-position: 7px 7px, 0 5px;
+    background-size: 4px 7px, 19px 11px;
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment:hover {
+    background-image: var(--s18-i-right-hover), linear-gradient(var(--box), var(--box));
+}
+
+/* ---- Buttons ---- */
+
+.DialogButton {
+    min-height: 25px;
+    padding: 0 10px 0 7px !important;
+    color: var(--s18-text) !important;
+    font-size: 10px !important;
+    font-weight: 400 !important;
+    line-height: 25px !important;
+    text-align: start !important;
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet)) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.DialogButton.Primary {
+    color: var(--s18-text-hover) !important;
+    background: linear-gradient(var(--s18-button-default), var(--s18-sheet)) !important;
+}
+
+.DialogButton:hover:not(.Disabled):not(:disabled) {
+    color: var(--s18-text-hover) !important;
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet)) !important;
+}
+
+.DialogButton:focus-visible:not(.Disabled):not(:disabled) {
+    color: var(--s18-text-hover) !important;
+    background: linear-gradient(var(--s18-button-focus), var(--s18-sheet)) !important;
+}
+
+.DialogButton:active:not(.Disabled):not(:disabled) {
+    background: linear-gradient(var(--s18-dialog), var(--s18-sheet)) !important;
+}
+
+.DialogButton.Disabled,
+.DialogButton:disabled {
+    color: var(--s18-label-disabled) !important;
+    background: var(--s18-face-disabled) !important;
+    opacity: 1 !important;
+}
+
+/* ---- Text boxes ---- */
+
+.DialogInput,
+.DialogTextInputBase {
+    color: var(--s18-text) !important;
+    font-size: 11px !important;
+    background: transparent !important;
+    border: 1px solid var(--s18-border) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.DialogInput:focus,
+.DialogTextInputBase:focus {
+    color: var(--s18-text-hover) !important;
+    border-color: var(--s18-border-focus) !important;
+}
+
+:is(.DialogInput, .DialogTextInputBase):is(:disabled, .Disabled) {
+    color: var(--s18-text-disabled) !important;
+    background: var(--s18-face-disabled) !important;
+    border-color: var(--s18-border-disabled) !important;
+    opacity: 1;
+}
+
+:is(.DialogInput, .DialogTextInputBase)::placeholder {
+    color: var(--s18-label-disabled);
+    font-style: italic;
+    opacity: 1;
+}
+
+input.DialogInput {
+    min-height: 0;
+    padding: 4px 6px;
+    line-height: 14px;
+}
+
+/* ---- Drop-down lists: filled like a button, a thin line in front of the arrow ---- */
+
+.DialogDropDown {
+    padding-inline: 8px !important;
+    color: var(--s18-text) !important;
+    font-size: 11px !important;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet)) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.DialogDropDown:is(:hover, :focus, .Active, .gpfocus) {
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet)) !important;
+}
+
+.DialogDropDown.Disabled {
+    color: var(--s18-label-disabled) !important;
+    background: var(--s18-face-disabled) !important;
+}
+
+/* ---- Menus: "Menu", "MenuItem" and "MenuSeparator" of steam.styles ----
+   .JFSzUCtMXFw- is the box, .n2n5yuvfD-s- its content, ._1PjdoSdI-Ds- and .TeCmREWVgIQ- are dividers */
+
+:is(.contextMenu, .JFSzUCtMXFw-) {
+    padding: 0 !important;
+    background: none !important;
+    border-radius: 0 !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5) !important;
+}
+
+:is(.contextMenuContents, .n2n5yuvfD-s-) {
+    box-sizing: border-box;
+    padding: 2px !important;
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu) 140px) var(--s18-menu) !important;
+    border: 1px solid var(--s18-menu-border) !important;
+    border-radius: 0 !important;
+}
+
+/* menu rows as close together as they used to be */
+.contextMenuItem {
+    min-height: 0 !important;
+    padding: 3px 22px 3px 10px !important;
+    color: var(--s18-label) !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    line-height: 17px !important;
+    background: none !important;
+    border: 0 !important;
+}
+
+.contextMenuItem:is(:hover, .Focused, .active, ._1Zkw8Hwe0PE-) {
+    color: #fff !important;
+    background: none !important;
+}
+
+.contextMenuItem:is(.disabled, .Disabled),
+.contextMenuItem:is(.disabled, .Disabled):hover {
+    color: var(--s18-label-disabled) !important;
+}
+
+/* an entry with further entries: the arrow at the right */
+.contextMenuItem._14S4-KzfcFY- {
+    padding-inline-end: 4px !important;
+}
+
+.contextMenuItem .SVGIcon_DownArrowContextMenu {
+    fill: currentColor !important;
+}
+
+.contextMenuItemHR,
+.TeCmREWVgIQ-,
+._1PjdoSdI-Ds- {
+    flex: none;
+    box-sizing: border-box;
+    width: auto;
+    height: 1px;
+    margin: 3px 4px 3px 0;
+    background: var(--s18-divider);
+    border: 0;
+}
+
+/* ---- An opened drop-down list is a menu too: .AWM2T-sfNd0- is the box, .S7ceo4XABGY- one choice, .HqQV85GkSvw- a divider ---- */
+
+:root:not(.friendsui-container, .s18-big) .AWM2T-sfNd0-._DialogInputContainer._DialogInputContainer {
+    box-sizing: border-box;
+    margin: 1px 0 !important;
+    padding: 2px;
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu) 140px) var(--s18-menu) !important;
+    border: 1px solid var(--s18-menu-border) !important;
+    border-radius: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5) !important;
+}
+
+:root:not(.friendsui-container, .s18-big) .S7ceo4XABGY- {
+    min-height: 0;
+    padding: 3px 8px 3px 5px;
+    color: var(--s18-label);
+    font: 400 11px/17px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+    overflow-wrap: anywhere;
+    background: none;
+}
+
+:root:not(.friendsui-container, .s18-big) .S7ceo4XABGY-:is(:hover, :focus, [aria-selected="true"]) {
+    color: #fff;
+    background: none;
+}
+
+:root:not(.friendsui-container, .s18-big) .HqQV85GkSvw- {
+    min-height: 0;
+    height: 1px;
+    margin: 3px 4px 3px 0;
+    padding: 0;
+    background: var(--s18-divider);
+}
+
+/* ---- Menus of friends and chat: they had their own look (clientui/css/shared_application.css of 2018) ---- */
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) :is(.contextMenuContents, .n2n5yuvfD-s-) {
+    padding: 4px !important;
+    font: 400 14px/20px "Motiva Sans", Arial, Helvetica, sans-serif;
+    background: radial-gradient(ellipse farthest-corner at 50% 0%, rgb(60, 64, 71) 0%, rgb(60, 64, 71) 50%, rgb(51, 54, 61) 100%) !important;
+    border: 0 !important;
+}
+
+.friendsui-container .JFSzUCtMXFw- {
+    box-shadow: 0 10px 32px 0 rgba(0, 0, 0, 0.67) !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem {
+    min-width: 120px;
+    padding: 4px 6px !important;
+    color: #9ca4a7 !important;
+    font: inherit !important;
+    border-top: 0.5px solid rgba(0, 0, 0, 0.5) !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) :is(.contextMenuItem:first-child, .contextMenuSectionContent .contextMenuItem) {
+    border-top-color: transparent !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem:is(:hover, .active, ._1Zkw8Hwe0PE-):not(.disabled, .contextMenuUnselectable) {
+    color: #b8c5c9 !important;
+    background: rgb(90, 96, 105) !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem.disabled {
+    color: #6b7072 !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem.menuChecked {
+    color: #6dcff6 !important;
+}
+
+/* the blue bar beside the chosen status; no extra dividers, every entry has its own line */
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .menuChecked > .contextMenuCheckMark {
+    display: block;
+    top: 5px;
+    inset-inline-start: 0;
+    background-color: rgb(109, 207, 246);
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) :is(._1PjdoSdI-Ds-, .TeCmREWVgIQ-) {
+    display: none;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem.contextMenuGameOptions {
+    padding-inline-start: 32px !important;
+}
+
+:is(.friendsui-container .JFSzUCtMXFw-, .JFSzUCtMXFw-:has(.friendsContextMenu)) .contextMenuItem.contextMenuPlayButton {
+    padding-inline-start: 6px !important;
+}
+
+/* ---- Tooltips: a plain dark box ---- */
+
+.sT2QLMTaLYc-,
+.DfVfulWxy6w-,
+.da3-q7PH8EY- {
+    padding: 4px 8px 5px 6px;
+    color: var(--s18-text);
+    font: 11px/14px var(--s18-font);
+    letter-spacing: 0;
+    text-shadow: none;
+    background: var(--s18-menu-top);
+    border-radius: 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ---- Radio buttons: a ring with a white dot ---- */
+
+input[type="radio"] {
+    appearance: none;
+    box-sizing: border-box;
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    background: center no-repeat;
+    border: 1px solid #999;
+    border-radius: 50%;
+    outline: 0;
+}
+
+input[type="radio"]:checked {
+    background-image: var(--s18-i-radio);
+}
+
+input[type="radio"]:is(:hover, :focus-visible) {
+    border-color: #b4b4b4;
+}
+
+input[type="radio"]:disabled {
+    border-color: #4a4a4a;
+    opacity: 0.6;
+}
+
+/* ---- CheckButton and ListPanelCheckBox ----
+   Steam uses several widgets for this. Keep the original focus, click and
+   keyboard targets. Only the small square and its contents change. */
+
+:is(.afIqIzaVohw-, .AZmUeQj5Llg-, ._0O9XQ4NvNgg-, .DialogCheckbox, .DialogToggleField_OptionPanel,
+    .DialogRoundCheckboxField_Control, .iOKN2zGTVXQ-, .s18-pref-indicator, input[type="checkbox"]) {
+    appearance: none !important;
+    box-sizing: border-box !important;
+    flex: none !important;
+    width: var(--s18-check-size, 15px) !important;
+    min-width: var(--s18-check-size, 15px) !important;
+    height: var(--s18-check-size, 15px) !important;
+    min-height: var(--s18-check-size, 15px) !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 1px solid var(--s18-edge, #676767) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transition: none !important;
+    scale: none !important;
+    outline: none !important;
+}
+
+.afIqIzaVohw-, .AZmUeQj5Llg-, .DialogToggleField_OptionPanel {
+    margin: 0;
+}
+
+.DialogToggleField_NewUIContainer, .DialogRoundCheckboxField {
+    height: 15px;
+    width: 15px;
+}
+
+.DialogToggleField._DialogInputContainer, .rSf9Bk02W2U- {
+    gap: 9px;
+}
+
+.DialogCheckbox_Container > .DialogCheckbox,
+.DialogRoundCheckboxField_Container.WithLabel .DialogRoundCheckboxField {
+    margin-inline-end: 9px;
+}
+
+:is(.DialogCheckbox_Container, .DialogRoundCheckboxField_Container.WithLabel) .DialogToggle_Label {
+    color: var(--s18-label);
+    font: 11px/15px var(--s18-font);
+}
+
+/* Hide the sliding knob, the on/off text and the animated check glyphs. */
+.afIqIzaVohw- > :is(.mF7P-GaWW84-, .MGJwtg4H5Gw-),
+.afIqIzaVohw-::after,
+.AZmUeQj5Llg- > :is(.TGphxcMOj6Q-, ._9dCz1-niBHE-),
+._0O9XQ4NvNgg- > *,
+.DialogToggleField_OptionPanel > .DialogToggleField_Option,
+.DialogRoundCheckboxField_OuterCircle,
+.DialogCheckbox > :is(svg, .DialogCheck),
+.iOKN2zGTVXQ- > svg,
+.ext-links-toggle input[type="checkbox"]::after {
+    display: none !important;
+}
+
+:is(.afIqIzaVohw-, .AZmUeQj5Llg-, .DialogCheckbox, .DialogCheckbox_Container,
+    .DialogRoundCheckboxField_Container, .DialogToggleField, .rSf9Bk02W2U-, .s18-login-pref, ._9ehBJOSNpjY-,
+    input[type="checkbox"]):is(:hover, :focus-within, .gpfocus) {
+    --s18-edge: #929292;
+}
+
+:is(.DialogCheckbox_Container, .DialogRoundCheckboxField_Container, .DialogToggleField,
+    .rSf9Bk02W2U-):is(:hover, :focus-within) .DialogToggle_Label {
+    color: var(--s18-text-hover);
+}
+
+:is(.afIqIzaVohw-, .AZmUeQj5Llg-, .DialogCheckbox, .DialogCheckbox_Container,
+    .DialogRoundCheckboxField_Container, .DialogToggleField, .rSf9Bk02W2U-, input[type="checkbox"]):is(
+    .Disabled, :disabled, [aria-disabled="true"], .tZJ0p3KkoMw-, .h-6omscqZ1U-, .W-krBS4he0U-) {
+    --s18-edge: #4a4a4a;
+    --s18-ink: #919191;
+    cursor: default;
+    opacity: 1 !important;
+    filter: none;
+}
+
+:is(.DialogCheckbox_Container, .DialogRoundCheckboxField_Container, .DialogToggleField).Disabled .DialogToggle_Label {
+    color: var(--s18-text-disabled);
+    opacity: 1;
+}
+
+:is(.afIqIzaVohw-[aria-checked="true"], .afIqIzaVohw-.kYWJ-fTvdPQ-,
+    .AZmUeQj5Llg-:has(> ._4C5QmCMW3EU-), .DialogCheckbox.Active,
+    .DialogToggleField_OptionPanel:has(> .On.Active), .DialogRoundCheckboxField_Control.Active,
+    ._0O9XQ4NvNgg-[aria-checked="true"],
+    .rSf9Bk02W2U-[aria-checked="true"] > .iOKN2zGTVXQ-, .s18-pref-indicator[data-checked="true"],
+    input[type="checkbox"]:checked)::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--s18-ink, #f2f2f2);
+    clip-path: polygon(14% 37%, 39% 61%, 86% 9%, 86% 45%, 39% 95%, 14% 70%);
+    pointer-events: none;
+}
+
+:is(.rSf9Bk02W2U-[aria-checked="mixed"] > .iOKN2zGTVXQ-, .DialogCheckbox[aria-checked="mixed"],
+    .afIqIzaVohw-[aria-checked="mixed"], input[type="checkbox"]:indeterminate)::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--s18-ink, #f2f2f2);
+    clip-path: inset(19%);
+    opacity: .75;
+}
+
+/* ---- Waiting: eight strokes that turn step by step ---- */
+
+.SteamLogoThrobber .SVGIcon_Throbber {
+    display: none;
+}
+
+.SteamLogoThrobber::before {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin: auto;
+    background: var(--s18-i-wait) center / contain no-repeat;
+    animation: s18-wait 0.8s steps(8) infinite;
+}
+
+.SteamLogoThrobber:is(.large, .xlarge)::before {
+    width: 32px;
+    height: 32px;
+}
+
+@keyframes s18-wait {
+    to {
+        rotate: 360deg;
+    }
+}
+
+/* ---- Desktop sliders ----
+   VGUI used an 8 x 16 handle and a 4px track. Keep the larger hit area,
+   value transforms, notches and reset marker of today's Steam. */
+:root {
+    --s18-track: linear-gradient(#1b1e22, #262a2e);
+    --s18-track-edge: inset 0 1px #16191c, 0 1px #494f56;
+    --s18-thumb: var(--s18-label);
+}
+
+:is(.SliderControlPanelGroup, .DialogSlider_Container, ._0hkFFtEKd8o-, input[type="range"]):is(:hover, :focus-within, .gpfocuswithin) {
+    --s18-thumb: var(--s18-text);
+}
+
+:is(.SliderControl, .DialogSlider_Slider, ._7oKujRBWBjo-, input[type="range"]):active {
+    --s18-thumb: var(--s18-text-hover);
+}
+
+.Ct1W6wKv3q8-._3xlF3xf0oqs- .SliderControl, .DialogSlider_Container.Disabled .DialogSlider_Slider,
+.InlineVolume.Muted .DialogSlider_Slider, ._0hkFFtEKd8o-[aria-disabled="true"] ._7oKujRBWBjo-,
+input[type="range"]:disabled {
+    --s18-thumb: var(--s18-text-disabled);
+    cursor: default;
+}
+
+/* Steam measures the handle when a drag starts. Its CSS variable must match
+   that measurement, including for the mirrored track in RTL languages. */
+.SliderControl:has(> .SliderHandleContainer > ._1MCEBwX9aDk-) {
+    --slider-handle-width: 8px !important;
+}
+
+.SliderControl > .SliderHandleContainer:has(> ._1MCEBwX9aDk-) {
+    top: 50%;
+    height: 16px;
+    margin: -8px 0 0;
+}
+
+.SliderControl > .SliderHandleContainer > ._1MCEBwX9aDk-,
+.DialogSlider_Slider .DialogSlider_Grabber, ._0hkFFtEKd8o- .GQmysqJfjG0- {
+    box-sizing: border-box !important;
+    width: 8px !important;
+    height: 16px !important;
+    background: var(--s18-thumb) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+}
+
+.SliderControl > .SliderHandleContainer > ._1MCEBwX9aDk- {
+    margin: 0 !important;
+}
+
+.SliderControl:has(> .SliderHandleContainer > ._1MCEBwX9aDk-) > .SliderTrack:not([style*="gradient"]),
+.DialogSlider_Slider::before, ._0hkFFtEKd8o- .SfXKOOd0Sto- {
+    height: 4px !important;
+    background: var(--s18-track) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--s18-track-edge) !important;
+}
+
+.SliderControl:has(> .SliderHandleContainer > ._1MCEBwX9aDk-) > .SliderTrack::before,
+.DialogSlider_Slider .DialogSlider_Value, ._0hkFFtEKd8o- .KqhOexCat44- {
+    background: transparent !important;
+}
+
+.SliderControlPanelGroup ._8QUbXerP35s- {
+    width: 1px;
+    height: 5px;
+    background: var(--s18-glyph);
+}
+
+.SliderControlPanelGroup .lIytNTWn4Pk- {
+    color: var(--s18-label);
+    font: 10px/12px var(--s18-font);
+    padding-top: 2px;
+    letter-spacing: 0;
+}
+
+.DialogSlider_Container .DialogSlider_Slider {
+    height: 20px;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+.DialogSlider_Slider::before {
+    content: "";
+    position: absolute;
+    inset: 50% 0 auto;
+    margin-top: -2px;
+    pointer-events: none;
+}
+
+.DialogSlider_Slider .DialogSlider_Grabber {
+    top: 50% !important;
+    margin: -8px 0 0;
+    margin-inline-start: -4px;
+}
+
+input[type="range"] {
+    appearance: none;
+    height: 20px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 0;
+    background: var(--s18-track);
+    box-shadow: var(--s18-track-edge);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 8px;
+    height: 16px;
+    margin-top: -6px;
+    border: none;
+    border-radius: 0;
+    background: var(--s18-thumb);
+}
+
+input[type="range"]:focus-visible, ._0hkFFtEKd8o- .GQmysqJfjG0-:focus-visible,
+.DialogSlider_Container:focus-visible .DialogSlider_Slider,
+.SliderControlPanelGroup :is(.gpfocus, :focus-visible) .SliderControl {
+    outline: 1px dotted var(--s18-border-focus);
+    outline-offset: 1px;
+}

@@ -1,0 +1,770 @@
+/* Library: the two thin bars, the list column and the rows of the game list. */
+
+.HlxcAb-IEBU-.Bxv-rzq11qA- ._1vRnipgcEJM- {
+    height: 2px;
+    min-height: 2px;
+}
+
+.uht8-6ZJUF0- {
+    width: var(--s18-list-width);
+    overflow: visible;
+}
+
+.jsz9DAW75D8- {
+    position: relative;
+    /* Search and filters share a row. The next rows are active filters and the game list. */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 108px));
+    grid-template-rows: calc(var(--s18-bar-height) + 5px) auto minmax(0, 1fr);
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black) 432px) var(--s18-almost-black);
+}
+
+.O6-bj2KvXcU- {
+    background: transparent;
+}
+
+.jsz9DAW75D8- > :not(.OMX-rn-oGME-, .jMO7czlJARs-, ._74kpZ34FrZw-) {
+    grid-column: 1 / -1;
+    min-height: 0;
+}
+
+/* the game page starts below the VIEW bar */
+._5vCM-W9orgY- {
+    height: calc(100% - var(--s18-bar-height) - 5px);
+    margin-top: calc(var(--s18-bar-height) + 5px);
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
+}
+
+/* ---- Left bar: search, then GAMES ---- */
+
+.jMO7czlJARs- {
+    grid-area: 1 / 1;
+    min-width: 0;
+    height: var(--s18-bar-height);
+    margin: 0 0 5px 2px;
+    background: var(--s18-grouper);
+    border-radius: 0;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+    margin-inline-end: 0;
+    border-radius: 0;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase {
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    padding-inline-end: 4px;
+    text-overflow: ellipsis;
+    height: 100%;
+    min-height: 0;
+    font-size: 11px;
+    border: 0 !important;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase:hover {
+    background-color: transparent;
+    box-shadow: none !important;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper .DialogInputPlaceholder::placeholder {
+    color: var(--s18-label-disabled);
+    font-style: italic;
+}
+
+._74kpZ34FrZw- {
+    grid-area: 1 / 2;
+    flex-direction: row-reverse;
+    height: var(--s18-bar-height);
+    padding: 0;
+    padding-inline-end: 8px;
+    background: var(--s18-grouper);
+}
+
+._74kpZ34FrZw- .M0pBDlYp5GI- {
+    justify-content: flex-end;
+    min-width: 0;
+}
+
+._74kpZ34FrZw- .RcfQhG7l5pc- {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 0;
+    max-width: 160px;
+    height: 100%;
+    padding: 0;
+    color: var(--s18-label-focus);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    text-transform: uppercase;
+    background: none;
+    border-radius: 0;
+}
+
+._74kpZ34FrZw- .RcfQhG7l5pc-:hover {
+    color: #fff;
+    background: none;
+}
+
+/* ---- Right bar: VIEW, holding Home and Collections ---- */
+
+.OMX-rn-oGME- {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    inset-inline-start: calc(100% + 4px);
+    box-sizing: border-box;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    width: calc(100vw - 100% - 14px);
+    height: var(--s18-bar-height);
+    padding: 0 8px;
+    color: var(--s18-label-disabled);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    text-transform: uppercase;
+    background: var(--s18-grouper);
+    box-shadow: none;
+}
+
+.OMX-rn-oGME- ._3xhtNXCYjsk- {
+    flex: none;
+}
+
+/* ---- Group headers ---- */
+
+.MSDmMwRUhl8- {
+    background: linear-gradient(90deg, var(--s18-sheet), transparent 250px);
+    border-color: transparent;
+    border-radius: 0;
+}
+
+.YLKRbLP83xg- {
+    padding-inline-start: 4px;
+    color: var(--s18-label);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.YLKRbLP83xg-:hover ._4QGmbBWRPhs- {
+    color: var(--s18-text-hover);
+}
+
+/* ---- Rows ---- */
+
+.-RwMs73Mz64- {
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 13px;
+}
+
+.-RwMs73Mz64-:hover,
+.-RwMs73Mz64-.m4Uw1LHj1yE- {
+    color: #fff;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+/* the full name that slides over a row that is too narrow */
+.-RwMs73Mz64-.m4Uw1LHj1yE- {
+    background-color: var(--s18-dialog);
+}
+
+/* not installed */
+.-RwMs73Mz64-.GCqm8FcnQTc- {
+    color: var(--s18-label-disabled);
+}
+
+.-RwMs73Mz64-.GCqm8FcnQTc-:hover {
+    color: var(--s18-label);
+}
+
+/* installed, here or on another PC */
+.-RwMs73Mz64-.j5MzeD3aTVk-,
+.-RwMs73Mz64-.yr0yLtxNXf8- {
+    color: var(--s18-text);
+}
+
+.-RwMs73Mz64-.j5MzeD3aTVk-:hover,
+.-RwMs73Mz64-.yr0yLtxNXf8-:hover,
+.-RwMs73Mz64-.ODPRTCMa5g0-.j5MzeD3aTVk- {
+    color: #fff;
+}
+
+/* downloading or waiting for an update */
+.-RwMs73Mz64-.NdK-SdRnZwE- {
+    color: var(--s18-updating);
+}
+
+.-RwMs73Mz64-.NdK-SdRnZwE-:hover {
+    color: var(--s18-updating-hover);
+}
+
+/* running */
+.-RwMs73Mz64-._8wbuA4yS3v8- {
+    color: var(--s18-ingame);
+}
+
+/* the open game */
+.ODPRTCMa5g0-.-RwMs73Mz64-,
+.ODPRTCMa5g0- .-RwMs73Mz64-,
+.ODPRTCMa5g0-.-RwMs73Mz64-:hover,
+.ODPRTCMa5g0- .-RwMs73Mz64-:hover {
+    color: #fff;
+    background-color: var(--s18-focus);
+    box-shadow: none;
+}
+
+.-RwMs73Mz64-.ODPRTCMa5g0-.GCqm8FcnQTc-,
+.ODPRTCMa5g0- .-RwMs73Mz64-.GCqm8FcnQTc- {
+    color: var(--s18-label);
+}
+
+.-RwMs73Mz64-.ODPRTCMa5g0-.NdK-SdRnZwE-,
+.ODPRTCMa5g0- .-RwMs73Mz64-.NdK-SdRnZwE- {
+    color: var(--s18-updating-hover);
+}
+
+/* right-clicked */
+.ciraVRYHgg0-,
+.ciraVRYHgg0-:hover {
+    background-color: transparent;
+    border-color: var(--s18-border-focus);
+}
+
+.-RwMs73Mz64- .GGW11AtKLLk- {
+    border-radius: 0;
+    display: none;
+}
+
+/* ---- Magnifier in the search box ---- */
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%23a8acb3' stroke-width='2'%3E%3Ccircle cx='5.5' cy='5.5' r='4.2'/%3E%3Cpath d='m8.8 8.8 4.4 4.4'/%3E%3C/svg%3E") 8px center no-repeat;
+}
+
+/* ---- The list shows names only ---- */
+
+/* ---- Right bar: flat, the open view in white ---- */
+
+.OMX-rn-oGME- .B9s47JCLQwQ- {
+    height: 24px;
+    background: none !important;
+    border: 0;
+    box-shadow: none;
+}
+
+.OMX-rn-oGME- .B9s47JCLQwQ- .ABwOYJ-0s1c- {
+    display: none;
+}
+
+.OMX-rn-oGME- .B9s47JCLQwQ- .hgsw0H-0ymI- {
+    color: var(--s18-label-focus);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.OMX-rn-oGME- .B9s47JCLQwQ-:hover .hgsw0H-0ymI-,
+.OMX-rn-oGME- .B9s47JCLQwQ-.BEV02P-kgMM- .hgsw0H-0ymI- {
+    color: #fff;
+}
+
+/* ---- Rows are 21px high ---- */
+
+.-RwMs73Mz64- .UKRxXJKPRQ4- {
+    height: 21px;
+    padding-block: 0;
+}
+
+.MSDmMwRUhl8- .YLKRbLP83xg- {
+    padding-block: 0;
+    line-height: 21px;
+}
+
+/* ---- VIEW buttons (js/layout.js) ---- */
+
+.s18-view {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-inline: 6px 4px;
+}
+
+.s18-view button {
+    width: 20px;
+    height: 16px;
+    padding: 0;
+    background: rgb(153, 153, 153);
+    border: 0;
+    cursor: pointer;
+    -webkit-mask: var(--s18-icon) center / 14px 10px no-repeat;
+}
+
+.s18-view button:hover {
+    background: #fff;
+}
+
+.s18-view button.on {
+    background: rgb(67, 158, 191);
+}
+
+.s18-view [data-view="details"] {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M0 0h5v2H0zM0 4h5v2H0zM0 8h5v2H0zM7 0h7v10H7z'/%3E%3C/svg%3E");
+}
+
+.s18-view [data-view="list"] {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M0 0h5v2H0zM0 4h5v2H0zM0 8h5v2H0zM7 0h7v2H7zM7 4h7v2H7zM7 8h7v2H7z'/%3E%3C/svg%3E");
+}
+
+.s18-view [data-view="grid"] {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 0h4v4H2zM8 0h4v4H8zM2 6h4v4H2zM8 6h4v4H8z'/%3E%3C/svg%3E");
+}
+
+/* "ZOOM ---- | VIEW" as in uinavigatorpanel.layout; the slider only for the grid */
+.s18-view-label::before,
+.s18-zoom-label::before,
+.s18-zoom-line::before {
+    content: var(--s18-t-view, "View");
+    color: var(--s18-label-disabled);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.s18-zoom-label::before {
+    content: var(--s18-t-zoom, "Zoom");
+}
+
+.s18-zoom-line::before {
+    content: "|";
+    font-size: 13px;
+}
+
+.s18-size {
+    width: 82px;
+    margin: 0;
+}
+
+:root:not(.s18-shows-grid) :is(.s18-size, .s18-zoom-label, .s18-zoom-line) {
+    display: none;
+}
+
+/* the grid button replaces Steam's four squares; collections stay in the LIBRARY menu */
+.OMX-rn-oGME- .YNaQwPd6Wdg- {
+    display: none;
+}
+
+/* ---- List view (js/layout.js) ---- */
+
+.s18-list {
+    position: absolute;
+    z-index: 40;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 12px;
+}
+
+.s18-list-head,
+.s18-list-row {
+    display: grid;
+    grid-template-columns: var(--s18-columns-list);
+    align-items: center;
+}
+
+.s18-list-head {
+    position: relative;
+    flex: none;
+    height: 20px;
+    padding-inline-end: 19px;
+    color: var(--s18-label);
+    font-size: 11px;
+    text-transform: uppercase;
+    background: var(--s18-sheet);
+}
+
+.s18-list-body {
+    position: relative;
+    flex: 1;
+    overflow-y: scroll;
+}
+
+/* the edge between two columns can be moved */
+.s18-list-edge {
+    position: absolute;
+    top: 0;
+    inset-inline-end: 0;
+    width: 7px;
+    height: 100%;
+    cursor: col-resize;
+}
+
+/* the + at the right end: which columns are shown (ListPanelColumnSelectButton) */
+.s18-list-choose {
+    position: absolute;
+    top: 0;
+    inset-inline-end: 0;
+    width: 19px;
+    height: 20px;
+    padding: 0;
+    color: #aaa8a8;
+    background:
+        linear-gradient(currentColor, currentColor) center / 2px 10px no-repeat,
+        linear-gradient(currentColor, currentColor) center / 10px 2px no-repeat;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-list-choose:hover {
+    color: #f2f2f2;
+}
+
+.s18-menu {
+    position: absolute;
+    z-index: 2;
+    top: 20px;
+    inset-inline-end: 0;
+    display: grid;
+    padding: 2px;
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu) 140px) var(--s18-menu);
+    border: 1px solid var(--s18-menu-border);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.s18-menu button {
+    padding: 3px 22px;
+    color: var(--s18-label);
+    font: 400 11px/17px var(--s18-font);
+    text-align: start;
+    white-space: nowrap;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-menu button.on {
+    background: var(--s18-i-menu-check) 7px center no-repeat;
+}
+
+.s18-menu button:is(:hover, :focus-visible) {
+    color: #fff;
+}
+
+/* group headings: ListPanelSectionHeader, 12px of air below each group (steamrootdialog_gamespage_list.layout) */
+.s18-list-group {
+    position: relative;
+    height: 20px;
+    padding-inline-start: 24px;
+    overflow: hidden;
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 20px;
+    text-transform: uppercase;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    background: linear-gradient(90deg, var(--s18-sheet), transparent 250px);
+    cursor: pointer;
+}
+
+.s18-list-group:hover {
+    color: var(--s18-text-hover);
+}
+
+.s18-list-group:not(:first-child) {
+    margin-top: 12px;
+}
+
+.s18-list-group::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    inset-inline-start: 8px;
+    width: 10px;
+    height: 10px;
+    background: linear-gradient(currentColor, currentColor) center / 10px 2px no-repeat;
+}
+
+.s18-list-group.shut::before {
+    background:
+        linear-gradient(currentColor, currentColor) center / 2px 10px no-repeat,
+        linear-gradient(currentColor, currentColor) center / 10px 2px no-repeat;
+}
+
+/* nothing fits the search */
+.s18-empty {
+    grid-column: 1 / -1;
+    padding: 9px 10px;
+    color: var(--s18-text);
+    font-size: 12px;
+}
+
+.s18-grid > .s18-empty {
+    padding: 0;
+}
+
+.s18-list-row {
+    height: 20px;
+    color: var(--s18-label-disabled);
+    content-visibility: auto;
+    contain-intrinsic-height: 20px;
+}
+
+.s18-list-row.installed {
+    color: var(--s18-text);
+}
+
+/* games that are not installed only get a little lighter */
+.s18-list-row:hover {
+    color: var(--s18-label);
+}
+
+.s18-list-row.installed:hover {
+    color: #fff;
+}
+
+.s18-list-row.updating {
+    color: var(--s18-updating);
+}
+
+.s18-list-row.updating:hover {
+    color: var(--s18-updating-hover);
+}
+
+.s18-list-row.running {
+    color: var(--s18-ingame);
+}
+
+.s18-list-row.picked {
+    color: #fff;
+    background: var(--s18-focus);
+}
+
+.s18-list-head > div,
+.s18-list-row > div {
+    overflow: hidden;
+    padding-inline: 6px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.s18-list-head > div {
+    position: relative;
+    line-height: 20px;
+    border-inline-end: 1px solid var(--s18-dialog);
+    cursor: pointer;
+}
+
+.s18-list-head > div:hover {
+    color: var(--s18-text-hover);
+}
+
+.s18-list-head > [data-sorted]:not([data-sorted=""])::after {
+    content: var(--s18-i-down);
+    display: inline-block;
+    margin-inline-start: 6px;
+    vertical-align: 2px;
+}
+
+.s18-list-head > [data-sorted="up"]::after {
+    content: var(--s18-i-up);
+}
+
+/* ---- Names at the very left, no header above a single group ---- */
+
+.-RwMs73Mz64- .UKRxXJKPRQ4- {
+    padding-inline: 4px;
+}
+
+.-RwMs73Mz64- ._427CiQ3-YWY-:empty,
+.s18-plain .MSDmMwRUhl8- {
+    display: none;
+}
+
+/* ---- Filter buttons share space with the search field and the game type ---- */
+
+._74kpZ34FrZw- .oQ-z1kroQ10-,
+._74kpZ34FrZw- .n7fIWmm1pdM-,
+._74kpZ34FrZw- .TBGS58hoGt8-,
+.jMO7czlJARs- .CZ3RkTDychM- {
+    display: none;
+}
+
+.jsz9DAW75D8-:is(:hover, :has(> :is(.jMO7czlJARs-, ._74kpZ34FrZw-):focus-within, .ANKP1tSFLB0-.t1bP9SPJDOA-)) :is(.CZ3RkTDychM-, .TBGS58hoGt8-) {
+    display: flex;
+}
+
+._74kpZ34FrZw- .TBGS58hoGt8- {
+    margin: 0;
+    margin-inline-end: 5px;
+}
+
+._74kpZ34FrZw- .-yCjeuJalIE- ._7U251swWt7s-,
+.jMO7czlJARs- .CZ3RkTDychM-,
+.jMO7czlJARs- .CZ3RkTDychM- .IDNIJdmY7hk- {
+    margin: 0;
+    flex: none;
+    width: 22px;
+    min-width: 0;
+    height: var(--s18-bar-height);
+}
+
+._74kpZ34FrZw- .-yCjeuJalIE- ._7U251swWt7s- svg,
+.jMO7czlJARs- .CZ3RkTDychM- .IDNIJdmY7hk- svg {
+    display: block;
+    margin: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper:has(.DialogInput_ClearAction) input,
+.jMO7czlJARs- .S-tynbigxQA- input:not(:placeholder-shown) {
+    padding-inline-end: 22px;
+}
+
+.jMO7czlJARs- .DialogInput_ClearAction {
+    top: 5px;
+    inset-inline-end: 3px;
+}
+
+/* ---- Panels for the list and grid views (js/layout.js) ---- */
+
+.s18-panel {
+    position: absolute;
+    z-index: 40;
+    inset: 0;
+    color: var(--s18-text2);
+    font-family: var(--s18-font);
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
+    outline: 0;
+}
+
+/* below the bar with search and view buttons */
+.vkanknXlxnc- > .s18-panel {
+    inset: 31px 0 0;
+}
+
+/* CGamesListPanel: the gradient ends after 432px */
+.s18-panel.s18-list {
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black) 432px) var(--s18-almost-black);
+}
+
+/* pictures at least 18px apart, the rest of the width spread between them */
+.s18-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, var(--s18-tile, 230px));
+    grid-auto-rows: calc(var(--s18-tile, 230px) * 215 / 460);
+    align-content: start;
+    justify-content: space-between;
+    gap: 18px;
+    overflow-y: scroll;
+    padding: 18px;
+}
+
+.s18-tile {
+    position: relative;
+    aspect-ratio: 460 / 215;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    text-align: center;
+    background: var(--s18-dialog);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+    cursor: pointer;
+}
+
+/* name and picture share the place: "GamesGridPlaceholder" of gamespage_grid_loading.layout */
+.s18-tile > :is(span, img) {
+    grid-area: 1 / 1;
+}
+
+.s18-tile > span {
+    padding: 14px 12px 0;
+    color: var(--s18-text);
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.s18-tile.loaded > span {
+    visibility: hidden;
+}
+
+.s18-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* a light edge above and below the picture under the mouse */
+.s18-tile:hover {
+    overflow: visible;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7), 0 -4px 4px -2px rgba(229, 228, 220, 0.45), 0 4px 4px -2px rgba(229, 228, 220, 0.45);
+}
+
+.s18-tile-bar {
+    position: absolute;
+    inset: auto 0 0;
+    display: none;
+    justify-content: center;
+    gap: 7px;
+    height: 27px;
+    background: linear-gradient(var(--s18-launch-top), var(--s18-launch));
+}
+
+.s18-tile:hover .s18-tile-bar {
+    display: flex;
+}
+
+.s18-tile-bar button {
+    padding: 0 6px;
+    color: #fff;
+    font: 400 13px/27px var(--s18-font);
+    text-transform: uppercase;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-tile-bar button:hover {
+    text-shadow: 0 0 5px #fff;
+}
+
+.s18-tile-bar button::before {
+    content: "";
+    display: inline-block;
+    width: 15px;
+    height: 13px;
+    margin-inline-end: 6px;
+    vertical-align: -2px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='13'%3E%3Ccircle cx='6' cy='5.3' r='3.8' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='m9 8.4 3.6 3.4' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E") center no-repeat;
+}
+
+.s18-tile-bar button.play::before {
+    width: 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='12'%3E%3Cpath d='M0 0l9 6-9 6z' fill='%23fff'/%3E%3C/svg%3E");
+}
+
+/* the line between both */
+.s18-tile-bar .play {
+    position: relative;
+}
+
+.s18-tile-bar .play::after {
+    content: "|";
+    position: absolute;
+    inset-inline-end: -5px;
+    color: var(--s18-launch-top);
+    font: 700 12px/26px var(--s18-font);
+}
+
+/* the first moment of a Steam start (js/layout.js) */
+.s18-starting ._5vCM-W9orgY- > * {
+    visibility: hidden;
+}

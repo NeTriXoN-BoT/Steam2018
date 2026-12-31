@@ -1,0 +1,502 @@
+/* Big Picture of June 2018, values from its own style files (tenfoot/resource/styles). It was drawn for 1920 x 1080,
+   today's version counts in 1280 x 720, so sizes are two thirds of the old numbers.
+   js/convert.js sets the class on the windows of Big Picture and changes the colours in Steam's own files. */
+
+:root {
+    --s18-b-button: linear-gradient(135deg, #2f6682, #144066);
+    --s18-b-focus: linear-gradient(135deg, #66c0f4, #b6e1fa);
+    --s18-b-list-focus: linear-gradient(135deg, rgba(253, 253, 253, 0.93), rgba(173, 175, 175, 0.88));
+    --s18-b-glow: 0 0 11px 5px rgba(82, 199, 235, 0.8);
+    --s18-b-panel: linear-gradient(135deg, rgba(46, 100, 128, 0.6), rgba(21, 64, 102, 0.6));
+    --s18-b-cyan: #14c6fc;
+    --s18-b-ink: #161718;
+}
+
+/* ---- Background: teal light at the top, dark blue below ---- */
+
+.s18-big .BasicUI.GamepadMode,
+.s18-big .Atj4xeM5i3U- {
+    background:
+        linear-gradient(90deg, rgba(2, 22, 57, 0.6), transparent 40%, transparent 70%, rgba(4, 18, 36, 0.35)),
+        linear-gradient(rgb(11, 51, 74), rgb(10, 36, 64) 25%, rgb(8, 32, 56) 50%, rgb(6, 20, 44) 75%, rgb(6, 15, 40)) !important;
+}
+
+/* ---- Top: search, clock and account without a bar, in cyan ---- */
+
+.s18-big .fWRX0yh9hj0- .xoD0HmS4Uks-,
+.s18-big .fWRX0yh9hj0- .KJ6oUP9jROg-,
+.s18-big .fWRX0yh9hj0- .b2KPbm3TAf0- {
+    background: transparent !important;
+    box-shadow: none;
+}
+
+.s18-big .fWRX0yh9hj0- {
+    background: linear-gradient(rgba(2, 22, 57, 0.8), transparent);
+}
+
+.s18-big .fWRX0yh9hj0-,
+.s18-big .b2KPbm3TAf0-,
+.s18-big .fWRX0yh9hj0- svg {
+    color: var(--s18-b-cyan);
+}
+
+/* ---- Bottom: a dark bar with the button hints in grey ---- */
+
+.s18-big ._7byyHZsSfW4- {
+    background: linear-gradient(rgba(6, 25, 46, 0.87), rgba(5, 20, 36, 0.87));
+    box-shadow: 0 0 6px 3px rgba(0, 0, 0, 0.4);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+.s18-big ._7byyHZsSfW4- .s041b-98ijs- {
+    color: rgb(154, 159, 161);
+}
+
+/* ---- Buttons: teal to dark blue, light blue with a glow when they are selected ---- */
+
+.s18-big .DialogButton:not(._7857uPIMnqs-),
+.s18-big .DialogDropDown {
+    color: #fff;
+    background: var(--s18-b-button);
+    border-radius: 0;
+}
+
+/* the buttons of the settings pages have stronger rules of their own */
+.s18-big button.VCubv9Yx4Q0-.DialogButton:not(.gpfocus, :hover, .Disabled, :disabled, .BarButton, .EmptyButton) {
+    color: #fff;
+    background: var(--s18-b-button) !important;
+}
+
+.s18-big .DialogButton.gpfocus:not(._7857uPIMnqs-),
+.s18-big .DialogButton:not(._7857uPIMnqs-, .Disabled, :disabled):hover,
+.s18-big .DialogDropDown:is(.gpfocus, :hover) {
+    color: #000 !important;
+    background: var(--s18-b-focus) !important;
+    box-shadow: var(--s18-b-glow);
+}
+
+.s18-big .DialogDropDown:is(.gpfocus, :hover) svg {
+    color: #000;
+    fill: currentColor;
+}
+
+.s18-big .DialogButton:is(.Disabled, :disabled) {
+    color: rgba(255, 255, 255, 0.4);
+    background: rgba(28, 83, 115, 0.4);
+}
+
+/* ---- Game page: Play ---- */
+
+.s18-big .-hiWGIFEsJs- .KdVXoRuMVqo- {
+    color: #fff;
+    background: var(--s18-b-panel) !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.33);
+    text-shadow: none;
+}
+
+.s18-big .-hiWGIFEsJs- .KdVXoRuMVqo-.gpfocus,
+.s18-big .-hiWGIFEsJs-.gpfocus .KdVXoRuMVqo-,
+.s18-big .-hiWGIFEsJs- .KdVXoRuMVqo-:hover {
+    color: #000;
+    background: var(--s18-b-focus) !important;
+    box-shadow: var(--s18-b-glow);
+}
+
+/* very wide screens: the picture ends early enough for the row with Play to stay above the bottom bar */
+@media (min-aspect-ratio: 21/9) {
+    .s18-big .tBc3IiNaaho- > .i9KcRmbfbvg-.i9KcRmbfbvg- {
+        max-height: calc(100vh - 126px);
+    }
+}
+
+/* ---- Tabs ---- */
+
+.s18-big [role="tab"] {
+    color: rgb(198, 212, 223);
+    background: #1b4059;
+    border-radius: 0;
+}
+
+.s18-big [role="tab"]:hover {
+    background: #1f5369;
+}
+
+.s18-big [role="tab"][aria-selected="true"] {
+    color: #fff;
+    background: linear-gradient(#0e86ab, #1a5e80);
+}
+
+/* the dot for something new stays round, the number beside other tabs too */
+.s18-big [role="tab"] ._3-pmEmE5lX0- {
+    border-radius: 26px;
+}
+
+.s18-big [role="tab"] ._3-pmEmE5lX0-._9A8FDueYSu4- {
+    background: var(--s18-b-cyan);
+}
+
+/* ---- Notifications: two lines instead of dots ---- */
+
+.s18-big .uxNRiRH0W-8-.uxNRiRH0W-8-.uxNRiRH0W-8-.uxNRiRH0W-8- {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    margin-inline-end: 20px;
+    white-space: normal;
+}
+
+/* ---- Plugins on the game page ---- */
+
+.s18-big .hltb-info {
+    background: rgba(13, 19, 23, 0.6);
+}
+
+.s18-big .hltb-info .hltb-details-btn,
+.s18-big .hltb-info .hltb-label {
+    color: #66c0f4;
+}
+
+/* ---- Menus and message boxes ---- */
+
+.s18-big :is(.contextMenu, .contextMenuContents, .OFr-eEHnljA-) {
+    background: linear-gradient(135deg, #30748c, #283959);
+    border: 0;
+    border-radius: 0;
+    box-shadow: 1px 1px 6px 1px rgba(0, 0, 0, 0.5);
+}
+
+.s18-big .OFr-eEHnljA- > :last-child {
+    margin-bottom: 15px;
+}
+
+.s18-big .contextMenuItem {
+    color: rgba(255, 255, 255, 0.6) !important;
+    font-size: 16px !important;
+    line-height: 20px !important;
+    padding: 10px 16px !important;
+    border-radius: 0;
+}
+
+.s18-big .contextMenuItem:is(.gpfocus, .Focused, :hover, .I9gEZvVo2Eg-, .KeQUqD1Sdrg-) {
+    color: rgb(27, 27, 27) !important;
+    background: var(--s18-b-focus) !important;
+}
+
+.s18-big .ModalOverlayContent .DialogContent,
+.s18-big .GenericConfirmDialog {
+    background: radial-gradient(120% 150% at 0 0, #285c73, #12203d);
+    border-radius: 2px;
+    box-shadow: 0 0 8px 6px rgba(0, 0, 0, 0.27);
+}
+
+.s18-big .GenericConfirmDialog .DialogHeader {
+    color: #fff;
+    font-size: 29px;
+    font-weight: 300;
+}
+
+.s18-big .GenericConfirmDialog .DialogBodyText {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ---- Side menu (STEAM button) and quick access: dark blue rows, the selected one silver ---- */
+
+.s18-big .cTzdmBsj0u8-,
+.s18-big .QC-urYkMmYw- {
+    background: linear-gradient(#042337, #001226 65%, #000b17) !important;
+    box-shadow: none;
+}
+
+.s18-big .K8qCeOKfwRI- {
+    box-sizing: border-box;
+    width: calc(100% - 16px);
+    height: 42px;
+    margin: 3px 8px;
+    padding-inline-start: 16px;
+    color: #fff;
+    background: #073050;
+    border-radius: 0;
+    transform: none;
+}
+
+.s18-big .K8qCeOKfwRI-.WgvoAYtkUc0-,
+.s18-big .K8qCeOKfwRI-.gpfocus,
+.s18-big .K8qCeOKfwRI-:hover {
+    width: calc(100% - 16px) !important;
+    height: 42px !important;
+    margin: 3px 8px !important;
+    padding-inline-start: 16px !important;
+    color: var(--s18-b-ink);
+    background: var(--s18-b-list-focus) !important;
+    box-shadow: 0 0 0 2px rgba(253, 254, 254, 0.94), 0 0 8px 3px rgba(82, 199, 235, 0.6);
+}
+
+.s18-big .K8qCeOKfwRI-:is(.WgvoAYtkUc0-, .gpfocus, :hover) * {
+    color: var(--s18-b-ink) !important;
+}
+
+.s18-big .qoFVlqx8dbI- {
+    display: none;
+}
+
+.s18-big .ldDpFgRYF7Q- {
+    background: transparent;
+}
+
+.s18-big .TjZx2D7-FNc-.B6ml0O2d8aA- {
+    background: linear-gradient(#0e86ab, #1a5e80) !important;
+}
+
+/* ---- Friends ---- */
+
+.s18-big .friend.online {
+    color: #14c6fc;
+}
+
+.s18-big .friend.ingame {
+    color: #b3d92b;
+}
+
+/* ==== Start page: mainmenu.xml and mainmenu.css of 2018. Built by js/bigstart.js. All numbers are the old ones for 1920 x 1080,
+   --u is the size of one of those pixels on this screen. ==== */
+
+.s18-start {
+    --u: min(100vh / 1080, 100vw / 1920);
+    /* today's bar at the top is 40px high; where the old page would lie under it, everything starts lower */
+    --head: max(0px, 40px - 58 * var(--u));
+    position: relative;
+    box-sizing: border-box;
+    height: calc(596 * var(--u) + var(--head));
+    overflow: hidden;
+    font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+    letter-spacing: 0;
+    user-select: none;
+}
+
+/* thin lines above and below the tiles */
+.s18-start::before,
+.s18-start::after {
+    content: "";
+    position: absolute;
+    top: calc(200 * var(--u) + var(--head));
+    left: 0;
+    right: 0;
+    height: max(1px, calc(2 * var(--u)));
+    background: linear-gradient(90deg, transparent, #1c4869 50%, transparent);
+}
+
+.s18-start::after {
+    top: calc(588 * var(--u) + var(--head));
+}
+
+/* picture, state and name at the left, small buttons at the right */
+.s18-start-top {
+    position: absolute;
+    top: calc(58 * var(--u) + var(--head));
+    left: calc(290 * var(--u));
+    right: calc(74 * var(--u));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: calc(136 * var(--u));
+}
+
+.s18-tile {
+    cursor: pointer;
+    outline: none;
+}
+
+.s18-tile-profile {
+    display: flex;
+    align-items: center;
+    gap: calc(10 * var(--u));
+    min-width: 0;
+    color: #36ceff;
+}
+
+.s18-tile-profile img {
+    box-sizing: border-box;
+    flex: none;
+    width: calc(128 * var(--u));
+    height: calc(128 * var(--u));
+    border: calc(4 * var(--u)) solid rgba(20, 198, 252, 0.35);
+    border-radius: calc(4 * var(--u));
+}
+
+.s18-tile-profile img:not([src]) {
+    visibility: hidden;
+}
+
+.s18-tile-profile div {
+    min-width: 0;
+}
+
+.s18-tile-profile :is(b, strong) {
+    display: block;
+    overflow: hidden;
+    max-width: calc(1100 * var(--u));
+    font-weight: 400;
+    font-size: calc(26 * var(--u));
+    line-height: 1.25;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.s18-tile-profile strong {
+    font-size: calc(42 * var(--u));
+}
+
+.s18-tile-profile:is(.gpfocus, :hover) {
+    color: #fff;
+}
+
+.s18-start-small {
+    display: flex;
+    flex: none;
+    gap: calc(8 * var(--u));
+}
+
+.s18-start-small .s18-tile {
+    display: grid;
+    place-items: center;
+    width: calc(70 * var(--u));
+    height: calc(70 * var(--u));
+    color: var(--s18-b-cyan);
+    background: linear-gradient(#12334c, #14445e);
+    border-radius: calc(3 * var(--u));
+}
+
+.s18-start-small svg {
+    width: calc(46 * var(--u));
+    height: calc(46 * var(--u));
+}
+
+.s18-start-small .s18-tile:is(.gpfocus, :hover) {
+    color: #fff;
+    background: linear-gradient(135deg, rgba(100, 189, 241, 0.45), rgba(35, 139, 190, 0.45));
+}
+
+/* the big tiles: 460 x 215, web and friends reach over the edge of the screen */
+.s18-start-row {
+    position: absolute;
+    top: calc(278 * var(--u) + var(--head));
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: calc(20 * var(--u));
+    opacity: 0.7;
+    transition: opacity 0.3s linear;
+}
+
+.s18-start-row:is(:hover, :has(.gpfocus)) {
+    opacity: 1;
+}
+
+.s18-start-row .s18-tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    width: calc(460 * var(--u));
+    height: calc(215 * var(--u));
+    color: var(--s18-b-cyan);
+    background:
+        radial-gradient(120% 130% at 50% 0, rgba(47, 130, 170, 0.35), transparent 70%),
+        linear-gradient(135deg, #12334c, #14445e);
+    border-radius: calc(8 * var(--u));
+}
+
+.s18-start-row svg {
+    width: calc(118 * var(--u));
+    height: calc(118 * var(--u));
+    margin-top: calc(23 * var(--u));
+    transition: color 0.2s linear;
+}
+
+.s18-start-row span {
+    position: absolute;
+    bottom: calc(5 * var(--u));
+    left: 0;
+    right: 0;
+    overflow: hidden;
+    margin: 0 calc(12 * var(--u));
+    font-size: calc(50 * var(--u));
+    font-weight: 300;
+    line-height: calc(64 * var(--u));
+    text-align: center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.s18-start-row .s18-tile:is(.gpfocus, :hover) {
+    color: #b6e1fa;
+    background:
+        radial-gradient(120% 130% at 50% 0, rgba(140, 215, 250, 0.55), transparent 75%),
+        linear-gradient(135deg, #2f7ca4, #1d5f88);
+}
+
+.s18-start-row .s18-tile:is(.gpfocus, :hover) span {
+    color: #d6f5ff;
+}
+
+.s18-start-row .s18-tile:is(.s18-tile-web, .s18-tile-friends) {
+    position: absolute;
+    top: 0;
+    border-radius: calc(12 * var(--u));
+    opacity: 0.9;
+}
+
+.s18-start-row .s18-tile-web {
+    left: calc(-228 * var(--u));
+    padding-left: calc(230 * var(--u));
+}
+
+.s18-start-row .s18-tile-friends {
+    right: calc(-228 * var(--u));
+    padding-right: calc(230 * var(--u));
+}
+
+.s18-start-row :is(.s18-tile-web, .s18-tile-friends) span {
+    font-size: calc(48 * var(--u));
+}
+
+.s18-start-row .s18-tile-web span {
+    left: calc(230 * var(--u));
+}
+
+.s18-start-row .s18-tile-friends span {
+    right: calc(230 * var(--u));
+}
+
+/* the light around the chosen one breathes */
+.s18-tile.gpfocus:not(.s18-tile-profile),
+.s18-tile-profile.gpfocus img {
+    animation: s18-glow 1.7s ease-in-out infinite;
+}
+
+@keyframes s18-glow {
+    0%, 100% { box-shadow: 0 0 calc(18 * var(--u)) calc(9 * var(--u)) rgba(82, 199, 235, 0.8); }
+    40%, 60% { box-shadow: 0 0 calc(6 * var(--u)) calc(3 * var(--u)) rgba(82, 199, 235, 0.8); }
+}
+
+/* the games right below, with the small blue headline of the old page */
+.s18-start + .Q6pMVWlnU08- .l3JGrIrMK00- {
+    height: auto;
+    padding-top: calc(10 * min(100vh / 1080, 100vw / 1920));
+}
+
+.s18-start + .Q6pMVWlnU08- .y9ShD0nWsSA- {
+    color: #15a4d5;
+    font-size: calc(26 * min(100vh / 1080, 100vw / 1920));
+    font-weight: 300;
+    background: none;
+}
+
+.s18-start + .Q6pMVWlnU08-:has(.gpfocus) .y9ShD0nWsSA- {
+    color: #fff;
+}

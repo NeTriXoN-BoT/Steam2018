@@ -1,0 +1,773 @@
+/* The in-game overlay, sizes and colours from the original layout: big clock at the top left,
+   dark boxes with blue capitals, a dark bar with words at the bottom. */
+
+/* the game shines through, black at the bottom. Not while a pinned window is adjusted or only the keyboard is shown */
+body ._8ZdEUsSJfZk-:not(._9mqe3k-6agA-, .q-LWNpQCaSA-) {
+    background: linear-gradient(transparent calc(100% - 150px), rgba(0, 0, 0, 0.6) calc(100% - 80px), rgba(0, 0, 0, 0.8) calc(100% - 72px), #000),
+        rgba(0, 0, 0, 0.6);
+    box-shadow: none;
+}
+
+/* ---- Top ---- */
+
+._5WeQYVbKKuQ- {
+    font-family: var(--s18-font);
+}
+
+._5WeQYVbKKuQ- .I0kTq1zQvcc- {
+    color: var(--s18-text);
+    font-size: 31px !important;
+    font-weight: 400 !important;
+    line-height: 34px !important;
+}
+
+._5WeQYVbKKuQ- .Lxepm7q0WEM- {
+    height: 34px;
+}
+
+._5WeQYVbKKuQ- :is(.mcf8X3mriMI-, .Or3T-oV-fWY-) {
+    color: var(--s18-label);
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 18px !important;
+}
+
+._5WeQYVbKKuQ- .fdFBCWalE5A- {
+    width: auto;
+}
+
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- .Q-Wa59T1iao-.Q-Wa59T1iao- {
+    overflow: visible;
+}
+
+/* Steam keeps 60px free for its larger button, that would cut the text */
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- ._70lOqn5GDEM-._70lOqn5GDEM- {
+    max-width: none;
+}
+
+._5WeQYVbKKuQ- .Q-Wa59T1iao- {
+    color: var(--s18-text);
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 20px !important;
+}
+
+._5WeQYVbKKuQ- ._02s34cKbqgg- {
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c- .Fll5d6VIcjQ-.DialogButton {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-width: 0;
+    height: 36px;
+    padding: 0 !important;
+}
+
+._5WeQYVbKKuQ- .uWrnFHQrZ1I- {
+    width: auto;
+    min-width: 96px;
+    height: 24px;
+    padding: 0 8px;
+    line-height: 24px;
+    filter: none;
+}
+
+/* ---- Bottom: words on a dark bar, "TaskbarPanel" of overlaytaskbar.layout ---- */
+
+.XZEwe9qbRcY- {
+    max-width: none;
+}
+
+.l0j46SFqDDI-.KS0a1PaPYJs- {
+    bottom: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 64px;
+    margin-bottom: 0;
+    background: linear-gradient(rgba(41, 41, 41, 0.94), rgba(20, 20, 20, 0.86));
+    border-top: 1px solid rgb(60, 62, 66);
+}
+
+.l0j46SFqDDI-.KS0a1PaPYJs- .ObVX0lPurkw- {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: auto;
+    max-width: 100%;
+    height: 64px;
+}
+
+.l0j46SFqDDI-.KS0a1PaPYJs- .ObVX0lPurkw- > .tool-tip-source {
+    flex: none;
+    width: auto;
+}
+
+.KS0a1PaPYJs- .-FZZ36f15k8-.DialogButton {
+    display: grid;
+    place-items: center;
+    width: auto !important;
+    min-width: 34px !important;
+    height: 40px !important;
+    margin: 0 !important;
+    padding: 0 var(--s18-word-gap, 11px) !important;
+}
+
+.-FZZ36f15k8-.-FZZ36f15k8-.-FZZ36f15k8-.DialogButton {
+    color: var(--s18-label) !important;
+    background: none !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none !important;
+}
+
+.-FZZ36f15k8-.-FZZ36f15k8-.-FZZ36f15k8-.DialogButton:hover:not(:disabled) {
+    color: var(--s18-text-hover) !important;
+}
+
+/* an open window has its word in white, with a line below */
+.-FZZ36f15k8-.-FZZ36f15k8-.-FZZ36f15k8-.DialogButton.KbOXXb3oaVo- {
+    color: rgb(255, 255, 255) !important;
+    box-shadow: inset 0 -2px 0 var(--s18-updating) !important;
+}
+
+.-FZZ36f15k8-.-FZZ36f15k8-.-FZZ36f15k8-.DialogButton:disabled {
+    color: var(--s18-text-disabled) !important;
+}
+
+/* overlay.js tries the old size first, then smaller words, and leaves the pictures where the words have no room */
+[data-s18-words] .-FZZ36f15k8-.DialogButton[data-s18-label] > svg {
+    display: none;
+}
+
+[data-s18-words] .-FZZ36f15k8-.DialogButton[data-s18-label]::after {
+    content: attr(data-s18-label);
+    font: 700 13px/16px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+[data-s18-words="small"] {
+    --s18-word-gap: 9px;
+}
+
+[data-s18-words="small"] .-FZZ36f15k8-.DialogButton[data-s18-label]::after {
+    font-size: 11px;
+}
+
+/* a small screen and every button there can be: the pictures stand closer */
+@media (max-width: 1240px) {
+    .KS0a1PaPYJs-:not([data-s18-words]) {
+        --s18-word-gap: 4px;
+    }
+}
+
+/* Steam's own setting "toolbar as a list": the "sidemenu" of overlaydesktop.layout, with Steam's pictures */
+.l0j46SFqDDI-.bPbxUFU9HyU- .ObVX0lPurkw- {
+    height: auto;
+    max-height: calc(100vh - 250px);
+    overflow: hidden auto;
+    padding: 6px 0;
+    background: linear-gradient(rgba(41, 41, 41, 0.94), rgba(20, 20, 20, 0.86));
+    border: 1px solid rgb(60, 62, 66);
+}
+
+.l0j46SFqDDI-.bPbxUFU9HyU- .ObVX0lPurkw- .ThKI6HLcrFI- {
+    max-width: 300px;
+}
+
+.l0j46SFqDDI-.bPbxUFU9HyU- .ObVX0lPurkw- .-FZZ36f15k8-.DialogButton {
+    display: flex;
+    align-items: center;
+    height: 30px !important;
+    margin: 0 !important;
+    padding: 0 10px !important;
+    text-transform: none;
+}
+
+.l0j46SFqDDI-.bPbxUFU9HyU- .-FZZ36f15k8-.-FZZ36f15k8-.-FZZ36f15k8-.DialogButton.KbOXXb3oaVo- {
+    box-shadow: inset 2px 0 0 var(--s18-updating) !important;
+}
+
+.l0j46SFqDDI-.bPbxUFU9HyU- .ObVX0lPurkw- .-FZZ36f15k8-.DialogButton > svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    margin-inline-end: 8px;
+}
+
+.l0j46SFqDDI-.bPbxUFU9HyU- .ieKsb-LvDgw- {
+    padding: 0;
+    color: inherit;
+    font: 400 13px/16px var(--s18-font);
+    letter-spacing: 0;
+    white-space: normal;
+}
+
+/* ==== The start screen of 2018, built by overlay.js. Places and sizes from overlaydesktop.layout, overlaytaskbar.layout and a picture of October 2018:
+   everything stands in a strip of 1010px, 24px right of the middle, the boxes keep their distance from the lower edge ==== */
+
+[data-s18-desk] {
+    --s18-strip: max(6px, min(50% - 481px, 100% - 1022px));
+}
+
+.s18-desk {
+    position: absolute;
+    inset: 0;
+    color: var(--s18-text);
+    font: 400 11px/13px var(--s18-font);
+    pointer-events: none;
+    user-select: none;
+}
+
+.s18-desk :is(button, [title]) {
+    pointer-events: auto;
+}
+
+.s18-left {
+    position: absolute;
+    top: 10px;
+    inset-inline-start: var(--s18-strip);
+    max-width: 330px;
+}
+
+.s18-clock {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    font-size: 32px;
+    line-height: 35px;
+    white-space: nowrap;
+}
+
+.s18-half {
+    color: var(--s18-label);
+    font-size: 21px;
+}
+
+.s18-played {
+    color: var(--s18-label);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 17px;
+    white-space: nowrap;
+}
+
+.s18-back {
+    position: absolute;
+    top: 12px;
+    inset-inline-start: calc(var(--s18-strip) + 340px);
+    width: 330px;
+    text-align: center;
+}
+
+.s18-back .s18-link {
+    max-width: 100%;
+    margin: 0 auto;
+    line-height: 14px;
+    white-space: normal;
+}
+
+.s18-also {
+    color: var(--s18-text2);
+}
+
+/* the timeline of recordings, which Steam draws at the top, keeps its place */
+[data-s18-timeline] .s18-back {
+    top: 118px;
+}
+
+.s18-right {
+    position: absolute;
+    top: 10px;
+    inset-inline-start: calc(var(--s18-strip) + 680px);
+    width: 330px;
+    text-align: end;
+}
+
+.s18-name {
+    overflow: hidden;
+    font-size: 32px;
+    line-height: 38px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.s18-name.s18-two {
+    display: -webkit-box;
+    font-size: 16px !important;
+    line-height: 19px;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.s18-head.s18-two {
+    font-size: 14px !important;
+    line-height: 15px;
+    white-space: normal;
+}
+
+.s18-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+@media (max-height: 760px) {
+    .s18-side {
+        gap: 3px;
+        margin-top: 4px;
+    }
+}
+
+.s18-link {
+    display: block;
+    padding: 0;
+    overflow: hidden;
+    color: var(--s18-text);
+    font: 400 12px/14px var(--s18-font);
+    text-align: inherit;
+    text-decoration: underline;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-link:is(:hover, :focus-visible) {
+    color: #fff;
+}
+
+/* ---- boxes: 330 x 240 above, 330 x 110 below ---- */
+
+.s18-row {
+    position: absolute;
+    bottom: 236px;
+    inset-inline-start: var(--s18-strip);
+    display: flex;
+    gap: 10px;
+    height: 240px;
+}
+
+.s18-row + .s18-row {
+    bottom: 110px;
+    height: 110px;
+}
+
+.s18-box {
+    position: relative;
+    box-sizing: border-box;
+    width: 330px;
+    height: 100%;
+    padding: 10px;
+    background: linear-gradient(rgba(41, 41, 41, 0.94), rgba(20, 20, 20, 0.86));
+    pointer-events: auto;
+}
+
+.s18-box[hidden],
+.s18-desk [hidden],
+.s18-music[hidden] {
+    display: none !important;
+}
+
+.s18-head {
+    margin: 0;
+    overflow: hidden;
+    color: rgb(80, 154, 191);
+    font: 400 25px/29px var(--s18-font);
+    letter-spacing: 0;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.s18-line {
+    position: absolute;
+    top: 50px;
+    inset-inline: 10px;
+    display: -webkit-box;
+    max-height: 26px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+/* the lower boxes have room for two lines, the upper ones have something right below */
+.s18-row:not(.s18-row + .s18-row) .s18-line {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.s18-row + .s18-row .s18-line {
+    top: 43px;
+    height: 26px;
+    align-content: center;
+}
+
+.s18-buttons {
+    position: absolute;
+    bottom: 14px;
+    inset-inline: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.s18-row + .s18-row .s18-buttons {
+    bottom: 11px;
+}
+
+.s18-desk .s18-press.DialogButton.DialogButton.DialogButton {
+    flex: 0 1 auto;
+    margin: 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: 24px !important;
+    padding: 0 10px 0 8px !important;
+    overflow: hidden;
+    font-size: 10px !important;
+    line-height: 24px !important;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.s18-buttons.s18-tight {
+    gap: 6px;
+}
+
+.s18-desk .s18-tight .s18-press.DialogButton.DialogButton.DialogButton {
+    padding: 0 6px !important;
+    font-size: 9px !important;
+}
+
+.s18-faces {
+    position: absolute;
+    top: 75px;
+    inset-inline: 10px 3px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 36px);
+    grid-auto-rows: 36px;
+    gap: 2px;
+    height: 112px;
+    overflow: hidden;
+}
+
+.s18-face {
+    box-sizing: border-box;
+    width: 36px;
+    height: 36px;
+    padding: 1px;
+    background: none;
+    border: 1px solid rgb(83, 164, 196);
+    cursor: pointer;
+}
+
+.s18-face.ingame {
+    border-color: rgb(144, 186, 60);
+}
+
+.s18-face:is(:hover, :focus-visible) {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.s18-face img {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+.s18-bar {
+    position: absolute;
+    top: 72px;
+    inset-inline: 10px;
+    box-sizing: border-box;
+    height: 18px;
+    padding: 3px;
+    border: 1px solid var(--s18-label);
+}
+
+.s18-bar i {
+    display: block;
+    height: 100%;
+    background: var(--s18-label);
+}
+
+.s18-badges {
+    position: absolute;
+    top: 100px;
+    inset-inline: 10px;
+    display: flex;
+}
+
+.s18-badge {
+    display: grid;
+    grid-template: 64px 26px / 64px 1fr;
+    column-gap: 10px;
+    row-gap: 4px;
+    box-sizing: border-box;
+    width: 148px;
+    padding-inline-end: 6px;
+    color: var(--s18-label);
+}
+
+.s18-badge img {
+    width: 64px;
+    height: 64px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.s18-badge.s18-soon img {
+    filter: none;
+}
+
+.s18-badge span {
+    align-self: center;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    max-height: 64px;
+}
+
+.s18-badge b {
+    grid-column: 1 / -1;
+    display: -webkit-box;
+    overflow: hidden;
+    color: var(--s18-text);
+    font-weight: 400;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.s18-badge b.s18-tight {
+    max-height: 33px;
+    margin-bottom: -7px;
+    font-size: 10px;
+    line-height: 11px;
+    -webkit-line-clamp: 3;
+}
+
+.s18-guide-list {
+    position: absolute;
+    top: 70px;
+    inset-inline: 10px;
+    display: grid;
+    gap: 2px;
+}
+
+.s18-guide {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0;
+    color: var(--s18-text);
+    font: 400 11px/13px var(--s18-font);
+    text-align: start;
+    background: rgb(20, 20, 20);
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-guide img {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    background: #000;
+}
+
+.s18-guide span {
+    display: -webkit-box;
+    max-height: 26px;
+    padding-inline-end: 6px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.s18-guide:is(:hover, :focus-visible) span {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ---- lower edge: Valve's own logo from its server, words, friends ---- */
+
+.s18-logo {
+    position: absolute;
+    bottom: 34px;
+    inset-inline-start: calc(var(--s18-strip) + 26px);
+    width: 102px;
+    height: 31px;
+    background: url("https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016") center / contain no-repeat;
+    filter: brightness(1.25);
+}
+
+.s18-chat {
+    position: absolute;
+    bottom: 1px;
+    inset-inline-start: calc(var(--s18-strip) + 884px);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    width: 126px;
+    height: 84px;
+    padding: 0 19px 22px 0;
+    color: var(--s18-label-focus);
+    font: 400 11px/12px var(--s18-font);
+    text-align: start;
+    text-transform: uppercase;
+    background: linear-gradient(to bottom left, rgba(120, 140, 146, 0.75), rgba(120, 140, 146, 0) 62%) right top / 49px 34px no-repeat;
+    border: 0;
+    cursor: pointer;
+}
+
+.s18-chat span {
+    white-space: pre-line;
+    max-width: 62px;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+.s18-chat::after {
+    content: "";
+    flex: none;
+    width: 27px;
+    height: 27px;
+    background: rgb(196, 196, 196);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none' stroke='%23000'%3E%3Cpath stroke-width='1.2' d='M.7 20.3C2 18.8 2.7 17.4 2.2 16.2A9.9 9.9 0 1 1 6.1 19.4C4.5 19 2.6 20.1.7 20.3z'/%3E%3Cpath stroke-width='2' d='M10.5 5.5v10M5.5 10.5h10'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.s18-chat:is(:hover, :focus-visible),
+.s18-chat:is(:hover, :focus-visible)::after {
+    color: #fff;
+}
+
+.s18-chat:is(:hover, :focus-visible)::after {
+    background: #fff;
+}
+
+/* Steam's own bar: only the words that have no box, logo or link above. The three of 2018 come first */
+[data-s18-desk] .XZEwe9qbRcY- {
+    position: absolute;
+    bottom: 38px;
+    inset-inline-start: calc(var(--s18-strip) + 225px);
+    flex: none;
+    width: 650px;
+    max-width: none;
+    height: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+[data-s18-desk] .l0j46SFqDDI-.KS0a1PaPYJs- {
+    position: static;
+    justify-content: flex-start;
+    height: 40px;
+    background: none;
+    border: 0;
+    transform: none;
+}
+
+[data-s18-desk] .KS0a1PaPYJs- .ObVX0lPurkw- {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+    gap: 6px 30px;
+    height: auto;
+    padding-top: 11px;
+}
+
+[data-s18-desk] .KS0a1PaPYJs- .-FZZ36f15k8-.DialogButton {
+    height: 18px !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+}
+
+[data-s18-desk] .KS0a1PaPYJs- .tool-tip-source {
+    order: 9;
+}
+
+[data-s18-desk] .tool-tip-source:has(> [data-s18-type="Browser"]) {
+    order: 1;
+}
+
+[data-s18-desk] .tool-tip-source:has(> [data-s18-type="SoundtrackPlayer"]) {
+    order: 2;
+}
+
+[data-s18-desk] .tool-tip-source:has(> [data-s18-type="Settings"]) {
+    order: 3;
+}
+
+[data-s18-desk] .tool-tip-source:has(> :is([data-s18-type="Notes"], [data-s18-type="Timer"])) {
+    order: 4;
+}
+
+[data-s18-desk] .tool-tip-source:has(> :is([data-s18-type="GameOverview"], [data-s18-type="Achievements"], [data-s18-type="Guides"], [data-s18-type="Discussions"], [data-s18-type="Screenshots"], [data-s18-type="FriendsList"], [data-s18-type="Workshop"], [data-s18-type="DLC"], [data-s18-type="RemotePlayTogether"], [data-s18-type="MultiplayerSessionLinkShare"], [data-s18-type="GameServers"], [data-s18-type="AIContentReport"], [data-s18-type="Controller"])),
+[data-s18-desk] .tool-tip-source:has(> .-FZZ36f15k8-:disabled) {
+    display: none;
+}
+
+/* Steam's own upper part: clock, play time, logo and "back to game" are shown above. What the old overlay did not have stays below the play times:
+   batteries of controllers, the end of a trial, "exit game", the state of the connection */
+[data-s18-desk] ._5WeQYVbKKuQ- {
+    position: absolute;
+    top: 104px;
+    inset-inline-start: var(--s18-strip);
+    display: block;
+    width: 330px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+[data-s18-desk] ._5WeQYVbKKuQ- .E7SNe9vaRLw- {
+    width: auto;
+}
+
+[data-s18-desk] ._5WeQYVbKKuQ- .E7SNe9vaRLw- > :is(.mcf8X3mriMI-, .Lxepm7q0WEM-, .mcf8X3mriMI- + .Or3T-oV-fWY-),
+[data-s18-desk] ._5WeQYVbKKuQ- .fdFBCWalE5A- .ukusNg84-5c-.ukusNg84-5c-,
+[data-s18-desk] ._5WeQYVbKKuQ- .uFoIjcHrZTU-.HAU7bQn3Z9c- {
+    display: none;
+}
+
+/* the timeline measures this place and is not drawn without it */
+[data-s18-desk] ._5WeQYVbKKuQ- .uFoIjcHrZTU- {
+    position: absolute;
+    top: -84px;
+    inset-inline-start: 250px;
+    width: 420px;
+    height: 0;
+    padding: 0;
+}
+
+[data-s18-desk] ._5WeQYVbKKuQ- .fdFBCWalE5A- {
+    width: auto;
+    margin-top: 8px;
+    align-items: flex-start;
+}
+
+[data-s18-desk] ._5WeQYVbKKuQ- .E7SNe9vaRLw- .QzUvHrX-lxU-.QzUvHrX-lxU- {
+    margin-top: 0;
+    color: rgb(203, 191, 87);
+    font: 400 11px/15px var(--s18-font);
+}
+
+[data-s18-desk] ._5WeQYVbKKuQ- .uWrnFHQrZ1I- {
+    height: 24px;
+    margin-top: 6px;
+    font-size: 10px;
+}

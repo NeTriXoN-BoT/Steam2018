@@ -1,0 +1,1081 @@
+/* Friends list and chat of June 2018: the old value for every rule that has changed since.
+   Written by a script that compares both versions; changes by hand belong into friends.css. */
+
+.friendsui-container button.DialogButton {
+    background: #3d4450;
+}
+
+.friendsui-container .DialogBody {
+    padding-top: 4px;
+    padding-inline-end: 12px;
+}
+
+.friendsui-container .ModalPosition_Dismiss .closeButton {
+    width: 22px;
+    height: 22px;
+    background-color: rgb( 37, 40, 46 );
+}
+
+.friendsui-container .ModalPosition_Dismiss .closeButton:hover {
+    opacity: 1.0;
+}
+
+.friendsui-container .ModalPosition_Content {
+    max-height: 90vh;
+}
+
+.friendsui-container .DialogContent {
+    background: radial-gradient( circle at top left, rgba( 74, 81, 92, 0.4 ) 0%, rgba( 75, 81, 92, 0 ) 60% ), #25282e;
+    padding-top: 32px;
+    padding-inline-end: 6px;
+    padding-bottom: 32px;
+    padding-inline-start: 32px;
+}
+
+.friendsui-container .DialogContentTransition {
+    background: radial-gradient( circle at top left, rgba( 74, 81, 92, 0.4 ) 0%, rgba( 75, 81, 92, 0 ) 60% ), #25282e;
+}
+
+.friendsui-container .DialogHeader {
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 34px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.friendsui-container .DialogFooter {
+    margin-top: 16px;
+}
+
+.friendsui-container .DialogBodyText {
+    color: #969696;
+}
+
+.friendsui-container .DialogLabel {
+    color: #969696;
+}
+
+.friendsui-container .DialogLabelStrong {
+    color: #969696;
+}
+
+.friendsui-container .DialogInputRequirementLabel {
+    color: #b80505;
+}
+
+.friendsui-container .DialogRequirementLabel {
+    color: #b80505;
+}
+
+.friendsui-container ._DialogInputContainer {
+    box-shadow: inset 0px 0px 0px #0000;
+}
+
+.friendsui-container button.DialogButton.Primary {
+    background: linear-gradient( to right, #11aaff 1%, #3366ff 20% );
+}
+
+.friendsui-container button.DialogButton.Primary:hover {
+    background: linear-gradient( to right, #11aaff 1%, #3366ff 60% );
+}
+
+.friendsui-container button.DialogButton:hover {
+    box-shadow: 0 8px 16px 0 rgba( 0, 0, 0, 0.26 );
+}
+
+.friendsui-container .DialogToggle_Description {
+    color: #808080;
+}
+
+.friendsui-container .DialogDropDown:hover {
+    box-shadow: 0 6px 8px 0 rgba( 0, 0, 0, 0.16 );
+}
+
+.friendsui-container .DialogDropDown_Arrow {
+    width: 18px;
+}
+
+.friendsui-container .DialogListBuilderInput_Input {
+    background: transparent;
+}
+
+.friendsui-container .DialogCheckbox {
+    background-color: #24262b;
+}
+
+.friendsui-container .DialogBodyNotificationBar {
+    background-color: rgb( 36, 164, 214 );
+    color: black;
+    padding-top: 2px;
+    padding-inline-end: 12px;
+    padding-bottom: 2px;
+    padding-inline-start: 2px;
+}
+
+.friendsui-container .DialogBodyNotificationBar svg {
+    height: 16px;
+    width: 16px;
+    margin-inline-start: 8px;
+    margin-inline-end: 8px;
+}
+
+.friendsui-container .form {
+    border: 1px dotted cyan;
+}
+
+.friendsui-container .VariableHeight {
+    border: 2px inset blue;
+}
+
+.friendsui-container .friendlist {
+    min-width: 200px;
+}
+
+.friendsui-container .friendListHeaderContainer {
+    min-height: 98px;
+    background-color: rgb( 35, 38, 44 );
+}
+
+.friendsui-container .currentUserContainer {
+    border-bottom: 1px solid rgba( 67, 73, 83, .5 );
+}
+
+.friendsui-container .currentUserAvatar {
+    box-shadow: 1px 2px 18px rgba( 0, 0, 0, 0.3 );
+}
+
+.friendsui-container .compactView .AvatarAndUser {
+    padding-top: 8px;
+}
+
+.friendsui-container .horizontalTabBarSeparator {
+    background-color: rgba( 267, 73, 83, 1 );
+}
+
+.friendsui-container .FriendChatTypingNotification {
+    background-color: rgb( 29, 30, 35 );
+    background: linear-gradient( to top, rgba( 26, 28, 33, .9 ) 0%, rgba( 29, 30, 35, .9 ) 12px, rgba( 29, 30, 35, 0 ) 80% );
+}
+
+.friendsui-container .ScratchPadConnect {
+    background-color: rgb( 46, 47, 53 );
+}
+
+.friendsui-container .socialListTab {
+    padding-top: 2px;
+    letter-spacing: 2px;
+    padding-inline-start: 8px;
+    font-size: 12px;
+}
+
+.friendsui-container .tab-search-anim-appear {
+    opacity: 0.0;
+}
+
+.friendsui-container .tab-search-anim-enter {
+    opacity: 0.0;
+}
+
+.friendsui-container .friendInviteButton.bright.acceptFriendInvite {
+    box-shadow: 0 2px 8px 0 rgba( 0, 0, 0, 0.6 );
+}
+
+.friendsui-container .friendInviteButton.bright.declineFriendInvite {
+    box-shadow: 0 2px 8px 0 rgba( 0, 0, 0, 0.6 );
+}
+
+.friendsui-container .confirmInviteButton.confirmInvites {
+    background-color: #3366ff;
+    background: linear-gradient( to right, #3366ff 0%, #3366ff 50% );
+}
+
+.friendsui-container .confirmInviteButton.confirmInvites:hover {
+    box-shadow: 0 8px 16px 0 rgba( 0, 0, 0, 0.26 );
+}
+
+.friendsui-container .confirmInviteRequestContainer .confirmInviteButton.dim:hover {
+    background-color: #333;
+    background: none;
+}
+
+.friendsui-container .confirmInvites.dim:hover {
+    background-color: #333;
+    background: none;
+}
+
+.friendsui-container .confirmInvites.dim {
+    background-color: #333;
+    background: none;
+}
+
+.friendsui-container .friendGroup.friendRequests .friend .avatarHolder img.avatar {
+    filter: brightness( 1 ) saturate( 1 );
+}
+
+.friendsui-container .activeTab {
+    box-shadow: 0px -2px 3px 0px rgba( 0, 0, 0, .05 ), 4px -1px 1px 0px rgba( 0, 0, 0, 0.05 );
+}
+
+.friendsui-container .friend {
+    box-shadow: 0px 0px 0px 0px rgba( 0, 0, 0, 0 );
+}
+
+.friendsui-container .friendGroup .SteamPlayerGroupFooter {
+    height: 38px;
+    padding-top: 2px;
+}
+
+.friendsui-container .friend.offline .avatarHolder img.avatar {
+    filter: brightness( 60% ) saturate( 10% );
+}
+
+.friendsui-container .friend.offline:hover .avatarHolder img.avatar {
+    filter: brightness( 100% ) saturate( 100% );
+}
+
+.friendsui-container .friend.offline.Friend_ContextMenuActive .avatarHolder img.avatar {
+    filter: brightness( 100% ) saturate( 100% );
+}
+
+.friendsui-container .CompactFriendsList .friend.slowconnecting {
+    filter: brightness( 1.0 );
+}
+
+.friendsui-container .CompactFriendsList .friend.reconnecting {
+    filter: brightness( 1.0 );
+}
+
+.friendsui-container .SteamPlayerGroupFooter .SteamPlayerGroupFooterCount {
+    height: 36px;
+}
+
+.friendsui-container .SteamPlayerGroupFooterCount .count {
+    line-height: 36px;
+}
+
+.friendsui-container .SteamPlayerGroupFooterCount.twoDigits .count {
+    font-size: 18px;
+}
+
+.friendsui-container .friend.firstInGroup .SteamPlayerGroupLines {
+    width: 8px;
+}
+
+.friendsui-container .CompactFriendsList .friend.firstInGroup .SteamPlayerGroupLines {
+    margin-inline-start: -6px;
+}
+
+.friendsui-container .CompactFriendsList .SteamPlayerGroupFooter .SteamPlayerGroupLines {
+    margin-inline-start: -6px;
+}
+
+.friendsui-container .friend.inGroup .SteamPlayerGroupLines {
+    height: 56px;
+    width: 8px;
+}
+
+.friendsui-container .CompactFriendsList .friend.inGroup .SteamPlayerGroupLines {
+    margin-inline-start: -6px;
+}
+
+.friendsui-container .friend.lastInGroup .SteamPlayerGroupLines {
+    width: 8px;
+}
+
+.friendsui-container .SteamPlayerGroupFooter .SteamPlayerGroupLines {
+    height: 24px;
+    width: 8px;
+}
+
+.friendsui-container .AvatarAndUser {
+    padding-top: 8px;
+}
+
+.friendsui-container .currentUserContainer .labelHolder {
+    margin-top: 0px;
+    margin-inline-end: 84px;
+    margin-bottom: -4px;
+}
+
+.friendsui-container .ChatTabs {
+    padding-top: 1px;
+}
+
+.friendsui-container .TestGradient {
+    background: linear-gradient( 170deg, rgba( 21, 92, 28, 1 ) 0px, rgba( 14, 72, 12, 1 ) 32px, rgb( 5, 47, 9 ) 84px, rgba( 15, 135, 24, 1 ) 196px, rgba( 12, 110, 20, 1 ) 228px, rgba( 12, 110, 20, 1 ) 276px, rgba( 78, 86, 96, 1 ) 288px, rgba( 78, 86, 96, 1 ) 320px, rgba( 55, 59, 66, 1 ) 368px, rgba( 55, 59, 66, 1 ) 380px, rgba( 16, 18, 20, 1 ) 462px );
+}
+
+.friendsui-container .chatTab .chatTabUnreadBadge {
+    background: rgba( 161, 98, 3, 0.3 );
+}
+
+.friendsui-container .FriendMessageCount {
+    background: rgba( 161, 98, 3, 0.3 );
+}
+
+.friendsui-container .ChatUnreadMessageIndicator {
+    background: rgba( 161, 98, 3, 0.3 );
+    height: 22px;
+}
+
+.friendsui-container .ChatRoomNotificationSettingsDialog .ChatUnreadMessageIndicator {
+    border-radius: 0px;
+    background: radial-gradient( ellipse farthest-corner at 0% 50%, rgba( 255, 153, 0, 0.8 ) 0%, rgba( 233, 154, 35, 0.2 ) 40%, rgba( 233, 154, 35, 0 ) 70% );
+}
+
+.friendsui-container .chatRoomTextChannel .ChatUnreadMessageIndicator {
+    border-radius: 0px;
+    background: radial-gradient( ellipse farthest-corner at 0% 50%, rgba( 255, 153, 0, 0.3 ) 0%, rgba( 233, 154, 35, 0.1 ) 30%, rgba( 233, 154, 35, 0 ) 70% );
+}
+
+.friendsui-container .quickAccessFriends .ChatUnreadMessageIndicator {
+    height: 56px;
+    width: 44px;
+    border-radius: 0px;
+    background: none;
+}
+
+.friendsui-container .quickAccessFriends .ChatUnreadMessageIndicator .chatUnreadCircle {
+    margin-top: 46px;
+    margin-inline-start: 38px;
+}
+
+.friendsui-container .ChatUnreadMessageIndicator .chatUnreadCircle {
+    background-color: yellow;
+}
+
+.friendsui-container .chatTab .UnreadGlow {
+    opacity: 0;
+}
+
+.friendsui-container .unreadMessageViolator {
+    margin-top: 0;
+    border-top-width: 0;
+}
+
+.friendsui-container .chatFileUploadPreviewContainer {
+    min-width: 40px;
+    box-shadow: 0 10px 32px 0px #000000ab;
+}
+
+.friendsui-container .chatImageContainer {
+    background-color: rgba( 44, 48, 54, 1 );
+    padding-top: 2px;
+    padding-inline-end: 2px;
+    padding-bottom: 2px;
+    padding-inline-start: 2px;
+    box-shadow: 0 6px 14px 1px #00000063;
+    min-height: 50px;
+}
+
+.friendsui-container .chatVideoContainer {
+    background-color: rgba( 44, 48, 54, 1 );
+    padding-top: 2px;
+    padding-inline-end: 2px;
+    padding-bottom: 2px;
+    padding-inline-start: 2px;
+    box-shadow: 0 6px 14px 1px #00000063;
+}
+
+.friendsui-container .BBCodeResizableComponent.Minimized {
+    box-shadow: 0 0 0 0 #00000000;
+    min-height: 0px;
+}
+
+.friendsui-container .chatVideoPlayControl .playButtonContainer {
+    padding-top: 32px;
+    padding-inline-end: 32px;
+    padding-bottom: 32px;
+    padding-inline-start: 32px;
+}
+
+.friendsui-container .chatFileUploadProgressContainer {
+    box-shadow: 0 10px 32px 0px #000000ab;
+}
+
+.friendsui-container .msg div.ChatMessageOpenGraph {
+    color: rgb( 192, 192, 192 );
+    margin-bottom: 16px;
+}
+
+.friendsui-container .msg div.SteamPublishedFile {
+    color: rgb( 192, 192, 192 );
+    margin-bottom: 16px;
+}
+
+.friendsui-container .msg .OpenGraphMessageURL {
+    background-color: rgba( 0, 0, 0, 0.5 );
+    background: linear-gradient( to right, rgba( 0, 0, 0, .2 ) 0%, rgba( 0, 0, 0, .1 ) 30%, rgba( 0, 0, 0, 0.1 ) 100% );
+}
+
+.friendsui-container .OpenGraphMessageURL_full {
+    opacity: 0.0;
+}
+
+.friendsui-container .OpenGraphFooter:hover .OpenGraphMessageURL_short {
+    opacity: 0.0;
+}
+
+.friendsui-container .OpenGraphFooter:hover .OpenGraphMessageURL_full {
+    opacity: 1.0;
+}
+
+.friendsui-container .ChatMessageOpenGraph_Title {
+    font-size: 16px;
+}
+
+.friendsui-container .msg .SteamPublishedFile {
+    color: rgb( 192, 192, 192 );
+}
+
+.friendsui-container .ChatMessageInvite {
+    box-shadow: 0 6px 14px 1px #00000063;
+}
+
+.friendsui-container .ChatMessageInvite.broadcastInviteMsg .leftInviteContainer {
+    background-color: #000c;
+}
+
+.friendsui-container .msg.ChatMessageInvite .invitedTimeLabel {
+    color: rgb( 116, 133, 155 );
+}
+
+.friendsui-container .Invite_ExpireTime {
+    color: rgb( 116, 133, 155 );
+}
+
+.friendsui-container .inviteeNameLabel {
+    color: white;
+}
+
+.friendsui-container .inviteLinkContainer .DialogInputLabelGroup .DialogInput {
+    border: 0.5px solid rgba( 139, 153, 170, .4 );
+    border-style: inset;
+}
+
+.friendsui-container .inviteLinkContainer .DialogDropDown._DialogInputContainer {
+    background-color: transparent;
+    padding-top: 0;
+    padding-inline-end: 36px;
+    padding-bottom: 0;
+    padding-inline-start: 0;
+    color: #777;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+}
+
+.friendsui-container .inviteLinkContainer .DialogDropDown._DialogInputContainer:hover {
+    color: #aaa;
+}
+
+.friendsui-container .inviteLinkContainer .DialogDropDown._DialogInputContainer .DialogDropDown_Arrow {
+    width: 12px;
+}
+
+.friendsui-container .ChatMessageEntryVoice {
+    margin-inline-end: 24px;
+    margin-inline-start: 24px;
+    box-shadow: rgb( 0, 0, 0 ) 0px 0px 4px inset;
+    background: radial-gradient( 128px 128px at 20% 50%, rgb( 29, 168, 52 ) 0%, rgba( 27, 28, 32, 0 ) 100% );
+    background-color: rgb( 27, 28, 32 );
+}
+
+.friendsui-container .ChatMessageEntryVoice .activeVoicePushToTalk {
+    opacity: 1.0;
+}
+
+.friendsui-container .friendListHeaderContainer .activeVoicePushToTalk {
+    opacity: 1.0;
+}
+
+.friendsui-container .OneOnOneVoice-anim-appear {
+    opacity: 0.0;
+}
+
+.friendsui-container .OneOnOneVoice-anim-enter {
+    opacity: 0.0;
+}
+
+.friendsui-container .OneOnOneVoiceActive {
+    background: radial-gradient( 64% 124px at 10% 50%, rgba( 28, 147, 49, .5 ) 0%, rgba( 28, 147, 49, 0 ) 70% );
+}
+
+.friendsui-container .OneOnOneVoiceStatusLabel {
+    margin-top: 12px;
+}
+
+.friendsui-container .OneOnOneVoiceRoomControls .friend .avatarHolder img.avatar {
+    border-bottom: 1px solid #fff8;
+    box-shadow: inset 1px 1px 4px rgba( 0, 0, 0, 1 ), inset 1px 1px 4px rgba( 0, 0, 0, 1 ), 1px 0 1px #FFF3, 0 1px 0 #FFF3;
+}
+
+.friendsui-container .friend.emptyFriend .avatarHolder img.avatar {
+    border-bottom: 1px solid #fff8;
+    box-shadow: inset 1px 1px 4px rgba( 0, 0, 0, 1 ), inset 1px 1px 4px rgba( 0, 0, 0, 1 ), 1px 0 1px #FFF3, 0 1px 0 #FFF3;
+}
+
+.friendsui-container .OneOnOneVoiceRoomControls.OneOnOneVoiceActive .friend .avatarHolder img.avatar {
+    box-shadow: inset 1px 1px 4px rgba( 0, 0, 0, 1 ), inset 1px 1px 4px rgba( 0, 0, 0, 1 ), 1px 0 1px rgba( 65, 189, 121, .3 ), 0 1px 0 rgba( 65, 189, 121, .3 );
+}
+
+.friendsui-container .OneOnOneVoiceRoomControls.OneOnOneVoiceActive .friend.emptyFriend .avatarHolder img.avatar {
+    box-shadow: inset 1px 1px 4px rgba( 0, 0, 0, 1 ), inset 1px 1px 4px rgba( 0, 0, 0, 1 ), 1px 0 1px rgba( 65, 189, 121, .3 ), 0 1px 0 rgba( 65, 189, 121, .3 );
+}
+
+.friendsui-container .SonarCircle {
+    border: 1px solid greenyellow;
+}
+
+.friendsui-container .VoiceToggleIconCtn {
+    width: 28px;
+    height: 28px;
+}
+
+.friendsui-container .chatWindow .chatHeader {
+    background-color: rgba( 58, 62, 70, 1 );
+}
+
+.friendsui-container .activeVoiceControls {
+    background: #38404b;
+}
+
+.friendsui-container .SingleUserChat .activeVoiceControls {
+    background-color: transparent;
+    background: transparent;
+}
+
+.friendsui-container .ChatMessageEntryVoice .activeVoiceControls {
+    background: none;
+}
+
+.friendsui-container .chatRoomVoiceChannel.ActiveVoiceChannel .VoiceControlPanelButton.chatEndVoiceChat {
+    min-width: 48px;
+    border-inline-start: .5px solid rgb( 46, 60, 68 );
+}
+
+.friendsui-container .activeVoiceButtons button {
+    background: none;
+    margin-top: 4px;
+    border-radius: 2px;
+}
+
+.friendsui-container .VoiceControlPanelButton.ToggleMicrophoneButton.NoMicrophone .SVGIcon_Microphone {
+    fill: #f43;
+}
+
+.friendsui-container .MemberListColumn .friend.online .avatarHolder .avatarStatus {
+    background: linear-gradient( to right, rgba( 109, 207, 246, 1 ) 0%, rgba( 109, 207, 246, 1 ) 2px, rgba( 109, 207, 246, 0 ) 2px, rgba( 109, 207, 246, 0 ) 100% );
+    background-color: rgba( 109, 207, 246, 0 );
+}
+
+.friendsui-container .MemberListColumn .friend.ingame .avatarHolder .avatarStatus {
+    background: linear-gradient( to right, rgba( 140, 214, 29, 1 ) 0%, rgba( 140, 214, 29, 1 ) 2px, rgba( 140, 214, 29, 0 ) 2px, rgba( 140, 214, 29, 0 ) 100% );
+    background-color: rgba( 140, 214, 29, 0 );
+}
+
+.friendsui-container .chatRoomGroupNavColumn {
+    box-shadow: 0 0 22px 0 #00000033;
+}
+
+.friendsui-container .chatRoomMembers {
+    border-inline-end: 6px solid rgba( 34, 37, 43, 0 );
+}
+
+.friendsui-container .MemberListColumn .friendGroup .groupName .groupCountCollapsed {
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.friendsui-container .chatRoomGroupNavCollapseExpand {
+    width: 20px;
+}
+
+.friendsui-container .chatRoomGroupNavCollapsed .chatRoomVoiceChannel.ActiveVoiceChannel:hover {
+    box-shadow: 4px 2px 18px 0px #00000088;
+}
+
+.friendsui-container .chatRoomGroupNavCollapsed .chatRoomTextChannel.ActiveTextChannel:hover {
+    background: linear-gradient( to right, rgba( 58, 62, 70, 1 ) 0px, rgba( 58, 62, 70, 1 ) 46px, rgba( 58, 62, 70, 0 ) 47px, rgba( 0, 0, 0, 0 ) 100% );
+}
+
+.friendsui-container .chatWindow .chatEntry {
+    padding-bottom: 8px;
+}
+
+.friendsui-container .ChatRoomSpeaker {
+    margin-top: 8px;
+}
+
+.friendsui-container .ChatRoomSpeaker .speaker .speakerAvatar {
+    width: 22px;
+    height: 22px;
+}
+
+.friendsui-container .ChatMsgSlashEmote .speaker .speakerAvatar {
+    width: 22px;
+    height: 22px;
+}
+
+.friendsui-container .msg.serverMsg .msgText {
+    background: transparent;
+}
+
+.friendsui-container .msg.timeDivision {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.friendsui-container .gameInviteMsg .productImage {
+    box-shadow: 0 4px 12px 0px #00000088;
+}
+
+.friendsui-container .broadcastInviteMsg .productImage {
+    box-shadow: 0 4px 12px 0px #00000088;
+}
+
+.friendsui-container .broadcastViewRequestMsg .productImage {
+    box-shadow: 0 4px 12px 0px #00000088;
+}
+
+.friendsui-container .gameInviteMsg .productName {
+    line-height: 24px;
+}
+
+.friendsui-container .broadcastInviteMsg .productName {
+    line-height: 24px;
+}
+
+.friendsui-container .broadcastViewRequestMsg .productName {
+    line-height: 24px;
+}
+
+.friendsui-container .tradeInviteMsg.tradeInviteSender .leftInviteContainer {
+    min-width: 66px;
+    padding-top: 0;
+    padding-inline-end: 0;
+    padding-bottom: 0;
+    padding-inline-start: 0;
+}
+
+.friendsui-container .tradeInviteMsg.tradeInviteSender .leftInviteContainer .SVGIcon_Trade {
+    width: 48px;
+    padding-inline-start: 8px;
+}
+
+.friendsui-container .FriendChatTimeStamp {
+    margin-inline-end: 1px;
+}
+
+.friendsui-container .msg a {
+    border-bottom: 1px dotted rgba( 109, 207, 246, .6 );
+    padding-bottom: 0px;
+}
+
+.friendsui-container .msg a.OpenGraphImgContainer:hover {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.friendsui-container .msg a:hover {
+    border-bottom: 1px dotted rgba( 176, 233, 255, .5 );
+}
+
+.friendsui-container .SingleUserChat .msg {
+    margin-inline-end: 48px;
+}
+
+.friendsui-container .titleBarContainer.ChatTabs {
+    background: linear-gradient( to bottom, rgba( 24, 26, 30, 0.8 ) 0%, rgba( 24, 26, 30, 0.5 ) 70%, rgba( 24, 26, 30, 0.2 ) 100% );
+}
+
+.friendsui-container .friendListCreateChatTestButton {
+    background: blue;
+}
+
+.friendsui-container .friendListCreateChatTestButton:hover {
+    background: lightblue;
+}
+
+.friendsui-container .compactView .friendListButton.addFriendButton {
+    margin-top: -2px;
+}
+
+.friendsui-container .addFriendButton .SVGIcon_AddFriend .plusCircle {
+    fill: rgba( 183, 204, 213, 1 );
+}
+
+.friendsui-container .addFriendButton .SVGIcon_AddFriend .friendHead {
+    fill: rgb( 120, 138, 146 );
+}
+
+.friendsui-container .addFriendButton .SVGIcon_AddFriend .friendBody {
+    fill: rgb( 120, 138, 146 );
+}
+
+.friendsui-container .addFriendButton:hover .SVGIcon_AddFriend .plusCircle {
+    fill: white;
+}
+
+.friendsui-container .addFriendButton:hover .SVGIcon_AddFriend .friendHead {
+    fill: rgb( 170, 194, 204 );
+}
+
+.friendsui-container .addFriendButton:hover .SVGIcon_AddFriend .friendBody {
+    fill: rgb( 170, 194, 204 );
+}
+
+.friendsui-container .friendSettingsButton {
+    height: 24px;
+}
+
+.friendsui-container .friendSettingsButton .SVGIcon_Settings {
+    fill: rgb( 84, 94, 99 );
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    margin-inline-start: 2px;
+}
+
+.friendsui-container .friendSettingsButton:hover .SVGIcon_Settings {
+    fill: rgba( 120, 138, 146, 1 );
+}
+
+.friendsui-container .ChatRoomGroupAvatar.Small .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .chatTab.active .ChatTabContent {
+    filter: saturate( 1 );
+}
+
+.friendsui-container .HorizontalMiniSliderArrow.Left {
+    background: linear-gradient( to left, rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
+}
+
+.friendsui-container .HorizontalMiniSliderArrow.Right {
+    background: linear-gradient( to right, rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
+}
+
+.friendsui-container .chatActionMenuButton {
+    background: grey;
+}
+
+.friendsui-container .popupMenu .popupMenuChoice:hover {
+    background-color: lightblue;
+}
+
+.friendsui-container .mentionDialog {
+    box-shadow: 0 0 32px 0px #000000ab;
+}
+
+.friendsui-container .suggestOption {
+    margin-top: -0px;
+}
+
+.friendsui-container span.mention {
+    padding-bottom: 2px;
+    line-height: 16px;
+    box-shadow: 1px 1px 3px 0 rgba( 0, 0, 0, .2 );
+    max-height: 16px;
+}
+
+.friendsui-container span.mention.me {
+    text-shadow: 1px 1px 2px #00000033;
+}
+
+.friendsui-container .ConnectionTroubleContent {
+    height: 40%;
+    padding-top: 0;
+    padding-inline-end: 15%;
+    padding-bottom: 0;
+    padding-inline-start: 15%;
+    background: radial-gradient( 32% 45% at 50% 47%, rgba( 0, 0, 0, 1 ) 0%, rgba( 0, 0, 0, 0.8 ) 25%, rgba( 0, 0, 0, 0.5 ) 50%, rgba( 0, 0, 0, 0 ) 100% );
+}
+
+.friendsui-container .ConnectionTroubleContent .ConnectionTroubleMessage {
+    color: rgb( 90, 165, 249 );
+    text-transform: uppercase;
+    text-shadow: 0 0 16px #000000, 1 1 32px #000000, 2 2 34px #000000;
+    padding-bottom: 42px;
+}
+
+.friendsui-container .ConnectionTroubleContent .ConnectionTroubleReconnectMessage {
+    margin-top: 24px;
+    color: rgb( 90, 165, 249 );
+    text-transform: uppercase;
+    text-shadow: 0 0 16px #000000, 1 1 32px #000000, 2 2 34px #000000;
+    padding-bottom: 42px;
+}
+
+.friendsui-container .ConnectionTroubleContent .LoadingWrapper {
+    border-radius: 50%;
+}
+
+.friendsui-container .favoriteElement .ChatRoomGroupAvatar.HasAvatar {
+    padding-inline-end: 1px;
+    padding-inline-start: 1px;
+}
+
+.friendsui-container .favoriteElement .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .compactQuickAccess .favoriteElement .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .friend.quickAccessFriend .playerNameQuickAccessContainer .playerName {
+    width: 50x;
+}
+
+.friendsui-container .chatWindow-anim-appear .VoiceRoomChatWindow {
+    opacity: 0.0;
+}
+
+.friendsui-container .chatWindow-anim-enter .VoiceRoomChatWindow {
+    opacity: 0.0;
+}
+
+.friendsui-container .BBCodeYouTubeComponent {
+    margin-bottom: 12px;
+}
+
+.friendsui-container .BBCodeYouTubeComponent.Minimized {
+    background: transparent;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.friendsui-container .YoutubePlayer {
+    border-radius: 6px;
+    padding-top: 4px;
+    padding-inline-end: 4px;
+    padding-bottom: 4px;
+    padding-inline-start: 4px;
+}
+
+.friendsui-container .friendsListSectionTitle.chatSectionTitle .groupChatSectionTitle {
+    padding-inline-start: 8px;
+    padding-top: 4px;
+}
+
+.friendsui-container .compactView .friendsListSectionTitle.chatSectionTitle .groupChatSectionTitle {
+    padding-top: 3px;
+}
+
+.friendsui-container .ChatRoomListGroupItem {
+    box-shadow: 0px 0px 0px rgba( 0, 0, 0, 0 );
+}
+
+.friendsui-container .ChatRoomListGroupItem .ChatRoomGroupAvatar .ChatRoomGroupAvatar_initials {
+    padding-top: 5px;
+}
+
+.friendsui-container .ChatRoomListGroupItem.ShowAllChannels .detailsView {
+    box-shadow: inset 2px 2px 18px #0000003f;
+}
+
+.friendsui-container .ChatRoomListGroupItem .membersInVoice .SVGIcon_VoiceRoom {
+    margin-inline-start: -6px;
+    stroke: rgba( 200, 241, 194, 1 );
+}
+
+.friendsui-container .ChatRoomListGroupItem .membersInVoice .voiceChatGroup {
+    margin-inline-end: 8px;
+}
+
+.friendsui-container button.chatRoomHeaderButton:hover {
+    filter: brightness( 100% );
+}
+
+.friendsui-container .unreadChatMessages {
+    background-color: blue;
+}
+
+.friendsui-container .InlineVolume button.VolumeIcon {
+    background: none;
+}
+
+.friendsui-container .InlineVolume ._DialogInputContainer {
+    background: none;
+}
+
+.friendsui-container .InlineVolume .DialogSlider_Container {
+    min-width: 140px;
+}
+
+.friendsui-container .InlineVolume .volumePercentage {
+    width: 24px;
+}
+
+.friendsui-container .currentUserContainer .ContextMenuButton .SVGIcon_DownArrowContextMenu {
+    width: 12px;
+    height: 12px;
+}
+
+.friendsui-container .ChatRoomGroupAvatar {
+    width: 56px;
+    height: 56px;
+    background-color: #222;
+    box-shadow: 0 3px 9px rgba( 10, 11, 13, 0.5 ), inset 0 0 9px rgba( 0, 0, 0, 0.5 );
+}
+
+.friendsui-container .inviteButton {
+    background-color: rgb( 21, 162, 254 );
+    padding-bottom: 0px;
+}
+
+.friendsui-container .ChatMessageInvite .inviteURLContainer {
+    margin-bottom: 16px;
+}
+
+.friendsui-container .ChatMessageInvite .inviteURLLink {
+    border-radius: 2px;
+    background-color: rgba( 173, 174, 175, 0.0 );
+    border: none;
+}
+
+.friendsui-container .ChatRoomGroupAvatar_initials {
+    padding-top: 5px;
+}
+
+.friendsui-container .ChatRoomGroupAvatar.EmojiInitials .ChatRoomGroupAvatar_initials {
+    filter: sepia( 1 ) hue-rotate( 170deg ) saturate( 0.3 ) brightness( 0.9 ) contrast( 1.3 );
+}
+
+.friendsui-container .chatRoomGroupHeader .ChatRoomGroupAvatar.EmojiInitials .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .ChatTabContent.ChatRoom .ChatRoomGroupAvatar.EmojiInitials .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .leftInviteContainer .ChatRoomGroupAvatar.EmojiInitials .ChatRoomGroupAvatar_initials {
+    padding-top: 6px;
+}
+
+.friendsui-container .chatRoomGroupHeaderNameandTag {
+    min-width: 0;
+}
+
+.friendsui-container .chatRoomGroupHeaderName {
+    font-size: 20px;
+    text-shadow: 1px 1px 2px #0006;
+}
+
+.friendsui-container .namedGroup .chatRoomGroupHeaderName {
+    font-size: 28px;
+}
+
+.friendsui-container .chatRoomVoiceChannel {
+    border-radius: 0px;
+}
+
+.friendsui-container .chatRoomVoiceChannel .chatRoomTextChannel {
+    min-width: 48px;
+    border-inline-start: 0.5px solid rgb( 46, 60, 68 );
+}
+
+.friendsui-container .chatRoomVoiceChannel.ActiveVoiceChannel .chatRoomTextChannel {
+    height: 28px;
+}
+
+.friendsui-container .ActiveVoiceChannel .VoiceChannelParticipants .friend {
+    filter: brightness( 1 );
+}
+
+.friendsui-container .ChatRoomAddRoomBtn {
+    color: blue;
+}
+
+.friendsui-container .ChatRoomAddRoomBtn .addRoomBtnText {
+    color: grey;
+}
+
+.friendsui-container .VoiceChannelInvite .leftInviteContainer .SVGIcon_VoiceRoom .Bubble {
+    fill: rgba( 200, 241, 194, 1 );
+    stroke: black;
+}
+
+.friendsui-container .OneOnOneVoiceRoomControls.OneOnOneVoiceActive .SVGIcon_VoiceRoom .Bubble {
+    fill: rgba( 200, 241, 194, 1 );
+}
+
+.friendsui-container .chatRoomVoiceChannel.ActiveVoiceChannel .SVGIcon_VoiceRoom .Bubble {
+    fill: rgba( 200, 241, 194, 1 );
+}
+
+.friendsui-container .VoiceToggle.Active .SVGIcon_VoiceRoom .Bubble {
+    fill: rgba( 200, 241, 194, 1 );
+}
+
+.friendsui-container .VoiceToggleIconCtn .SVGIcon_VoiceRoom {
+    stroke: rgb( 132, 146, 164 );
+}
+
+.friendsui-container .Active .VoiceToggleIconCtn .SVGIcon_VoiceRoom {
+    stroke: rgba( 0, 0, 0, 1 );
+}
+
+.friendsui-container .ActiveVoiceChannel .SVGIcon_VoiceRoom {
+    stroke: #000;
+    fill: rgb( 200, 241, 194 );
+}
+
+.friendsui-container .ActiveVoiceChannel .activeVoiceControls .SVGIcon_VoiceRoom {
+    stroke: #fff;
+}
+
+.friendsui-container .chatRoomVoiceChannel .ActiveTextChannel .chatRoomTextChannelName {
+    background-color: rgba( 58, 72, 79, 1 );
+    background: linear-gradient( to left, rgba( 46, 47, 53, 1 ) 0%, rgba( 46, 47, 53, 1 ) 22px, rgba( 58, 72, 79, 1 ) 44px );
+}
+
+.friendsui-container .dropGroupInviteDialog .dropGroupInviteDialog_Graphic .ChatRoomGroupAvatar .ChatRoomGroupAvatar_initials {
+    padding-top: 10px;
+}
+
+.friendsui-container .dropGroupInviteDialog .SVGIcon_VoiceRoom .Bubble {
+    stroke: black;
+}
+
+.friendsui-container .CreateChat_NonBetaFriendsWarning {
+    max-height: 0;
+}
+
+.friendsui-container .CreateChat_NonBetaFriendsWarning.Active {
+    max-height: 48px;
+    opacity: 1.0;
+}
+
+.friendsui-container .ClanListEntry {
+    box-shadow: 0px 0px 0px 0px rgba( 0, 0, 0, 0 );
+}
+
+.friendsui-container .ChatMessageInvite.GroupAlreadyJoined .ChatRoomGroupAvatar.Small .ChatRoomGroupAvatar_initials {
+    padding-top: 8px;
+    font-size: 28px;
+}
+
+.friendsui-container .ChatMessageInvite.Inviter .ChatRoomGroupAvatar.Small .ChatRoomGroupAvatar_initials {
+    padding-top: 4px;
+}
+
+.friendsui-container .NotificationSettingsSavingIndicator.Saving {
+    opacity: 1.0;
+}
+
+.friendsui-container .friendPlayerLevel {
+    border: solid white 2px;
+}
+
+.friendsui-container button.DialogButton.deleteButton {
+    background-color: #bd4544;
+}
+
+.friendsui-container .rolePriorityContainer {
+    width: 24px;
+    padding-inline-end: 2px;
+}

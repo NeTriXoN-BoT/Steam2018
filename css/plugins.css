@@ -1,0 +1,481 @@
+/* Well-known Millennium plugins in the old look. Every rule names a part that only the plugin adds,
+   so nothing here does anything when a plugin is not installed. */
+
+/* ==== Extendium: buttons beside the address, extension manager ==== */
+
+.extensions-bar-container {
+    margin-inline-end: 6px;
+}
+
+.extensions-bar-container .extensions-bar,
+.extensions-bar-container .extensions-bar:hover {
+    gap: 4px;
+    border: 0;
+    border-radius: 0;
+}
+
+.extensions-bar-container .extension-button {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    background: rgb(26, 43, 60);
+    border-radius: 0;
+}
+
+.extensions-bar-container .extension-button:hover {
+    background: var(--s18-mail-hover);
+}
+
+.extensions-bar-container .extension-button > svg {
+    width: 16px;
+    height: 16px;
+    color: var(--s18-label) !important;
+}
+
+.extensions-bar-container .extension-button .update-dot {
+    top: 0;
+    right: 0;
+    width: 6px;
+    height: 6px;
+    background: var(--s18-ingame);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.card-container {
+    gap: 10px;
+    font-size: 12px;
+}
+
+.extension-card,
+.extension-detail-info {
+    background: linear-gradient(var(--s18-sheet), var(--s18-dialog));
+    border: 1px solid rgba(75, 84, 102, 0.6);
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.extension-main {
+    padding: 12px;
+}
+
+.extension-main .content {
+    margin-inline: 14px 0;
+    color: var(--s18-label);
+}
+
+.extension-main .content .name-and-version .name {
+    color: var(--s18-text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.extension-main .content .name-and-version :is(.compatibility-pill, .update-pill, .warn-pill) {
+    height: 16px;
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: 400;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+.extension-main .icon .update-badge {
+    border-radius: 0;
+}
+
+.extension-buttons {
+    height: 40px;
+    padding: 8px 12px;
+    background: rgba(20, 22, 26, 0.35);
+}
+
+.extension-buttons button,
+.root-buttons button {
+    border-radius: 0;
+}
+
+.md-button {
+    width: 24px;
+    height: 24px;
+    color: var(--s18-label);
+    font-size: 16px;
+    border-radius: 0;
+}
+
+.md-button:hover,
+.extension-detail-info .clickable-row:hover {
+    background: var(--s18-focus);
+}
+
+.extension-detail-info a {
+    color: var(--s18-blue);
+}
+
+.secondary-text,
+.extension-detail-info .section .content {
+    color: var(--s18-label);
+}
+
+.styled-input,
+.ext-links-manager .ext-links-toggle {
+    color: var(--s18-text);
+    background: rgb(29, 32, 37);
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+}
+
+.styled-input:focus {
+    border-color: var(--s18-border-focus);
+    box-shadow: none;
+}
+
+.ext-links-manager :is(.ext-links-remove, .ext-links-add) {
+    color: var(--s18-text);
+    background: linear-gradient(var(--s18-button-top), var(--s18-dialog));
+    border: 0;
+    border-radius: 0;
+}
+
+.ext-links-manager :is(.ext-links-remove, .ext-links-add):hover {
+    background: linear-gradient(var(--s18-button-hover), var(--s18-dialog));
+}
+
+/* ==== HowLongToBeat in the library ==== */
+
+.hltb-info {
+    background: var(--s18-panel);
+}
+
+.hltb-info .hltb-details-btn {
+    color: var(--s18-text);
+}
+
+/* ==== Easy Restart: its dialog ==== */
+
+.easy-restart-reload-modal-content .easy-restart-dependent-note {
+    color: var(--s18-label);
+}
+
+.easy-restart-developer-group > .easy-restart-developer-field {
+    border-radius: 0 !important;
+}
+
+/* ==== Player count beside the time played ==== */
+
+#playercount-badge ~ #playercount-badge {
+    display: none;
+}
+
+/* ==== Millennium itself: its settings, plugin list and side panel ==== */
+
+.MillenniumDesktopSidebar {
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black)) !important;
+    border: 0;
+    border-inline-start: 1px solid var(--s18-menu-border);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+}
+
+.MillenniumDesktopSidebar .MillenniumDesktopSidebar_Title,
+.MillenniumDesktopSidebar .MillenniumDesktopSidebar_Title * {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.MillenniumDesktopSidebar .yBEtdT3lf6U-,
+.MillenniumDesktopSidebar .DialogControlsSectionHeader,
+.MillenniumDesktopSidebar [class*="SectionHeader"],
+.MillenniumDesktopSidebar [class*="Section_Header"] {
+    color: var(--s18-blue);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.MillenniumButton.DialogButton {
+    min-height: 0;
+    height: 22px !important;
+    padding-block: 0 !important;
+    font-size: 11px;
+    line-height: 22px !important;
+}
+
+.MillenniumButton.MillenniumIconButton.DialogButton {
+    display: grid;
+    place-items: center;
+    width: 26px !important;
+    min-width: 0;
+    padding: 0 !important;
+}
+
+.MillenniumButton.DialogButton svg {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+.MillenniumButton.DialogButton:not(.MillenniumIconButton):has(> svg) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.MillenniumDesktopSidebar .MillenniumButton + .MillenniumButton {
+    margin-top: 0;
+}
+
+.MillenniumPlugins_Metrics {
+    align-items: center;
+    gap: 6px;
+}
+
+.MillenniumPlugins_Metrics span,
+.MillenniumPlugins_Version,
+[class^="MillenniumPlugins"] span {
+    padding: 0 5px;
+    color: var(--s18-label-disabled);
+    font-family: var(--s18-font);
+    font-size: 10px;
+    line-height: 15px;
+    background: rgba(98, 108, 119, 0.12);
+    border-radius: 0;
+}
+
+.MillenniumPlaceholder_Header,
+.MillenniumPlaceholder_Text {
+    font-family: var(--s18-font);
+}
+
+.MillenniumPlaceholder_Header {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.MillenniumPlaceholder_Text {
+    font-size: 11px;
+}
+
+/* log and other long lists: buttons as wide as they need to be */
+.MillenniumSettings .DialogControlsSection > .DialogButton {
+    width: auto;
+    min-width: 260px;
+    max-width: 420px;
+    text-align: start;
+}
+
+/* the narrow panel: lists use the room there is */
+.MillenniumDesktopSidebar .DialogDropDown {
+    width: 100%;
+    min-width: 0;
+}
+
+.MillenniumDesktopSidebar .kwxrGJQL5-4- .VG45c-H2PHw- {
+    flex: 1 1 50%;
+}
+
+.MillenniumDesktopSidebar .kwxrGJQL5-4- .VG45c-H2PHw- :is(.d9idqOcUtlU-, .BS96L19566Q-) {
+    width: 100%;
+    min-width: 0;
+}
+
+.MillenniumDesktopSidebar .kwxrGJQL5-4-:has(.afIqIzaVohw-, input[type="checkbox"]) .VG45c-H2PHw- {
+    flex: none;
+}
+
+/* plain boxes that plugins bring along */
+.MillenniumDesktopSidebar :is(input[type="number"], input[type="text"], select) {
+    box-sizing: border-box;
+    width: 100%;
+    height: 24px;
+    padding: 0 8px;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    background-color: rgb(29, 32, 37);
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+    outline: 0;
+    color-scheme: dark;
+}
+
+.MillenniumDesktopSidebar input[type="checkbox"] {
+    margin: 1px 0 0;
+}
+
+/* headings and hints that plugins write themselves */
+.MillenniumDesktopSidebar_EditorContent div[style*="text-transform: uppercase"] {
+    color: var(--s18-blue);
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    opacity: 1 !important;
+}
+
+.MillenniumDesktopSidebar_EditorContent div[style*="font-size: 13px"],
+.MillenniumDesktopSidebar_EditorContent div[style*="font-size: 11px"]:not([style*="uppercase"]) {
+    color: var(--s18-label) !important;
+    font-size: 11px !important;
+    line-height: 15px;
+    opacity: 1 !important;
+}
+
+.MillenniumDesktopSidebar.MillenniumDesktopSidebar :is(._7IQ7dO6JJsQ-, .GtIfhcGyDJI-, .easy-restart-dependent-description, .easy-restart-dependent-note, .easy-restart-dependent-text) {
+    margin: 0;
+    padding: 0;
+    color: var(--s18-label);
+    font-size: 11px !important;
+    line-height: 15px !important;
+}
+
+.MillenniumDesktopSidebar .easy-restart-dependent-note {
+    margin-top: 6px;
+}
+
+/* Extendium's list below its button: as tight as a menu */
+[class*="contextMenu" i] .kwxrGJQL5-4-,
+.extendium-toolbar-manager-context-menu .kwxrGJQL5-4- {
+    align-items: center;
+    min-height: 26px;
+    margin: 0 !important;
+    padding: 2px 6px !important;
+    background: none !important;
+    border: 0;
+    border-radius: 0;
+}
+
+[class*="contextMenu" i] .kwxrGJQL5-4-:hover {
+    background: var(--s18-focus) !important;
+}
+
+[class*="contextMenu" i] .kwxrGJQL5-4- .ApdBYSq-TZo- {
+    color: var(--s18-text);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+[class*="contextMenu" i] .kwxrGJQL5-4- .DialogButton {
+    width: 24px;
+    min-width: 0;
+    min-height: 0;
+    height: 20px;
+    padding: 0;
+    line-height: 20px;
+}
+
+/* Extendium brings its own styles in late, so these need more weight */
+.extension-card.extension-card,
+.extension-detail-info.extension-detail-info {
+    height: 150px;
+    background: linear-gradient(var(--s18-sheet), var(--s18-dialog));
+    border: 1px solid rgba(75, 84, 102, 0.6);
+    border-radius: 0;
+}
+
+.extension-detail-info.extension-detail-info {
+    height: auto;
+    box-shadow: none;
+}
+
+.extension-main.extension-main {
+    padding: 10px 12px;
+}
+
+.extension-main.extension-main .content {
+    margin-inline-start: 12px;
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+.extension-main.extension-main .content .name-and-version .name {
+    color: var(--s18-text);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.extension-buttons.extension-buttons {
+    align-items: center;
+    height: 36px;
+    padding: 0 12px;
+}
+
+.extension-buttons.extension-buttons button,
+.root-buttons.root-buttons button {
+    height: 22px;
+    min-height: 0;
+    padding: 0 8px;
+    font-size: 11px;
+    line-height: 22px;
+    border-radius: 0;
+}
+
+.extension-buttons.extension-buttons button {
+    flex: 0 1 120px;
+}
+
+.extension-buttons.extension-buttons > :last-child {
+    margin: 0 0 0 auto;
+}
+
+.extension-buttons .afIqIzaVohw- {
+    flex: none;
+    min-width: 14px;
+}
+
+.extensions-bar-container.extensions-bar-container .extension-button {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    border-radius: 0;
+}
+
+.md-button.md-button {
+    border-radius: 0;
+}
+
+.extension-detail-info .page-header > span {
+    color: var(--s18-text);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.extension-detail-info .section,
+.extension-detail-info .section * {
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.extension-detail-info .section {
+    padding: 8px 20px;
+}
+
+.extension-main.extension-main .content .name-and-version :is(.compatibility-pill, .update-pill, .warn-pill) {
+    height: 16px;
+    padding: 0 6px;
+    font-size: 10px;
+    font-weight: 400;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* ==== Size on Disk: its entry lines up with the others in the play box ==== */
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > [data-size-on-disk-root] {
+    order: 2;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > [data-size-on-disk-root] > * {
+    display: grid;
+    grid-column: 1 / span 2;
+    grid-template-columns: subgrid;
+    height: 16px;
+}
+
+.Aq5NYlWgszU- .DX26wbzR1iU- > [data-size-on-disk-root] .uTs6uvkNsJc- {
+    white-space: nowrap;
+}

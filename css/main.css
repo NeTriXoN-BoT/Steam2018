@@ -1,0 +1,349 @@
+/* Main window: frame, menu row, big tabs, address bar, bottom bar. */
+
+/* ---- Window: one gradient behind everything ---- */
+
+.sVA9AvgOey4- {
+    font-family: var(--s18-font);
+    background:
+        radial-gradient(ellipse 45% 160px at 0 0, rgba(35, 45, 90, 0.35), transparent),
+        radial-gradient(ellipse 40% 160px at 45% 0, rgba(24, 45, 75, 0.45), transparent),
+        linear-gradient(var(--s18-client-top), var(--s18-dialog) 175px) var(--s18-dialog);
+}
+
+.d6lC1DgobB8-,
+.AG1LMhd36Ls- ._2qaCGzBcyVI-,
+.HlxcAb-IEBU- ._1vRnipgcEJM-,
+._--1xTZwIX4E- {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* ---- Menu row: Steam View Friends Games Help ---- */
+
+.ytSNyYnMij4- {
+    color: var(--s18-label-disabled);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    transition: none;
+}
+
+.ytSNyYnMij4-:hover:not(.Z8SqNH6Xj8g-) {
+    color: var(--s18-text-hover);
+}
+
+/* ---- Big tabs: STORE LIBRARY COMMUNITY NAME ---- */
+
+.AvYYV-KXj-0- {
+    height: 38px;
+    min-height: 38px;
+    padding: 0 0 0 11px;
+}
+
+._9i6wly5eFP8- {
+    padding: 0 9px;
+    font-family: var(--s18-font);
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 36px;
+}
+
+._9i6wly5eFP8- ._7Ncqx72nJZs- {
+    color: var(--s18-label-focus);
+}
+
+._9i6wly5eFP8-:hover:not(.bCgE577BMXA-) ._7Ncqx72nJZs- {
+    color: var(--s18-text);
+    text-shadow: 0 0 5px var(--s18-glow-hover), 0 0 5px var(--s18-glow-hover);
+    transition: none;
+}
+
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs- {
+    color: #fff;
+    font-weight: 400;
+    text-shadow: 0 0 5px var(--s18-glow-selected), 0 0 5px var(--s18-glow-selected);
+    transition: none;
+}
+
+/* no underline below the open tab */
+._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after {
+    display: none;
+}
+
+._9i6wly5eFP8-.bCgE577BMXA- ._7Ncqx72nJZs- {
+    color: var(--s18-text-disabled);
+}
+
+/* ---- Bottom bar: Add a game, Downloads, Friends & chat ---- */
+
+._--1xTZwIX4E- {
+    flex-basis: var(--s18-footer-height);
+    padding: 0 16px;
+    background: radial-gradient(ellipse 60px 22px at calc(100% - 62px) 0, rgba(118, 170, 200, 0.55), transparent) !important;
+}
+
+.HlivdmRReCw- .XdrecRFvT7Y-,
+.h6ztqgqtW-M- .XdrecRFvT7Y-,
+.kQa4r1iuV-g- .QrVkgXNtTlA- {
+    color: var(--s18-label-focus);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.kQa4r1iuV-g- .qg0CaUcZgx0- {
+    color: var(--s18-text-disabled);
+    font-family: var(--s18-font);
+    font-size: 11px;
+}
+
+.HlivdmRReCw- .zxdpjCqJYFQ-,
+.h6ztqgqtW-M- .zxdpjCqJYFQ- {
+    width: 21px;
+    height: 21px;
+    color: var(--s18-label-focus);
+    background-color: currentColor;
+    -webkit-mask: var(--s18-icon) center / contain no-repeat;
+}
+
+/* DOWNLOADS with Manage below it */
+.kQa4r1iuV-g- {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 2px 8px;
+}
+
+.kQa4r1iuV-g- .zxdpjCqJYFQ- {
+    grid-row: 1 / 3;
+}
+
+.kQa4r1iuV-g- .QrVkgXNtTlA-,
+.kQa4r1iuV-g- .qg0CaUcZgx0- {
+    grid-column: 2;
+    text-align: center;
+}
+
+/* ---- No Steam logo in front of the menus ---- */
+
+.VDQJuFEEWG0- .ytSNyYnMij4- svg {
+    display: none;
+}
+
+/* ---- Top right: news, mail, account ---- */
+
+.lTKivHuJlDM- ._3pKfin8hHyw-.g6Q-3IUe2mE-,
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc- {
+    background-color: var(--s18-mail) !important;
+    border-radius: 0;
+}
+
+.lTKivHuJlDM- ._3pKfin8hHyw-.g6Q-3IUe2mE-:hover,
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc-:hover {
+    background-color: var(--s18-mail-hover) !important;
+}
+
+/* new messages: the green box. KGHWMfc5b4M- marks an empty inbox */
+.lTKivHuJlDM- ._3pKfin8hHyw-.NrXJnE7n0oc-:not(.KGHWMfc5b4M-) {
+    background-color: var(--s18-mail-new) !important;
+}
+
+/* and the closed letter in white */
+.lTKivHuJlDM- .NrXJnE7n0oc-:not(.KGHWMfc5b4M-)::before {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M.9 3h9.2L5.5 6.9zM0 3.6l3.7 3.2L0 10.2zM11 3.6 7.3 6.8l3.7 3.4zM.8 11l3.6-3.5 1.1.9 1.1-.9L10.2 11z'/%3E%3C/svg%3E") !important;
+    background: #fff !important;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- {
+    --s18-persona: var(--s18-offline);
+    color: var(--s18-persona);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    background: var(--s18-mail) !important;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M-.online {
+    --s18-persona: var(--s18-online);
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M-.ingame {
+    --s18-persona: var(--s18-ingame);
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M-:is(.offline, .invisible) {
+    --s18-persona: var(--s18-offline);
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M-:hover {
+    background: var(--s18-mail-hover) !important;
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- ._36OzmTZ5Kwo- {
+    color: var(--s18-label-disabled);
+}
+
+.lTKivHuJlDM- .VqBHOVNze5M- .xwVQiHw96As- path {
+    fill: currentColor;
+}
+
+/* ---- Bottom bar icons: thin outlines ---- */
+
+.HlivdmRReCw- .zxdpjCqJYFQ- svg,
+.h6ztqgqtW-M- .zxdpjCqJYFQ- svg,
+.kQa4r1iuV-g- .zxdpjCqJYFQ- {
+    display: none;
+}
+
+.HlivdmRReCw- .zxdpjCqJYFQ- {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none' stroke='%23000'%3E%3Crect x='.6' y='.6' width='19.8' height='19.8' rx='1' stroke-width='1.2'/%3E%3Cpath stroke-width='2' d='M10.5 5.5v10M5.5 10.5h10'/%3E%3C/svg%3E");
+}
+
+.h6ztqgqtW-M- .zxdpjCqJYFQ- {
+    --s18-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none' stroke='%23000'%3E%3Cpath stroke-width='1.2' d='M.7 20.3C2 18.8 2.7 17.4 2.2 16.2A9.9 9.9 0 1 1 6.1 19.4C4.5 19 2.6 20.1.7 20.3z'/%3E%3Cpath stroke-width='2' d='M10.5 5.5v10M5.5 10.5h10'/%3E%3C/svg%3E");
+}
+
+/* under the mouse the bubble gets a blue plus */
+.h6ztqgqtW-M-:hover .zxdpjCqJYFQ- {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 21' fill='none'%3E%3Cpath stroke='%23fff' stroke-width='1.2' d='M.7 20.3C2 18.8 2.7 17.4 2.2 16.2A9.9 9.9 0 1 1 6.1 19.4C4.5 19 2.6 20.1.7 20.3z'/%3E%3Cpath stroke='%2366c7f0' stroke-width='2' d='M10.5 5.5v10M5.5 10.5h10'/%3E%3C/svg%3E") center / contain no-repeat;
+    -webkit-mask: none;
+}
+
+.kQa4r1iuV-g- .qg0CaUcZgx0-:only-of-type {
+    text-transform: none;
+}
+
+/* ==== Bottom bar as before: DOWNLOADS with Manage below, FRIENDS & CHAT on two lines ==== */
+
+.kQa4r1iuV-g- .qg0CaUcZgx0-:only-of-type,
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child {
+    grid-column: 1 / -1;
+    font-size: 0;
+}
+
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::before,
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::after {
+    display: block;
+    font-size: 11px;
+    line-height: 16px;
+}
+
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::before {
+    content: var(--s18-t-downloads, "Downloads");
+    color: var(--s18-label-focus);
+    text-transform: uppercase;
+}
+
+.kQa4r1iuV-g- > .zxdpjCqJYFQ- + .qg0CaUcZgx0-:last-child::after {
+    content: var(--s18-t-manage, "Manage");
+    color: var(--s18-text-disabled);
+}
+
+.h6ztqgqtW-M- .XdrecRFvT7Y- {
+    line-height: 15px;
+    width: auto;
+    font-size: 0;
+}
+
+/* blue light above the friends button */
+
+/* the frame around the pages never scrolls by itself */
+.XE0-5ReyAJc- {
+    overflow: clip;
+}
+
+.h6ztqgqtW-M- .XdrecRFvT7Y-::before {
+    content: var(--s18-t-friends, "Friends\a & Chat");
+    white-space: pre;
+    font-size: 11px;
+}
+
+/* ---- While Steam starts: the empty window, as the old client showed it ---- */
+
+._0lzIwZNAQxg- {
+    background: transparent;
+}
+
+._0lzIwZNAQxg- > * {
+    visibility: hidden;
+}
+
+/* ==== Bar for updates of the client. The old client had such a bar for other messages: green, 48px, small text, links instead of
+   buttons (emailreminderbar.layout) ==== */
+
+.JZ8485HPDBE- {
+    padding: 0 12px;
+    color: rgb(209, 242, 133);
+    font: 400 12px/18px var(--s18-font);
+    background: linear-gradient(var(--s18-mail-new), rgb(73, 100, 13));
+    border-bottom: 1px solid rgb(77, 75, 72);
+    border-radius: 0;
+}
+
+.JZ8485HPDBE-.r6iWYyfBPRw- {
+    color: rgb(240, 200, 200);
+    background: linear-gradient(var(--s18-red), rgb(122, 46, 48));
+}
+
+.JZ8485HPDBE- .nGFwjG-TisA- {
+    min-height: 48px;
+}
+
+.JZ8485HPDBE-.JZ8485HPDBE-.JZ8485HPDBE-.JZ8485HPDBE- :is(.-NdQ8sks9nQ-, ._1Z284NFB-0U-, .YQHoANSSMEg-, .sGrwv4qpe-Y-, ._83DwccKUtl0-, .dGvAsbe00mo-, .pdPnMgAilHk-) {
+    color: inherit;
+    font: inherit;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.JZ8485HPDBE-.JZ8485HPDBE-.JZ8485HPDBE-.JZ8485HPDBE- :is(.-NdQ8sks9nQ-, .YQHoANSSMEg-, .sGrwv4qpe-Y-, .pdPnMgAilHk-, .xc4nVc5X5Eo-) {
+    color: #fff;
+}
+
+.JZ8485HPDBE- .qqTr9xgxmcg- {
+    gap: 0;
+}
+
+.JZ8485HPDBE- .beYru1e2eis- {
+    gap: 16px;
+}
+
+.JZ8485HPDBE- .hhLsBRPeYJU- {
+    padding: 0;
+    color: #fff;
+    font: inherit;
+    background: none;
+}
+
+.JZ8485HPDBE- .hhLsBRPeYJU-:not(.fD-noatr3M4-):hover {
+    text-decoration: underline;
+    background: none;
+}
+
+.JZ8485HPDBE- .IV8SieACeB4- {
+    gap: 1px;
+    padding-block: 3px;
+}
+
+.JZ8485HPDBE- .QOfpKNZbCbc- :is(.R6oXMSWz2-g-, .i8tHCRfrNVg-) {
+    border-radius: 0;
+}
+
+.JZ8485HPDBE- .IV8SieACeB4- .QOfpKNZbCbc- .i8tHCRfrNVg- {
+    background: rgb(209, 242, 133);
+}
+
+/* the old waiting sign, as everywhere else */
+.JZ8485HPDBE- .kv0usV61TEw- {
+    width: 20px;
+    min-width: 20px;
+    height: 20px;
+    min-height: 20px;
+    background: var(--s18-i-wait) center / contain no-repeat;
+    border: 0;
+    border-radius: 0;
+    animation-timing-function: steps(8);
+}
+
+.JZ8485HPDBE- .kv0usV61TEw-::after {
+    display: none;
+}

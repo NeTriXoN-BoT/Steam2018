@@ -1,0 +1,44 @@
+/* Library home and collections: What's New, shelves and the grid of games. */
+
+/* flat, on the same background as the rest of the library */
+._4jbG0oe2QO4-,
+.-Jz-lDb1AVM- {
+    background: transparent;
+}
+
+/* ---- What's New: date in grey, title and game on a plain panel ---- */
+
+.i3-3ffdE-pA- {
+    color: var(--s18-text-disabled);
+    font-family: var(--s18-font);
+    font-size: 11px;
+}
+
+.I-r-wFQ3AGI- {
+    background-color: var(--s18-panel);
+    transition: none;
+}
+
+.WDVDeuwBnzs-:hover .I-r-wFQ3AGI- {
+    background-color: var(--s18-focus);
+}
+
+/* entries light up, they do not grow */
+.WDVDeuwBnzs-,
+.WDVDeuwBnzs-:hover {
+    transform: none;
+    box-shadow: none;
+    transition: none;
+}
+
+.uumYw3cDsgI- {
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.dJqzHJwwVZI- .QlMWzukoRRw- {
+    color: var(--s18-label);
+    font-family: var(--s18-font);
+}

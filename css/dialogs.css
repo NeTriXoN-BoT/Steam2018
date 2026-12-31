@@ -1,0 +1,2854 @@
+/* Dialogs, and every window with a page list on the left: settings, game properties and so on. */
+
+/* ---- Window ---- */
+
+.mORFK1ZCuIg- {
+    background: var(--s18-dialog);
+}
+
+.ModalDialogPopup .DialogContent,
+.DialogContent._DialogLayout {
+    font-family: var(--s18-font);
+    background: var(--s18-dialog);
+    border-radius: 0;
+}
+
+/* ---- Page list: plain text, dark, the open page on blue ---- */
+
+.OrbQbwXDhqM- {
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black) 432px) var(--s18-almost-black);
+    padding-top: 26px;
+    min-width: 184px;
+    max-width: 204px;
+}
+
+.HDo1-kQMln0- {
+    padding-inline-start: 7px;
+    color: var(--s18-label);
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: none;
+    margin-bottom: 8px;
+}
+
+.rB0bL-tvRQQ- {
+    padding-inline: 7px;
+    color: var(--s18-text2);
+    font-family: var(--s18-font);
+    padding-block: 0;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* the old list had no icons */
+.rB0bL-tvRQQ- .JQcvLkhr-Qg- {
+    display: none;
+}
+
+.rB0bL-tvRQQ-:hover:not(.mSrabfQ3MsQ-) {
+    color: #fff;
+    background: transparent;
+}
+
+.rB0bL-tvRQQ-.mSrabfQ3MsQ- {
+    color: #fff;
+    background: var(--s18-focus);
+}
+
+/* ---- Page ---- */
+
+.rLxoT9L8pa8-.DesktopUI,
+.DesktopUI .rLxoT9L8pa8-,
+.rLxoT9L8pa8- {
+    background: linear-gradient(var(--s18-dialog), var(--s18-sheet));
+}
+
+.rLxoT9L8pa8- .DialogHeader.DesktopUI,
+.DesktopUI .rLxoT9L8pa8- .DialogHeader,
+.DesktopUI .DialogHeader,
+.friendsui-container .DialogHeader,
+.DialogHeader {
+    margin: 0 0 12px;
+    color: var(--s18-text-hover);
+    font-family: var(--s18-font);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.DialogBody,
+.DialogBodyText,
+.DialogLabel,
+.DialogControlsSectionHeader {
+    color: var(--s18-label);
+    font-size: 11px;
+}
+
+.DialogLabel {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.DialogBody a {
+    color: var(--s18-text);
+    text-decoration: underline;
+    font-size: 11px;
+}
+
+.DialogBody a:hover {
+    color: #fff;
+}
+
+/* ---- Login window after SteamLoginDialog.res: names in front of the boxes, a line, then the two other ways.
+   The code for the phone app is newer and stands at the right. ---- */
+
+.ZhRwp4aSW-8- {
+    font-family: var(--s18-font);
+}
+
+.ZhRwp4aSW-8- :is(.u95III-ojfU-, ._3M1tVbU6uAM-).IN_CLIENT,
+.ZhRwp4aSW-8- .u95III-ojfU-.Kv7QdVcb2UI-,
+.ZhRwp4aSW-8- ._3M1tVbU6uAM-.rvRWTXNBcK4- {
+    background: linear-gradient(var(--s18-title-focus), transparent 48px) var(--s18-dialog);
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU-.Kv7QdVcb2UI- {
+    gap: 10px;
+    padding: 0 24px 16px 6px;
+    color: var(--s18-label);
+    font-size: 11px;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- ._4p53BqicMtw- {
+    height: 46px;
+    padding-inline-start: 67px;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- ._19NDBszdpt8- {
+    width: 126px;
+    height: 38px;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .QV15rhpdkBI- {
+    justify-content: space-between;
+    padding-top: 0;
+}
+
+.ZhRwp4aSW-8- .KE-CI3fCrt4- {
+    flex: 0 1 441px;
+    align-content: start;
+    gap: 10px;
+}
+
+.ZhRwp4aSW-8- .WNU0cJCzPqA- {
+    grid-template: "label input" auto "hint hint" auto / 100px minmax(0, 331px);
+    align-items: center;
+    gap: 0 10px;
+}
+
+.ZhRwp4aSW-8- .F2-23fRyFdg-,
+.ZhRwp4aSW-8- .F2-23fRyFdg-.jAjiX6ujKzY-,
+.ZhRwp4aSW-8- .Lw5H9Bgq0ww- .t972389vN-Y- {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.ZhRwp4aSW-8- .WNU0cJCzPqA- .F2-23fRyFdg- {
+    grid-area: label;
+    text-align: end;
+}
+
+.ZhRwp4aSW-8- .sljnSz9B7VM- {
+    box-sizing: border-box;
+    grid-area: input;
+    width: 100%;
+    height: 24px;
+    padding: 0 6px;
+    color: var(--s18-text);
+    font: 400 11px var(--s18-font);
+    background: none;
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+    outline: 0;
+}
+
+.ZhRwp4aSW-8- .sljnSz9B7VM-:is(:hover, :focus) {
+    color: var(--s18-text-hover);
+    background: none;
+    border-color: var(--s18-border-focus);
+}
+
+.ZhRwp4aSW-8- .sljnSz9B7VM-.kbZo38RXgJ0- {
+    border-color: rgb(169, 72, 71);
+}
+
+.ZhRwp4aSW-8- .KE-CI3fCrt4- > :not(.WNU0cJCzPqA-) {
+    margin-inline-start: 110px;
+}
+
+.ZhRwp4aSW-8- ._9ehBJOSNpjY- .H2e67uoFTZo- {
+    padding-inline-start: 9px;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+.ZhRwp4aSW-8- ._9ehBJOSNpjY-:hover .H2e67uoFTZo- {
+    color: var(--s18-text);
+}
+
+.ZhRwp4aSW-8- ._5HbDhenxKKA- {
+    display: block;
+    text-align: start;
+}
+
+.ZhRwp4aSW-8- ._5HbDhenxKKA- button,
+.ZhRwp4aSW-8- ._7xRNYgociu0-,
+.ZhRwp4aSW-8- .Lw5H9Bgq0ww- .-HdQ6mrZKtA- {
+    box-sizing: border-box;
+    width: 161px;
+    height: 24px;
+    margin: 0;
+    padding: 0 7px;
+    color: var(--s18-text-hover);
+    font: 400 10px/24px var(--s18-font);
+    letter-spacing: 0;
+    text-align: start;
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-button-default), var(--s18-sheet)) !important;
+    border: 0;
+    border-radius: 0;
+}
+
+.ZhRwp4aSW-8- ._5HbDhenxKKA- button:hover {
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet)) !important;
+}
+
+.ZhRwp4aSW-8- .A44IVG2oXaA- {
+    min-height: 14px;
+    color: rgb(215, 90, 90);
+    font: 400 11px/14px var(--s18-font);
+    text-align: start;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .Lw5H9Bgq0ww- {
+    flex: none;
+    width: 180px;
+    margin: 0;
+    margin-inline-start: 24px;
+    text-align: center;
+}
+
+.ZhRwp4aSW-8- .Lw5H9Bgq0ww- ._17vA1ePJ-dw- .hYiUBswjB8E- {
+    margin-block: 8px;
+    border-radius: 0;
+}
+
+.ZhRwp4aSW-8- .Lw5H9Bgq0ww- :is(.l-m0O8YsKvg-, .l-m0O8YsKvg- *) {
+    padding: 0;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+/* "forgot password" and "new account": text at the left, button at the right */
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA-.Kv7QdVcb2UI- {
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 441px;
+    padding: 15px 0 0;
+    color: var(--s18-label);
+    font-size: 11px;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA-::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 20px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--s18-divider), var(--s18-sheet));
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M- {
+    box-sizing: border-box;
+    flex: 0 0 237px;
+    width: 237px;
+    height: 24px;
+    overflow: hidden;
+    padding: 0 7px;
+    color: var(--s18-text);
+    font: 400 10px/24px var(--s18-font);
+    text-align: start;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- > .aDxXoSR2-2M- {
+    flex: none;
+    margin-inline-start: 204px;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M-:hover {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- ._0wUoYmLYupw-.Kv7QdVcb2UI- {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .V6VD9IECTcA- {
+    flex: 1;
+    margin-inline-end: 10px;
+    text-align: end;
+}
+
+/* headings of the other steps, such as the code from the phone */
+.ZhRwp4aSW-8- ._3M1tVbU6uAM- .G3u-Es6yEe8- {
+    color: var(--s18-text-hover);
+    font: 400 16px/20px var(--s18-font);
+}
+
+/* the same window in Big Picture */
+.Xm6RTcfdpj4- .Y68aFQnTMsE- .DialogLabel {
+    color: var(--s18-label);
+    font-family: var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* ---- "Connecting to Steam" while the client starts: one line of small text behind the waiting sign ---- */
+
+.qeijEUL7oHU-.ZV64fnc7PdA- {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 380px;
+    padding: 0;
+}
+
+.qeijEUL7oHU-.ZV64fnc7PdA- .SteamLogoThrobber {
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+.qeijEUL7oHU-.ZV64fnc7PdA- .SteamLogoThrobber::before {
+    width: 20px;
+    height: 20px;
+}
+
+.qeijEUL7oHU- .DSy9L5eaj5o- {
+    padding: 0;
+    color: var(--s18-text);
+    font: 400 11px/20px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* ---- Tall buttons with a picture: wide and low like all the others, the second line small behind it ---- */
+
+.DialogBody .DialogButton:has(> svg):has(> div),
+.DialogBody .DialogButton:has(> div > svg):has(> div + div) {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 0 10px;
+    width: auto;
+    min-width: 300px;
+    max-width: 100%;
+    height: 22px !important;
+    min-height: 0;
+    margin: 0;
+    padding: 0 8px !important;
+    font-size: 11px;
+    line-height: 22px !important;
+    text-align: start;
+    white-space: nowrap;
+}
+
+.DialogBody .DialogButton:has(> svg):has(> div) > svg,
+.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div:has(> svg) {
+    display: none;
+}
+
+.DialogBody .DialogButton:has(> svg):has(> div) > div,
+.DialogBody .DialogButton:has(> svg):has(> div) > div *,
+.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div,
+.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div * {
+    display: inline;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+    line-height: 22px;
+}
+
+.DialogBody .DialogButton:has(> svg):has(> div) > div + div,
+.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div + div + div {
+    overflow: hidden;
+    color: var(--s18-label);
+    text-overflow: ellipsis;
+    text-transform: none;
+}
+
+/* ==== Settings, game properties and similar windows, measured in a picture of the old settings ==== */
+
+.rLxoT9L8pa8- .DialogHeader.DesktopUI,
+.DesktopUI .rLxoT9L8pa8- .DialogHeader,
+.DesktopUI .DialogHeader,
+.DialogHeader {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+/* ---- A setting: plain text, no box around it, the control right behind it ---- */
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:not(.-EO4FT59VAE-),
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-.-ELZx7BKnW4- {
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 24px;
+    margin-top: 2px;
+    padding-block: 2px;
+    padding-inline: calc(var(--indent-level, 0) * 20px) 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4- .KCUAMncpiAg- {
+    flex: 0 1 44%;
+    min-width: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4- .VG45c-H2PHw- {
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .ApdBYSq-TZo-,
+:is(.DialogBody, .MillenniumDesktopSidebar) .GtIfhcGyDJI-,
+:is(.DialogBody, .MillenniumDesktopSidebar) .f3DEV7o3BF4-,
+:is(.DialogBody, .MillenniumDesktopSidebar) .IN3GpAx-C90-,
+:is(.DialogBody, .MillenniumDesktopSidebar) .IN3GpAx-C90- > * {
+    color: var(--s18-label);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .ApdBYSq-TZo- {
+    color: var(--s18-text2);
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .GtIfhcGyDJI- {
+    margin-block: 2px 4px;
+}
+
+/* ---- On and off: a tick box in front of the text ---- */
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(> .VG45c-H2PHw- .afIqIzaVohw-):not(:has(.ax09xz49Grs-)) {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 0 9px;
+    min-height: 19px;
+    margin-top: 0;
+    padding-block: 3px 2px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(> .VG45c-H2PHw- .afIqIzaVohw-):not(:has(.ax09xz49Grs-)) > .KCUAMncpiAg- {
+    flex: 0 1 auto;
+    align-self: flex-start;
+    padding-top: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(> .VG45c-H2PHw- .afIqIzaVohw-):not(:has(.ax09xz49Grs-)) > .VG45c-H2PHw- {
+    flex: none;
+    align-self: flex-start;
+    padding-top: 1px;
+}
+
+/* ---- Groups: a thin line that fades out, then the name ---- */
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .SettingsDialogSubHeader {
+    position: relative;
+    margin: 15px 0 6px;
+    padding: 15px 0 0;
+    color: var(--s18-text);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .SettingsDialogSubHeader::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 1px;
+    background: linear-gradient(90deg, var(--s18-divider), transparent);
+}
+
+/* nothing above the first group */
+:is(.DialogBody, .MillenniumDesktopSidebar) .SettingsDialogSubHeader:first-child {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .SettingsDialogSubHeader:first-child::before {
+    display: none;
+}
+
+/* ---- Text boxes, lists and buttons of these windows ---- */
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogInput:not(textarea),
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown {
+    box-sizing: border-box;
+    min-height: 0;
+    height: 24px;
+    padding: 0 8px;
+    font-size: 11px;
+    line-height: 22px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown {
+    align-items: center;
+    box-sizing: border-box;
+    width: 235px;
+    min-width: 0;
+    height: auto;
+    min-height: 24px;
+    max-width: 100%;
+    padding: 4px 8px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_CurrentDisplay {
+    font-size: 11px;
+    line-height: 22px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow {
+    top: auto;
+    color: var(--s18-label);
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow svg polygon,
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow svg path {
+    fill: var(--s18-label);
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .VG45c-H2PHw- .DialogButton {
+    width: auto;
+    min-width: 0;
+    min-height: 0;
+    height: 22px;
+    padding: 0 10px;
+    font-size: 11px;
+    line-height: 22px;
+    text-align: start;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogControlsSection .GtIfhcGyDJI-,
+.DialogBody.DialogBody.DialogBody .GtIfhcGyDJI- {
+    font-size: 11px;
+    line-height: 15px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(> .VG45c-H2PHw- .afIqIzaVohw-):not(:has(.ax09xz49Grs-)) :is(.bQjqavPfRH4-, .ApdBYSq-TZo-) {
+    align-items: center;
+    min-height: 0;
+}
+
+/* a value behind its name, on the same line */
+:is(.DialogBody, .MillenniumDesktopSidebar) .ApdBYSq-TZo- > span {
+    font-size: 11px;
+    line-height: 19px;
+    vertical-align: baseline;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .ApdBYSq-TZo- > .YCIUHKgpPJo- {
+    color: var(--s18-text);
+}
+
+/* wide plain buttons below each other instead of tiles with pictures */
+:is(.DialogBody, .MillenniumDesktopSidebar) div:not(.UWswVkYOJ1w- *):has(> .DialogButton > svg):has(> .DialogButton + .DialogButton),
+:is(.DialogBody, .MillenniumDesktopSidebar) div:not(.UWswVkYOJ1w- *):has(> .DialogButton > div > svg):has(> .DialogButton + .DialogButton) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    height: auto;
+    margin: 10px 0;
+    padding: 0;
+}
+
+/* the strip that moves the window is as high as the title line. Steam's own is 64px or more and would take the clicks of the first tabs */
+.ModalDialogPopup .ModalDialogBody .title-area.title-area.title-area,
+.ModalDialogPopup .ModalDialogBody.DesktopUI .PopupFullWindow > .title-area.title-area {
+    height: 32px;
+    min-height: 0;
+}
+
+/* window buttons as in the main window */
+.PopupFullWindow > .title-area .title-bar-actions,
+.ModalDialogPopup .title-bar-actions,
+.friendsui-container .title-bar-actions {
+    gap: 0;
+    height: 32px;
+    padding-inline-end: 6px;
+}
+
+.PopupFullWindow > .title-area .title-area-icon,
+.ModalDialogPopup .title-area-icon,
+.friendsui-container .title-area-icon {
+    display: grid;
+    place-items: center;
+    width: 22px !important;
+    min-width: 0;
+    height: 28px !important;
+    padding: 0;
+    background: none !important;
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .windowControlButton .title-area-icon-inner {
+    width: 10px;
+    height: 10px;
+    background: var(--s18-icon-colour);
+    -webkit-mask: var(--s18-icon) center no-repeat;
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .windowControlButton .title-area-icon-inner > * {
+    display: none;
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .windowControlButton:hover .title-area-icon-inner {
+    background: #f2f2f2;
+}
+
+/* buttons of a window besides close, enlarge and minimize keep Steam's own signs: pin, see-through, turn over, cloud */
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .title-area-icon:not(.windowControlButton) {
+    color: var(--s18-icon-colour);
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .title-area-icon:not(.windowControlButton) svg {
+    display: block;
+    width: 13px;
+    height: 13px;
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .title-area-icon:not(.windowControlButton):hover {
+    color: #f2f2f2;
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .closeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-close);
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .maximizeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-max);
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .restoreButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-restore);
+}
+
+:is(.PopupFullWindow > .title-area, .ModalDialogPopup, .friendsui-container) .minimizeButton .title-area-icon-inner {
+    --s18-icon: var(--s18-i-min);
+}
+
+/* room for the grip in the corner below the scrollbar */
+.rLxoT9L8pa8- > .DialogContent_InnerWidth > .DialogBody {
+    margin-bottom: 14px;
+}
+
+/* pages longer than the window scroll, nothing is squeezed together */
+:is(.DialogBody, .MillenniumDesktopSidebar) > * {
+    flex-shrink: 0 !important;
+}
+
+/* small text everywhere */
+.DialogBody.DialogBody.DialogBody ._7IQ7dO6JJsQ-,
+.DialogBody.DialogBody.DialogBody :is(.kwxrGJQL5-4-, .DialogControlsSection) > :is(p, ._7IQ7dO6JJsQ-, .GtIfhcGyDJI-) {
+    margin: 0;
+    padding: 0;
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton:has(> svg):has(> div) > div:first-of-type,
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton:has(> div > svg):has(> div + div) > div * {
+    font-size: 11px !important;
+}
+
+/* notifications: two columns of tick boxes below their headings */
+:is(.DialogBody, .MillenniumDesktopSidebar) .ax09xz49Grs- {
+    display: grid;
+    grid-template-columns: 190px 110px;
+    justify-items: center;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:has(.ax09xz49Grs-) {
+    justify-content: space-between;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .-gX48zI5kYw- {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .-gX48zI5kYw- .ax09xz49Grs- > * {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    color: var(--s18-label);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 14px;
+    text-align: center;
+    text-transform: none;
+}
+
+/* one out of several: plain buttons next to each other */
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group {
+    justify-content: flex-start;
+    gap: 4px;
+    padding: 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton {
+    flex: 0 1 auto;
+    min-width: 90px;
+    min-height: 0;
+    height: 22px;
+    margin: 0;
+    padding: 0 10px;
+    color: var(--s18-text);
+    font-size: 11px;
+    line-height: 22px;
+    background: linear-gradient(var(--s18-button-top), var(--s18-dialog));
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton:hover {
+    background: linear-gradient(var(--s18-button-hover), var(--s18-dialog));
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton[aria-checked="true"] {
+    color: #fff;
+    background: var(--s18-focus);
+}
+
+/* a remark such as "(recommended)" stands behind the name, on the same line */
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group {
+    flex-wrap: wrap;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton {
+    flex-direction: row;
+    gap: 0 4px;
+    white-space: nowrap;
+}
+
+.Shared_Radio_Group > .RadioButton > span {
+    font: inherit;
+    text-transform: none;
+}
+
+/* buttons in a row keep one line */
+:is(.DialogBody, .MillenniumDesktopSidebar) ._8e3I4pnLflo- {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) ._8e3I4pnLflo- > .DialogButton {
+    width: auto;
+    height: 22px;
+    min-height: 0;
+    padding: 0 10px;
+    font-size: 11px;
+    line-height: 22px;
+    white-space: nowrap;
+}
+
+/* name above, control below */
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-:not(:has(> .VG45c-H2PHw-)) > .KCUAMncpiAg- {
+    flex: 1 1 auto;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_CurrentDisplay,
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_CurrentDisplay * {
+    font-size: 11px;
+    line-height: 14px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .bwL5luxY6HM- > .rC6xro2ZWbk- {
+    height: 24px;
+    min-height: 0;
+    color: var(--s18-text);
+    font-size: 11px;
+    background: transparent;
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .bwL5luxY6HM- .onLSYXBtvEU- {
+    font-family: var(--s18-font);
+    font-size: 11px;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .-d9O9q5WNDA- > * {
+    font-size: 11px;
+    line-height: 18px;
+}
+
+/* ticks are light, never blue */
+.SVGIcon_DialogCheck path {
+    stroke: var(--s18-text);
+}
+
+/* in a wide window the controls stay near their text */
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4-,
+:is(.DialogBody, .MillenniumDesktopSidebar) .GtIfhcGyDJI- {
+    max-width: 760px;
+}
+
+/* the other kind of switch (OFF | ON): the same tick box */
+.DialogToggleField._DialogInputContainer {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 8px;
+    height: auto;
+    min-height: 0;
+    margin: 4px 0;
+    padding: 0;
+    background: none !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.DialogToggleField .displayColumn {
+    align-self: flex-start;
+}
+
+.DialogToggleField .DialogToggle_Label,
+.DialogToggleField .DialogToggle_Description {
+    margin: 0;
+    padding: 0;
+    color: var(--s18-text2);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+.DialogToggleField .DialogToggle_Description {
+    color: var(--s18-label);
+}
+
+.DialogToggleField .DialogToggleField_Control {
+    flex: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==== Sizes from Steam's own old help pictures (settings, page "Downloads") ==== */
+
+/* The label begins 9px after the box. Boxes below each other are 24px apart. */
+
+.DialogBody .kwxrGJQL5-4- .VG45c-H2PHw- > .DialogInput:only-child {
+    width: 235px;
+    max-width: 100%;
+}
+
+/* long explanations are set tightly */
+.DialogBody.DialogBody.DialogBody :is(._7IQ7dO6JJsQ-, .GtIfhcGyDJI-),
+.MillenniumDesktopSidebar.MillenniumDesktopSidebar :is(._7IQ7dO6JJsQ-, .GtIfhcGyDJI-),
+.DialogToggleField .DialogToggle_Description {
+    line-height: 13px !important;
+}
+
+/* lists to choose from: the arrow in its own box */
+:is(.DialogBody, .MillenniumDesktopSidebar) :is(.DialogDropDown, .bwL5luxY6HM- > .rC6xro2ZWbk-) {
+    position: relative;
+    padding: 5px 28px 5px 6px !important;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    border: 0;
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .bwL5luxY6HM- > .rC6xro2ZWbk-:hover {
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow {
+    position: absolute;
+    inset: 2px 0 4px auto;
+    width: 21px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    background: var(--s18-i-down) center 8px no-repeat;
+    border-inline-start: 1px solid var(--s18-border);
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown:hover .DialogDropDown_Arrow {
+    background-image: var(--s18-i-down-hover);
+    border-color: var(--s18-label);
+}
+
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow svg {
+    display: none;
+}
+
+/* lists and single buttons are 235 x 25, the text at the left edge */
+:is(.DialogBody, .MillenniumDesktopSidebar) .kwxrGJQL5-4- .VG45c-H2PHw- .DialogButton:not(.MillenniumIconButton) {
+    min-width: 110px;
+    height: 25px;
+    padding: 0 6px;
+    line-height: 25px;
+    text-align: start;
+}
+
+.DialogBody:not(.s18-account) .kwxrGJQL5-4- .VG45c-H2PHw- .DialogButton:only-child:not(.MillenniumIconButton, :has(> svg)) {
+    box-sizing: border-box;
+    width: 235px;
+    max-width: 100%;
+}
+
+.DialogBody .DialogDropDown_CurrentDisplay * {
+    font-size: 11px !important;
+}
+
+/* long page names fit in other languages too */
+
+/* the box for the time of updates: no box, small text */
+.DialogBody .qGe1GQebZIg- {
+    padding: 4px 0;
+    background: none;
+    border: 0;
+}
+
+.DialogBody .qGe1GQebZIg- :is(div, span, a):not(.DialogDropDown_Arrow) {
+    font-size: 11px;
+    line-height: 14px;
+}
+
+/* the remaining large texts of the settings and property pages */
+.DialogBody.DialogBody.DialogBody > div:not([class]),
+.DialogBody.DialogBody.DialogBody .DialogBodyText,
+.DialogBody.DialogBody.DialogBody :is(.HkBmDBsdm70-, .PXqW0m5gUxY-, .vCt9tDip4fg-, .aV1wmFl1CuM-, .XFZzei7uqFw-, .yKYJFdL0w4Q-, .UGR5jENdtJM-, .knHav0fSqh4-, .wM0VaXxdUwA-, .DGx0gnJpdBw-, .bzqehbWXjUg-, .gMHovI1tt48-, .-gPAsiRrZdw-, .s-eRtpXYBT4-, .s-eRtpXYBT4- *, .gxf2EZ21nhE-, .gxf2EZ21nhE- *, .bf57BN5CfVU-),
+.DialogBody.DialogBody.DialogBody [class] > .tool-tip-source:not(:has(button, img, input)) {
+    font-size: 11px;
+    line-height: 15px;
+}
+
+.DialogBody.DialogBody.DialogBody :is(.EuXRWFfTTiU-, ._1-MOzqQXfig-, ._1-MOzqQXfig- *, .sdf5jgKkdpE-) {
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.DialogBody .DGx0gnJpdBw- {
+    color: var(--s18-text);
+    font-weight: 700;
+}
+
+/* Valve's own introduction pictures keep two separate buttons */
+.DialogBody .W3nz0BMsbZA- ~ .DialogButton + .DialogButton,
+.ModalOverlayContent .DialogButton + .DialogButton {
+    margin-inline-start: 6px;
+}
+
+/* no fading at the upper edge of a page */
+.DialogBody {
+    -webkit-mask-image: none !important;
+}
+
+.DialogBody.DialogBody.DialogBody :is(.HAhHos-QmYs-, .HAhHos-QmYs- *, ._5d080eWPx4w-) {
+    font-size: 11px;
+    line-height: 15px;
+}
+
+/* storage page: normal letters instead of bold ones */
+.DialogBody :is(.OjuGFLJQEkg-, .PudT8BgYLqA-, .fLfB9QDH1O8-, ._6p-RLdqaxCc-, .p80KJ3SNgV0-, .nfWSB1OoQTQ-, .S7C2PunrURg-) {
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.DialogBody .EuXRWFfTTiU- {
+    font-weight: 700;
+}
+
+/* ==== The pages of settings and properties had no title of their own, their name is in the list or on the tab ==== */
+
+.mORFK1ZCuIg- .rLxoT9L8pa8- .DialogHeader {
+    display: none;
+}
+
+.mORFK1ZCuIg- > .DzZHob0k3yg- {
+    max-width: none;
+    background: none;
+}
+
+/* ==== Game properties: tabs along the top ==== */
+
+._2udqjZxUYZ8-.mORFK1ZCuIg- {
+    position: relative;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 34px 0 0;
+    background: var(--s18-dialog);
+}
+
+/* "Dex - Properties" in the title bar */
+._2udqjZxUYZ8- .HDo1-kQMln0- {
+    position: absolute;
+    top: 9px;
+    inset-inline: 10px 90px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: var(--s18-text-hover);
+    font: 400 11px/14px var(--s18-font);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    pointer-events: none;
+}
+
+._2udqjZxUYZ8- .HDo1-kQMln0-::after {
+    content: var(--s18-t-properties, " - Properties");
+}
+
+._2udqjZxUYZ8- .PageListColumn {
+    position: static;
+    flex: none;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    min-height: 0;
+    padding: 0 10px;
+    background: none;
+    border: 0;
+}
+
+/* a tab is 24px high, below it the line; with many pages the tabs use a second row */
+._2udqjZxUYZ8- .dJXaNmBy-Ag- {
+    flex-flow: row wrap;
+    gap: 0 1px;
+    padding: 0;
+    overflow: visible;
+    background: repeating-linear-gradient(transparent 0 26px, var(--s18-divider) 26px 27px, transparent 27px 28px);
+}
+
+._2udqjZxUYZ8- .rB0bL-tvRQQ- {
+    box-sizing: border-box;
+    flex: none;
+    min-width: 70px;
+    height: 28px;
+    min-height: 0;
+    padding: 0 9px 4px 6px;
+    color: var(--s18-label);
+    font: 400 10px/24px var(--s18-font);
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-sheet), var(--s18-sheet)) 0 0 / 100% 24px no-repeat;
+}
+
+._2udqjZxUYZ8- .rB0bL-tvRQQ-:hover:not(.mSrabfQ3MsQ-) {
+    color: var(--s18-text-hover);
+    background: linear-gradient(rgb(84, 91, 104), rgb(84, 91, 104)) 0 0 / 100% 24px no-repeat;
+}
+
+._2udqjZxUYZ8- .rB0bL-tvRQQ-.mSrabfQ3MsQ- {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-divider), var(--s18-dialog));
+}
+
+._2udqjZxUYZ8- :is(.hMFxgFd052k-, ._--hdAKe1xrA-) {
+    display: none;
+}
+
+._2udqjZxUYZ8- .DzZHob0k3yg- {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+}
+
+._2udqjZxUYZ8- .rLxoT9L8pa8-.rLxoT9L8pa8- {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    padding: 18px 0 0 20px !important;
+    background: none !important;
+}
+
+/* long choices use a second line instead of being shortened */
+.DialogBody.DialogBody .DialogDropDown_CurrentDisplay,
+.DialogBody.DialogBody .DialogDropDown_CurrentDisplay * {
+    line-height: 14px;
+    white-space: normal;
+    text-overflow: clip;
+}
+
+/* lists were wider in this window */
+._2udqjZxUYZ8- .DialogBody .DialogDropDown {
+    width: 334px;
+}
+
+.DialogBody .BS96L19566Q- {
+    gap: 10px;
+}
+
+._2udqjZxUYZ8- .DialogContent_InnerWidth {
+    max-width: none;
+}
+
+/* ==== Small windows: the title as a small line at the top left, the text below, buttons at the bottom right ==== */
+
+.DialogContent._DialogLayout:not(.rLxoT9L8pa8-, .DialogContentFullSize, .NoContentPadding, ._63n14KE-T3w-) {
+    padding: 9px 10px 10px;
+}
+
+.DialogContent._DialogLayout:not(.rLxoT9L8pa8-, .DialogContentFullSize, .NoContentPadding, ._63n14KE-T3w-) .DialogHeader:first-child {
+    margin: 0 80px 14px 0;
+    color: var(--s18-text-hover);
+    font: 400 11px/14px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.DialogContent._DialogLayout:not(.rLxoT9L8pa8-, .DialogContentFullSize, .NoContentPadding, ._63n14KE-T3w-) :is(.DialogBody, .DialogBodyText, .DialogBodyText *) {
+    font-size: 11px;
+    line-height: 15px;
+}
+
+.DialogContent._DialogLayout:not(.rLxoT9L8pa8-, .DialogContentFullSize, .NoContentPadding, ._63n14KE-T3w-) .DialogBody {
+    padding-inline: 10px 0;
+}
+
+.DialogFooter ._DialogColLayout,
+.DialogContent._DialogLayout .DialogTwoColLayout {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.DialogFooter ._DialogColLayout > .DialogButton,
+.DialogContent._DialogLayout .DialogTwoColLayout > .DialogButton {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 92px;
+    max-width: none;
+    height: 25px;
+    margin: 0;
+}
+
+/* ==== Installing a game, after InstallSubChooseApps_SingleApp.res: name, two tick boxes below each other, the space it needs,
+   then where to install. The old drop-down for the place is a list here, as today's window shows every drive. ==== */
+
+.JZOtoRuE4jA-.JZOtoRuE4jA- {
+    box-sizing: border-box;
+    width: 460px;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 0;
+}
+
+/* as a window of its own it fills the window */
+.ModalDialogPopup .PopupFullWindow .JZOtoRuE4jA-.JZOtoRuE4jA- {
+    width: 100%;
+    max-width: none;
+}
+
+.JZOtoRuE4jA- .DialogBodyText {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    color: var(--s18-label);
+}
+
+/* one game: its name first, the size after the tick boxes */
+.JZOtoRuE4jA- ._2Plmbfezgpo- {
+    margin: 0;
+    border: 0;
+}
+
+.JZOtoRuE4jA- ._2Plmbfezgpo-:has(> .QMK6C-VoOIY-:only-child),
+.JZOtoRuE4jA- ._2Plmbfezgpo- > .QMK6C-VoOIY-:only-child {
+    display: contents;
+}
+
+.JZOtoRuE4jA- .QMK6C-VoOIY- {
+    padding: 0;
+    line-height: 20px;
+    border: 0;
+}
+
+.JZOtoRuE4jA- .QMK6C-VoOIY- ._6d-BXC-Gamc- {
+    display: none;
+}
+
+.JZOtoRuE4jA- .QMK6C-VoOIY- ._6GBp4WGks6g- {
+    flex: 1 1 auto;
+    color: var(--s18-text);
+    font: 400 11px/20px var(--s18-font);
+    white-space: normal;
+}
+
+.JZOtoRuE4jA- ._3G-88Tx6RSg-,
+.JZOtoRuE4jA- .QMK6C-VoOIY- .Eg1RdwcoEiY- {
+    color: var(--s18-label);
+    font: 400 11px/20px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: nowrap;
+}
+
+.JZOtoRuE4jA- .xWSyVArf6eI- {
+    flex-direction: column;
+    gap: 0;
+    order: 1;
+    margin: 12px 0 0 6px;
+}
+
+.JZOtoRuE4jA- .xWSyVArf6eI- > * {
+    align-items: center;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+.JZOtoRuE4jA- .QMK6C-VoOIY-:only-child .Eg1RdwcoEiY- {
+    display: flex;
+    order: 2;
+    margin: 18px 0 0;
+    text-align: start;
+}
+
+.JZOtoRuE4jA- .QMK6C-VoOIY-:only-child .Eg1RdwcoEiY-::before {
+    content: var(--s18-t-space, "Disk space required") ":";
+    min-width: 190px;
+    padding-inline-end: 10px;
+}
+
+/* where to install: a dark list, the chosen drive on blue */
+.JZOtoRuE4jA- .ElrCIVFSG1A- {
+    order: 3;
+    margin-top: 12px;
+    padding: 0;
+}
+
+.JZOtoRuE4jA- .ElrCIVFSG1A- ._1RWxG4fspZg- {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    margin: 0 0 6px;
+    color: var(--s18-label);
+    font: 400 11px/24px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.JZOtoRuE4jA- .TmB3UsLk3g0-.DialogButton {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 24px;
+    min-width: 0;
+    height: 24px;
+    min-height: 0;
+    padding: 0 !important;
+}
+
+.JZOtoRuE4jA- .TmB3UsLk3g0- svg {
+    display: block;
+    width: 14px;
+    height: 14px;
+    padding: 0;
+}
+
+.JZOtoRuE4jA- .ElrCIVFSG1A- > div:last-child {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 1px;
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
+    border: 1px solid var(--s18-border);
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA- {
+    column-gap: 8px;
+    height: 24px;
+    min-height: 0;
+    margin: 0;
+    padding: 0 8px;
+    color: var(--s18-text2);
+    font: 400 11px/24px var(--s18-font);
+    background: none;
+    border-radius: 0;
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA-:hover,
+.JZOtoRuE4jA- .-L1rZRFyJLA-:hover ._3G-88Tx6RSg- {
+    color: #fff;
+    background: none;
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA-.VWhP9TyH8qM- {
+    color: #fff;
+    background: var(--s18-focus);
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA-.VWhP9TyH8qM- ._3G-88Tx6RSg- {
+    color: var(--s18-text);
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA- :is(.OwRl6ijP1bM-, .Wy8klEdQCkE-) {
+    display: grid;
+    flex: none;
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    color: var(--s18-label);
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA- :is(.OwRl6ijP1bM-, .Wy8klEdQCkE-) svg {
+    width: 14px;
+    height: 14px;
+}
+
+.JZOtoRuE4jA- .-L1rZRFyJLA- .Wy8klEdQCkE- {
+    order: 3;
+}
+
+/* a drive without enough room */
+.JZOtoRuE4jA- .-L1rZRFyJLA- ._3qcUEo6mp88-.kLNUV1Phcew-,
+.JZOtoRuE4jA- .-L1rZRFyJLA-:has(.kLNUV1Phcew-) ._3G-88Tx6RSg- {
+    color: var(--s18-label-disabled);
+}
+
+.JZOtoRuE4jA- .NuuGKahX2L4- {
+    order: 4;
+    justify-content: flex-start;
+    min-height: 15px;
+    margin-top: 8px;
+    color: rgb(203, 191, 87);
+    font: 400 11px/15px var(--s18-font);
+    text-transform: none;
+}
+
+/* ==== Windows inside the in-game overlay: ordinary Steam windows, as in 2018 ("Frame" in steam.styles) ==== */
+
+.PopupFullWindow.a924d-UhvAk- {
+    color: var(--s18-text);
+    background: linear-gradient(rgba(21, 24, 31, 0.314), transparent 48px) var(--s18-dialog) !important;
+    border-radius: 0;
+}
+
+/* the frame lies on top, so that it takes no room */
+.PopupFullWindow.a924d-UhvAk-:not(.rfZwTCnSRyg-)::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    border: 1px solid;
+    border-color: rgb(23, 51, 77) rgb(25, 55, 84) rgb(25, 55, 84) rgb(23, 51, 77);
+    pointer-events: none;
+}
+
+/* a pinned window over the game: see-through, only its content */
+.PopupFullWindow.a924d-UhvAk-.rfZwTCnSRyg-:is(.GameNotes, .OverlayTimeline, .Achievements, .OverlayTimer, [class*="OverlayBrowser_"]) {
+    background: none !important;
+}
+
+.PopupFullWindow.a924d-UhvAk-.OverlayTimeline {
+    background: none !important;
+}
+
+.PopupFullWindow.a924d-UhvAk-.OverlayTimeline::after {
+    display: none;
+}
+
+.PopupFullWindow.a924d-UhvAk- .title-area-highlight,
+.PopupFullWindow.a924d-UhvAk- ~ * .title-area-highlight {
+    display: none;
+}
+
+.PopupFullWindow.a924d-UhvAk- .title-area > .title-area-children {
+    top: 0;
+    padding-inline-start: 9px;
+    color: var(--s18-text);
+    font: 400 12px/28px var(--s18-font);
+}
+
+/* a pinned window has a blue pin, a turned one a blue arrow */
+.PopupFullWindow.a924d-UhvAk- .title-area-icon:is(.TgE3m4gogBk-, .cw8phjbPO54-) {
+    color: var(--s18-updating);
+}
+
+.PopupFullWindow.a924d-UhvAk- .gGxAFAL943k- {
+    background: none !important;
+}
+
+.PopupFullWindow.a924d-UhvAk- > .NNz4ERMAOQY-,
+.PopupFullWindow.a924d-UhvAk- .tAC3I9C0M5A- :is(h1, h2, [role="heading"]) {
+    color: rgb(80, 154, 191);
+    font-family: var(--s18-font);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 26px;
+    text-transform: uppercase;
+}
+
+.PopupFullWindow.a924d-UhvAk- ._3HgSSqEdwS4-.zsS0-7p1d5M-,
+.PopupFullWindow.a924d-UhvAk- .GhFGkgaEZdo- {
+    background: rgba(0, 0, 0, 0.25) !important;
+}
+
+.PopupFullWindow.a924d-UhvAk- .eVU6BzDEKM4- {
+    height: 24px;
+    min-height: 0;
+    color: var(--s18-text);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 24px;
+    background: rgb(52, 55, 61) !important;
+}
+
+/* the report about AI content opens so small that its buttons were below the edge */
+.a924d-UhvAk-.AIContentReportDialog textarea {
+    height: 190px !important;
+    min-height: 0 !important;
+}
+
+/* Remote Play Together: headings in the light blue of 2018, today's blue is too dark here. Long names use two lines */
+.zBra9f-zwqw-.zBra9f-zwqw- {
+    color: rgb(80, 154, 191);
+    font: 400 13px/18px var(--s18-font);
+}
+
+.D1HFhIIHusY- .vTphwdHshK4-.vTphwdHshK4- {
+    overflow: visible;
+    white-space: normal;
+}
+
+/* ---- Clock and timer: tabs as in "PageTab", small round buttons ---- */
+
+.a924d-UhvAk- .SLvYfgrB4cs- .RadioButton.RadioButton {
+    box-sizing: border-box;
+    height: 26px;
+    margin-inline-end: 2px;
+    padding: 0 8px;
+    color: var(--s18-label);
+    font: 400 12px/25px var(--s18-font);
+    text-shadow: none;
+    background: var(--s18-sheet) !important;
+    border: 0;
+    border-bottom: 1px solid var(--s18-divider);
+    border-radius: 0;
+}
+
+.a924d-UhvAk- .SLvYfgrB4cs- .RadioButton.RadioButton:hover {
+    color: var(--s18-text-hover);
+    background: rgb(84, 91, 104) !important;
+}
+
+.a924d-UhvAk- .SLvYfgrB4cs- .RadioButton.RadioButton.mHUNUyJB78w- {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-divider), var(--s18-dialog)) !important;
+    border-bottom-color: transparent;
+}
+
+/* ---- Music: the player of 2018 with its round play button ---- */
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.DialogButton.DialogButton {
+    display: grid;
+    place-items: center;
+    width: 40px !important;
+    min-width: 0 !important;
+    height: 32px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: rgb(160, 163, 168) !important;
+    background: none !important;
+    border: 0;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.DialogButton.DialogButton > svg {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.DialogButton.DialogButton:hover:not(:disabled) {
+    color: #fff !important;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.DialogButton.DialogButton:disabled {
+    color: rgb(82, 87, 95) !important;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.g57EQ1G2CEU-.DialogButton.DialogButton {
+    box-sizing: border-box;
+    flex: 0 0 44px;
+    justify-self: center;
+    width: 44px !important;
+    max-width: 44px !important;
+    height: 44px !important;
+    background: radial-gradient(rgb(58, 62, 68), rgb(46, 50, 55)) !important;
+    border: 2px solid rgb(120, 124, 130) !important;
+    border-radius: 50% !important;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.g57EQ1G2CEU-.DialogButton.DialogButton:hover {
+    border-color: #fff !important;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- .GfSeFdoQN7U-.g57EQ1G2CEU-.DialogButton.DialogButton > svg {
+    width: 24px;
+    height: 24px;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- > .DialogButton {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100%;
+    margin-top: 10px !important;
+}
+
+.a924d-UhvAk- ._5aERAGE3KIc- ._9YvVz7GHUz0- {
+    align-items: center;
+    height: 46px;
+}
+
+/* ---- Web browser of the overlay, after overlaywebbrowser.layout: arrows, reload, home, lock and address in one line of 24px.
+   Steam lays the page at the place it has measured, so tabs and line together are exactly as high as today (68px, 30px without tabs) ---- */
+
+.PopupFullWindow.a924d-UhvAk- {
+    --s18-i-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 3.8 9 9 14.2M4.2 9H14.6'/%3E%3C/svg%3E");
+    --s18-i-forward: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 14.2 9 9 14.2M13.8 9H3.4'/%3E%3C/svg%3E");
+    --s18-i-reload: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 14.3A5.6 5.6 0 1 1 13.9 7.2'/%3E%3Cpath d='M15.4 3.6 14.7 8.2 10.2 7.6'/%3E%3C/svg%3E");
+    --s18-i-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.8' d='M2.4 8.6 9 2.8l6.6 5.8M4.6 7.4v7.4h8.8V7.4'/%3E%3C/svg%3E");
+    --s18-i-lock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.9' d='M5.8 8V6.2a3.2 3.2 0 0 1 6.4 0V8'/%3E%3Cpath fill='%23000' stroke-width='1' fill-rule='evenodd' d='M3.6 8h10.8v7H3.6zM8.5 10.4v2.4h1v-2.4z'/%3E%3C/svg%3E");
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- {
+    box-sizing: border-box;
+    gap: 5px;
+    height: 30px;
+    padding: 0 8px;
+    background: none;
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- ~ ._2Yu5V-q6G-I- {
+    height: 40px;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U- {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 20px;
+    height: 24px;
+    padding: 0;
+    color: rgb(160, 163, 168);
+    background: none !important;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U- > svg {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:hover {
+    color: #fff;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-.ILN1PeHz4vU- {
+    color: rgb(70, 76, 85);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-.f34X7-henoo- {
+    color: var(--s18-updating);
+}
+
+/* the signs of 2018 for the buttons that existed then. Each is found by its own picture, an unknown one keeps Steam's */
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:has(> svg > path:is([d^="M17.54 9.53"], [d^="M18.46 9.54"], [d^="M18 4C10.575"], [d^="M32 15V32H22"])) > svg,
+.a924d-UhvAk- ._2Yu5V-q6G-I- .HHoawg0Vg0w-:has(> svg > path[d^="M26 16V10C26"]) > svg {
+    display: none;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .HHoawg0Vg0w-:has(> svg > path:is([d^="M17.54 9.53"], [d^="M18.46 9.54"], [d^="M18 4C10.575"], [d^="M32 15V32H22"], [d^="M26 16V10C26"]))::before {
+    content: "";
+    width: 18px;
+    height: 18px;
+    background: currentColor;
+    -webkit-mask: var(--s18-sign) center no-repeat;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:has(> svg > path[d^="M17.54 9.53"]) {
+    --s18-sign: var(--s18-i-back);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:has(> svg > path[d^="M18.46 9.54"]) {
+    --s18-sign: var(--s18-i-forward);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:has(> svg > path[d^="M18 4C10.575"]) {
+    --s18-sign: var(--s18-i-reload);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .YXmLEa-EW6U-:has(> svg > path[d^="M32 15V32H22"]) {
+    --s18-sign: var(--s18-i-home);
+}
+
+/* a safe page has a green lock and a green address, an unsafe one both in red */
+.a924d-UhvAk- ._2Yu5V-q6G-I- .Yk5zcQezO90- {
+    gap: 4px;
+    min-width: 0;
+    height: 24px;
+    padding: 0;
+    background: none !important;
+    border-radius: 0;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .Yk5zcQezO90-::after {
+    display: none;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI- {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 20px;
+    height: 24px;
+    padding: 0;
+    color: rgb(126, 166, 75);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI-:has(> svg > path[d^="M26 16V10C26"]) {
+    --s18-sign: var(--s18-i-lock);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI- > svg {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI-:not(:has(> svg > path[d^="M26 16V10C26"])) {
+    color: rgb(130, 134, 140);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI-:has(> .fq7fbqxBl-Q-),
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI- .fq7fbqxBl-Q- {
+    color: rgb(173, 69, 72);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- .Yk5zcQezO90- ._950jsipmLZs- {
+    min-width: 0;
+    color: var(--s18-text2);
+    font: 400 12px/24px var(--s18-font);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._36Yo2eHZtPI-:has(> svg > path[d^="M26 16V10C26"]) + ._950jsipmLZs- {
+    --s18-url: rgb(126, 166, 75);
+    color: var(--s18-url);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._950jsipmLZs-.fq7fbqxBl-Q- {
+    --s18-url: rgb(173, 69, 72);
+    color: var(--s18-url);
+}
+
+/* TextEntryURL: a line at the left, lines above and below that fade out */
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._950jsipmLZs- .DialogInput_Wrapper > input.DialogInput {
+    box-sizing: border-box;
+    width: 100%;
+    height: 24px;
+    padding: 0 6px;
+    color: var(--s18-url, var(--s18-text2)) !important;
+    font: 400 12px/22px var(--s18-font) !important;
+    background: linear-gradient(var(--s18-line), var(--s18-line)) left / 1px 100% no-repeat,
+        linear-gradient(90deg, var(--s18-line), transparent) top / 100% 1px no-repeat,
+        linear-gradient(90deg, var(--s18-line), transparent) bottom / 100% 1px no-repeat !important;
+    border: 0 !important;
+    border-radius: 0;
+    box-shadow: none;
+    outline: 0;
+    --s18-line: var(--s18-border);
+}
+
+.a924d-UhvAk- ._2Yu5V-q6G-I- ._950jsipmLZs- .DialogInput_Wrapper > input.DialogInput:is(:hover, :focus) {
+    --s18-line: var(--s18-border-focus);
+}
+
+/* tabs, "PageTab" in steam.styles. The names keep their own spelling, they are names of pages */
+.a924d-UhvAk- .bJe5vGhEE30- {
+    box-sizing: border-box;
+    align-items: flex-end;
+    gap: 2px;
+    height: 28px;
+    padding: 0 8px;
+    overflow: auto hidden;
+    background: linear-gradient(var(--s18-divider), var(--s18-divider)) bottom / 100% 1px no-repeat;
+    scrollbar-width: none;
+}
+
+.a924d-UhvAk- .bJe5vGhEE30-::-webkit-scrollbar {
+    display: none;
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- {
+    box-sizing: border-box;
+    gap: 6px;
+    height: 23px;
+    padding: 0 8px;
+    background: var(--s18-sheet);
+    border: 0;
+    border-bottom: 1px solid var(--s18-divider);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0-:hover {
+    background: rgb(84, 91, 104);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0-.QuIYZbR9gWI- {
+    height: 26px;
+    padding-bottom: 2px;
+    background: linear-gradient(var(--s18-divider), var(--s18-dialog));
+    border: 0;
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- .-DBOCmzCljk- {
+    color: var(--s18-label);
+    font: 400 12px/20px var(--s18-font);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0-:is(:hover, .QuIYZbR9gWI-) .-DBOCmzCljk- {
+    color: var(--s18-text-hover);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- ._1sV4k6qoqDk- {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    color: var(--s18-label);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- ._6-Q0Abp-0ek- {
+    box-sizing: content-box;
+    flex: none;
+    width: 8px;
+    height: 8px;
+    padding: 5px;
+    margin-inline: 0 -5px;
+    color: var(--s18-label);
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- ._6-Q0Abp-0ek-:hover,
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- ._6-Q0Abp-0ek- :hover {
+    color: #fff;
+}
+
+.a924d-UhvAk- .bJe5vGhEE30- .odVrw6MEuR0- .AhxHbrlGOXw- {
+    width: 9px;
+    height: 9px;
+}
+
+/* search in the page (Ctrl + F) is a small window of its own */
+.CleTskjN3U4- {
+    height: 60px;
+    box-sizing: border-box;
+    padding: 8px;
+    background: var(--s18-dialog);
+    border: 1px solid rgb(25, 55, 84);
+}
+
+.CleTskjN3U4- .p16uazkTu1U- {
+    margin: 0 4px;
+    color: var(--s18-label);
+    font: 400 12px/24px var(--s18-font);
+}
+
+.CleTskjN3U4- .-qsCnEDqMG4- {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 26px;
+    height: 24px;
+    padding: 0;
+}
+
+.CleTskjN3U4- .-qsCnEDqMG4- > svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* the list to put bookmarks in order */
+.jdIcptx9kwo- .lMflLGKMZAw-:hover,
+.jdIcptx9kwo- .lMflLGKMZAw-.LOrylpJ0Of4- {
+    background: rgba(84, 91, 104, 0.35);
+}
+
+/* ==== Servers (View > Servers, and in the overlay): tabs above the list, as in servers/DialogServerBrowser.res ==== */
+
+.UWswVkYOJ1w- .DialogHeader {
+    margin: 0 0 6px;
+    font-size: 15px;
+}
+
+.UWswVkYOJ1w- .ZCeaHiT0E5I- {
+    display: flex;
+    flex: none;
+    align-items: flex-end;
+    gap: 2px;
+    height: 28px;
+    margin: 0;
+    padding: 0;
+    overflow: auto hidden;
+    background: linear-gradient(var(--s18-divider), var(--s18-divider)) bottom / 100% 1px no-repeat;
+    scrollbar-width: none;
+}
+
+.UWswVkYOJ1w- .ZCeaHiT0E5I-::-webkit-scrollbar {
+    display: none;
+}
+
+.UWswVkYOJ1w- .iwaDetTK6-s-.DialogButton.DialogButton.DialogButton {
+    flex: none;
+    width: auto !important;
+    min-width: 0 !important;
+    height: 25px !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+    color: var(--s18-label) !important;
+    font: 400 12px/24px var(--s18-font) !important;
+    background: var(--s18-sheet) !important;
+    border: 0;
+    border-bottom: 1px solid var(--s18-divider) !important;
+}
+
+.UWswVkYOJ1w- .iwaDetTK6-s-.DialogButton.DialogButton.DialogButton:hover {
+    color: var(--s18-text-hover) !important;
+    background: rgb(84, 91, 104) !important;
+}
+
+.UWswVkYOJ1w- .iwaDetTK6-s-._2yT9ar5Sy9c-.DialogButton.DialogButton.DialogButton {
+    height: 28px !important;
+    color: var(--s18-text-hover) !important;
+    background: linear-gradient(var(--s18-divider), var(--s18-dialog)) !important;
+    border-bottom-color: transparent !important;
+}
+
+.UWswVkYOJ1w- .iwaDetTK6-s- > svg {
+    display: none;
+}
+
+.UWswVkYOJ1w- .HhjljnR34QI-.DialogButton.DialogButton.DialogButton {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 26px !important;
+    min-width: 0 !important;
+    height: 24px !important;
+    margin: 0 0 3px !important;
+    margin-inline-start: auto !important;
+    padding: 0 !important;
+}
+
+.UWswVkYOJ1w- .HhjljnR34QI- > svg {
+    width: 12px;
+    height: 12px;
+    margin: 0;
+}
+
+.UWswVkYOJ1w- .c51dWmppZ-I- {
+    color: var(--s18-text);
+    font: 400 12px/16px var(--s18-font);
+    background: linear-gradient(rgb(87, 90, 97), rgb(67, 71, 78));
+}
+
+.UWswVkYOJ1w- .c51dWmppZ-I- .y4N85F9aTII- {
+    font-size: 12px;
+    text-transform: none;
+}
+
+.UWswVkYOJ1w- .JhS-p4HhQsI- > span {
+    color: var(--s18-text);
+    font: 400 12px/18px var(--s18-font);
+}
+
+/* the newest kind of switch: again the tick box */
+.MAUEgPZQNE8-[role="switch"] {
+    position: relative;
+    box-sizing: border-box;
+    width: 15px;
+    min-width: 0;
+    height: 15px;
+    background: rgb(29, 32, 37) center no-repeat;
+    border: 1px solid var(--s18-border-focus);
+    border-radius: 0;
+}
+
+.MAUEgPZQNE8-[role="switch"] > * {
+    display: none;
+}
+
+.MAUEgPZQNE8-[role="switch"][aria-checked="true"] {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23e4e9f0' stroke-width='2'%3E%3Cpath d='m2 6 3 3.2L10.2 2'/%3E%3C/svg%3E");
+}
+
+.PopupFullWindow.a924d-UhvAk-,
+.PopupFullWindow.a924d-UhvAk- * {
+    font-family: var(--s18-font) !important;
+}
+ 
+/* Account, June 2018. Only the settings window has these routes. */
+.mORFK1ZCuIg-.s18-settings {
+    position: relative;
+    padding: 32px 10px 46px;
+    background: var(--s18-dialog);
+}
+
+/* the line below the title bar */
+.mORFK1ZCuIg-.s18-settings::before {
+    content: "";
+    position: absolute;
+    top: 32px;
+    inset-inline: 10px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--s18-border-disabled), var(--s18-sheet));
+}
+
+.s18-settings .s18-close {
+    position: absolute;
+    bottom: 10px;
+    inset-inline-end: 10px;
+    width: 92px;
+    height: 25px;
+    padding: 0 6px;
+    border: 0;
+    text-align: start;
+    font: 400 11px/25px var(--s18-font);
+    color: var(--s18-text);
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    cursor: pointer;
+}
+
+.s18-settings .s18-close:is(:hover, :focus-visible) {
+    background: linear-gradient(var(--s18-button-hover), var(--s18-sheet));
+    color: #fff;
+}
+
+.mORFK1ZCuIg-.s18-settings .PageListColumn {
+    position: static;
+    /* 184px as before, wider only where a language has a longer page name */
+    flex: 0 0 auto;
+    width: max-content;
+    min-height: 0;
+    min-width: 184px;
+    max-width: none;
+    padding: 7px 0 0;
+    border-top: 1px solid var(--s18-almost-black);
+}
+
+.mORFK1ZCuIg-.s18-settings .HDo1-kQMln0- {
+    position: absolute;
+    top: 9px;
+    inset-inline: 10px 90px;
+    margin: 0;
+    padding: 0;
+    color: var(--s18-text-hover);
+    font: 400 11px/14px var(--s18-font);
+    pointer-events: none;
+}
+
+.mORFK1ZCuIg-.s18-settings .rB0bL-tvRQQ- {
+    flex-shrink: 0;
+    min-height: 24px;
+}
+
+.rLxoT9L8pa8-:has(.s18-account) {
+    padding: 0 0 0 20px;
+    container-type: inline-size;
+}
+
+.rLxoT9L8pa8-:has(.s18-account) .DialogHeader {
+    display: none;
+}
+
+.DialogBody.s18-account {
+    --label-width: 116px;
+    --action-width: min(337px, 100%);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-auto-rows: max-content;
+    align-items: center;
+    align-content: start;
+    gap: 0 8px;
+    padding-block: 0 14px;
+    margin-bottom: 0;
+    font: 400 12px/16px var(--s18-font);
+    color: var(--s18-text2);
+}
+
+.DialogBody.s18-account > :is([data-s18-row], .KTfXqPwdNAE-, .s18-account-extra) {
+    display: contents !important;
+}
+
+.DialogBody.s18-account [data-s18-row] > .KCUAMncpiAg- {
+    grid-column: 1;
+    min-width: 0;
+}
+
+.s18-account [data-s18-row="profile"] > .KCUAMncpiAg- { grid-row: 1; }
+.s18-account [data-s18-row="email"] > .KCUAMncpiAg- { grid-row: 2; grid-column: 1 / -1 !important; }
+.s18-account [data-s18-row="vac"] > .KCUAMncpiAg- { grid-row: 3; }
+.s18-account [data-s18-row="friend"] > .KCUAMncpiAg- { grid-row: 11; }
+
+.DialogBody.s18-account [data-s18-row] .ApdBYSq-TZo-:not(:has(._9nFmK3EnjqI-)),
+.s18-account ._9nFmK3EnjqI-,
+.s18-account .s18-security,
+.s18-account .s18-beta {
+    display: grid;
+    grid-template-columns: var(--label-width) minmax(0, 1fr);
+    min-height: 24px;
+    width: 100%;
+    align-items: center;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.s18-account ._9nFmK3EnjqI-::before {
+    content: var(--s18-profile);
+}
+
+.s18-account ._9nFmK3EnjqI- > :not(.cQjloUSNDFQ-),
+.s18-account ._9lhfreYH7b4-,
+.s18-account .KTfXqPwdNAE- .Pl3wuAV1-WU-,
+.s18-account .KTfXqPwdNAE- .g4ZYh5tkiV0- {
+    display: none !important;
+}
+
+.DialogBody.s18-account [data-s18-row] .ApdBYSq-TZo- > span,
+.s18-account .cQjloUSNDFQ-,
+.s18-account .cQjloUSNDFQ- :is(.JT7Tc3-HVD8-, .DiM-YEuAiRQ-) {
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    color: var(--s18-text);
+    font: 400 12px/16px var(--s18-font) !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.s18-account .-FNf8J6dPc4-::after { content: ":"; }
+.s18-account .s18-security { grid-column: 1 / -1; grid-row: 4; }
+.s18-account .s18-guard { color: var(--s18-text); }
+
+.s18-account .s18-protected::before {
+    content: "";
+    display: inline-block;
+    width: 17px;
+    height: 21px;
+    margin-inline-end: 8px;
+    vertical-align: middle;
+    background: linear-gradient(110deg, #689859 48%, #538046 49%);
+    clip-path: polygon(50% 0, 97% 13%, 91% 67%, 76% 84%, 50% 100%, 24% 84%, 9% 67%, 3% 13%);
+}
+
+.s18-account [data-s18-details],
+.s18-account [data-s18-row="vac"] > .VG45c-H2PHw-,
+.s18-account [data-s18-row="friend"] > .VG45c-H2PHw- {
+    grid-column: 2;
+    justify-self: end;
+    width: fit-content;
+}
+.s18-account [data-s18-details] { grid-row: 1; }
+.s18-account [data-s18-row="vac"] > .VG45c-H2PHw- { grid-row: 3; }
+.s18-account [data-s18-row="friend"] > .VG45c-H2PHw- { grid-row: 11; }
+
+.DialogBody.s18-account [data-s18-row] > .VG45c-H2PHw- {
+    max-width: 100% !important;
+}
+
+.DialogBody.s18-account .KTfXqPwdNAE- .DialogButton[data-s18-details],
+.DialogBody.s18-account .KTfXqPwdNAE- .DialogButton[data-s18-details] .DRwZz6j7DGQ-,
+.DialogBody.s18-account [data-s18-row="vac"] .VG45c-H2PHw- .DialogButton,
+.DialogBody.s18-account [data-s18-row="friend"] .VG45c-H2PHw- .DialogButton {
+    min-width: 0 !important;
+    white-space: nowrap;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    font: 400 12px/22px var(--s18-font) !important;
+    text-decoration: underline;
+    text-transform: none;
+    cursor: pointer;
+}
+
+.s18-account .s18-manage-guard { grid-row: 5; margin-top: 20px; }
+.s18-account .s18-password { grid-row: 6; }
+.s18-account [data-s18-row="email"] > .VG45c-H2PHw- { grid-row: 7; }
+.s18-account [data-s18-row="profile"] > .VG45c-H2PHw- { grid-row: 12; margin-top: 8px; }
+
+.s18-account .s18-manage-guard,
+.s18-account .s18-password,
+.s18-account :is([data-s18-row="email"], [data-s18-row="profile"]) > .VG45c-H2PHw-,
+.DialogBody.s18-account .KTfXqPwdNAE- .DialogButton:not([data-s18-details]) {
+    grid-column: 1 / -1;
+    width: var(--action-width);
+    min-width: 0;
+    margin-bottom: 6px;
+}
+
+.DialogBody.s18-account .KTfXqPwdNAE- .DialogButton:not([data-s18-details]) {
+    margin: 0 0 5px !important;
+}
+
+.s18-account :is([data-s18-row="email"], [data-s18-row="profile"]) :is(.VG45c-H2PHw-, .d9idqOcUtlU-, .BS96L19566Q-) {
+    display: block;
+    height: auto;
+    padding: 0;
+}
+
+.s18-account :is([data-s18-row="email"], [data-s18-row="profile"]) :is(.d9idqOcUtlU-, .BS96L19566Q-, .DialogButton) {
+    width: 100%;
+    margin: 0;
+}
+
+.DialogBody.s18-account :is(.s18-manage-guard, .s18-password, .s18-change),
+.DialogBody.s18-account :is([data-s18-row="email"], [data-s18-row="profile"]) .VG45c-H2PHw- .DialogButton,
+.DialogBody.s18-account .KTfXqPwdNAE- .DialogButton:not([data-s18-details]) {
+    box-sizing: border-box;
+    height: 24px !important;
+    padding: 0 6px !important;
+    border: 0;
+    border-radius: 0;
+    font: 400 11px/24px var(--s18-font) !important;
+    text-align: start;
+    text-transform: uppercase;
+    color: var(--s18-text);
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+.DialogBody.s18-account :is(.s18-manage-guard, .s18-password, .s18-change):is(:hover, :focus-visible) {
+    background: linear-gradient(var(--s18-button-hover), var(--s18-sheet));
+    color: #fff;
+}
+
+.s18-account .s18-beta {
+    grid-row: 8;
+    grid-column: 1 / -1;
+    margin-top: clamp(24px, 8vh, 68px);
+    padding-block: 12px 20px;
+    border-top: 1px solid var(--s18-divider);
+    align-items: start;
+    grid-template-columns: min(143px, 42%) minmax(0, 1fr);
+}
+
+.s18-account .s18-change {
+    width: min(100%, 194px);
+    margin-top: 8px;
+}
+
+.s18-account .s18-login-pref {
+    grid-row: 9;
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    padding: 10px 0 0;
+    border: 0;
+    border-top: 1px solid var(--s18-divider);
+    background: none;
+    color: inherit;
+    text-align: start;
+    font: inherit;
+    cursor: pointer;
+}
+
+.s18-account .s18-login-pref:hover { color: #fff; text-decoration: underline; }
+
+.s18-account .s18-login-explanation {
+    grid-row: 10;
+    grid-column: 1 / -1;
+    padding: 12px 0 22px 24px;
+    color: var(--s18-label);
+    max-width: 370px;
+}
+
+@media (max-height: 660px) {
+    .s18-account .s18-beta { margin-top: 15px; padding-block: 8px 10px; }
+    .s18-account .s18-login-explanation { padding-block: 6px 12px; }
+    .s18-account .s18-manage-guard { margin-top: 11px; }
+}
+
+@container (max-width: 360px) {
+    .DialogBody.s18-account { --label-width: 98px; grid-template-columns: minmax(0, 1fr); }
+    .s18-account :is([data-s18-row], .KTfXqPwdNAE-) > :is(.KCUAMncpiAg-, .VG45c-H2PHw-, [data-s18-details]),
+    .s18-account .s18-account-extra > * {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+    .s18-account [data-s18-row="profile"] > .KCUAMncpiAg- { order: -9; }
+    .s18-account [data-s18-details] { order: -8; }
+    .s18-account [data-s18-row="email"] > .KCUAMncpiAg- { order: -7; }
+    .s18-account [data-s18-row="vac"] > .KCUAMncpiAg- { order: -6; }
+    .s18-account [data-s18-row="vac"] > .VG45c-H2PHw- { order: -5; }
+    .s18-account .s18-security { order: -4; }
+    .s18-account .s18-manage-guard { order: -3; }
+    .s18-account .s18-password { order: -2; }
+    .s18-account [data-s18-row="email"] > .VG45c-H2PHw- { order: -1; }
+    .s18-account :is([data-s18-row="friend"] > *, .KTfXqPwdNAE- > :not([data-s18-details]), [data-s18-row="profile"] > .VG45c-H2PHw-) { order: 1; }
+}
+
+/* ==== "Add a Non-Steam Game", after AddShortcutDialog.res: a ListPanel with small rows, three buttons at the bottom right ==== */
+
+.KxUGCcjKvz4- .Zr-jQ-3-jZs- {
+    margin-bottom: 8px;
+    color: var(--s18-text);
+}
+
+.KxUGCcjKvz4- .js9L--AlcBg- {
+    height: 20px;
+    margin-top: 10px;
+    padding: 0;
+    padding-inline-end: 19px;
+    background: var(--s18-sheet);
+    border: 0;
+}
+
+.KxUGCcjKvz4- .js9L--AlcBg- > :is(.tht4-l-WEH8-, .WoLprBvCjnE-) {
+    box-sizing: border-box;
+    height: 20px;
+    padding: 0 6px;
+    color: var(--s18-label);
+    font: 400 11px/20px var(--s18-font);
+    letter-spacing: 0;
+}
+
+.KxUGCcjKvz4- .js9L--AlcBg- > .WoLprBvCjnE- {
+    border-inline-start: 1px solid var(--s18-dialog);
+}
+
+.KxUGCcjKvz4- .js9L--AlcBg- > :is(.tht4-l-WEH8-, .WoLprBvCjnE-):hover {
+    color: var(--s18-text-hover);
+}
+
+.KxUGCcjKvz4- :is(.js9L--AlcBg-, .a7HNq2bJ93I-) > .pXztbi3PH2c- {
+    flex: 0 0 27px;
+    width: 27px;
+    margin: 0;
+    padding: 0;
+    padding-inline-start: 6px;
+}
+
+.KxUGCcjKvz4- :is(.js9L--AlcBg-, .a7HNq2bJ93I-) > :is(._-155nN83owM-, .NuEpbz0AZ-0-) {
+    flex: 0 0 22px;
+    width: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+.KxUGCcjKvz4- :is(.js9L--AlcBg-, .a7HNq2bJ93I-) > .tht4-l-WEH8- {
+    flex: 0 0 34%;
+    width: 34%;
+}
+
+.KxUGCcjKvz4- :is(.js9L--AlcBg-, .a7HNq2bJ93I-) > .WoLprBvCjnE- {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+}
+
+.KxUGCcjKvz4- .B-tYPXBI9E0- .-CP-bHJb6dM- {
+    width: 7px;
+    height: 7px;
+}
+
+.KxUGCcjKvz4- .uOtlrDj-4uM- {
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I- {
+    flex: none;
+    min-height: 20px;
+    padding: 0;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I-:hover {
+    background: none;
+}
+
+/* a long place takes a second line instead of being cut off */
+.KxUGCcjKvz4- .a7HNq2bJ93I- > :is(.tht4-l-WEH8-, .WoLprBvCjnE-) {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 3px 6px 2px;
+    color: var(--s18-text2);
+    font: 400 11px/15px var(--s18-font);
+    white-space: normal;
+    overflow-wrap: anywhere;
+    opacity: 1;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I-:hover > :is(.tht4-l-WEH8-, .WoLprBvCjnE-) {
+    color: #fff;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I-:has(:is(.DialogCheckbox.Active, [aria-checked="true"])) {
+    background: var(--s18-focus);
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I-:has(:is(.DialogCheckbox.Active, [aria-checked="true"])) > :is(.tht4-l-WEH8-, .WoLprBvCjnE-) {
+    color: #fff;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I- .NuEpbz0AZ-0- :is(img, svg) {
+    width: 16px;
+    height: 16px;
+}
+
+.KxUGCcjKvz4- .a7HNq2bJ93I- .DialogCheckbox_Container {
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.KxUGCcjKvz4- ._8EXskMgLNPA- {
+    justify-content: flex-end;
+}
+
+.KxUGCcjKvz4- ._8EXskMgLNPA- .KUd9idOHMvA- {
+    display: none;
+}
+
+.KxUGCcjKvz4- ._8EXskMgLNPA- button.DialogButton {
+    flex: none;
+    min-width: 92px;
+    height: 24px;
+    margin: 0;
+    padding: 0 8px;
+}
+
+/* ==== "About Steam", after aboutdialog.res: lines of text, a thin line, Close ==== */
+
+.VkpmUf6R0uY-.ht4DcJl-uI4- ._2DTfsbGuRg8- {
+    display: none;
+}
+
+.VkpmUf6R0uY-.ht4DcJl-uI4- .vZtbxX2hFqw- {
+    padding: 0 14px 10px;
+    color: var(--s18-text);
+    font: 400 11px/24px var(--s18-font) !important;
+    border-bottom: 1px solid var(--s18-divider);
+}
+
+.VkpmUf6R0uY-.ht4DcJl-uI4- .SCHIvGW2kiA- {
+    color: var(--s18-label);
+    font: inherit;
+}
+
+/* ==== Backup and restore, after BackupSelectDirectoryPage.res and backuprestoregamespage.res: text, folder, button below it ==== */
+
+.BQSWptemN2U- .jCSQoDIvbNc-.jCSQoDIvbNc- {
+    margin: 0;
+    padding: 0 0 8px;
+    color: var(--s18-text);
+    font: 400 11px/16px var(--s18-font);
+}
+
+.BQSWptemN2U- .GBM78ZNuFp4- {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.BQSWptemN2U- .igX44nl-X7c- {
+    align-self: stretch;
+    margin-bottom: 4px;
+}
+
+.BQSWptemN2U- .igX44nl-X7c- input:disabled {
+    color: var(--s18-text) !important;
+    -webkit-text-fill-color: currentColor;
+}
+
+.BQSWptemN2U- .HXV-uhugnwM-.HXV-uhugnwM- {
+    width: auto;
+    min-width: 140px;
+    height: 24px;
+    margin: 0;
+    padding: 0 8px;
+}
+
+.BQSWptemN2U- .jCSQoDIvbNc-.JhHeMsTk29I- {
+    padding-top: 14px;
+}
+
+.BQSWptemN2U- .jCSQoDIvbNc-.V2FXTuZyCOk- {
+    color: var(--s18-ingame);
+}
+
+.BQSWptemN2U- .jCSQoDIvbNc-.PIolx8vqzg8- {
+    color: rgb(215, 90, 90);
+}
+
+.BQSWptemN2U- .nmuyvMLGeOc- > svg {
+    flex: none;
+    width: 14px;
+    height: 14px;
+}
+
+/* "ProgressBar": a thin frame, the bar inside it */
+.BQSWptemN2U- .BmN8engmzAU- {
+    box-sizing: border-box;
+    height: 20px;
+    min-height: 0;
+    margin: 6px 0;
+    padding: 2px;
+    background: none;
+    border: 1px solid var(--s18-border-disabled);
+    border-radius: 0;
+}
+
+.BQSWptemN2U- .BmN8engmzAU- > .kZ9pCeuJ5PA- {
+    background: var(--s18-progress);
+}
+
+/* ==== Recordings & Screenshots (screenshotmanager.layout, same window in the overlay) ====
+   The title in the title bar, one line of controls below it, black thumbnails with a thin frame.
+   Steam reserves 114px for its header and measures the list with that, so the list moves up by the difference. */
+
+:is(._4mFaLvKZA4g-, .-dCPFzqi5TY-, .Bu1Bm5LcsfQ-) {
+    --s18-lift: 56px;
+}
+
+._4mFaLvKZA4g-,
+.-dCPFzqi5TY-.xI3gQjrwuDA-,
+.Bu1Bm5LcsfQ- {
+    background: var(--s18-dialog);
+}
+
+._4mFaLvKZA4g- .rsRuk1J11Tk-.rsRuk1J11Tk- {
+    box-sizing: border-box;
+    width: 100%;
+    height: calc(var(--stickyHeaderHeight) - var(--s18-lift));
+    padding: 0 10px;
+    background: var(--s18-dialog);
+    border: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+}
+
+._4mFaLvKZA4g- .rsRuk1J11Tk- .ug45IMQVEzM-.ug45IMQVEzM- {
+    flex: none;
+    height: 14px;
+    margin-inline-end: 90px;
+    padding: 9px 0 6px;
+    overflow: hidden;
+    color: var(--s18-text-hover);
+    font: 400 11px/14px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+._4mFaLvKZA4g- .rsRuk1J11Tk- ._3pL5Uayz0j0-._3pL5Uayz0j0- {
+    gap: 12px;
+    margin: 0;
+}
+
+._4mFaLvKZA4g- .rsRuk1J11Tk- ._0pNUsQOnsQ4-._0pNUsQOnsQ4- {
+    flex: none;
+    gap: 5px;
+}
+
+._4mFaLvKZA4g- .rsRuk1J11Tk- ._0pNUsQOnsQ4-._0pNUsQOnsQ4-:first-child {
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+/* buttons of this window and of the list of games */
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I- {
+    box-sizing: border-box;
+    flex: none;
+    justify-content: flex-start;
+    min-width: 72px;
+    height: 24px;
+    padding: 0 10px 0 7px;
+    color: var(--s18-text);
+    font: 400 10px/24px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.vEWqc5djeQ8- {
+    justify-content: center;
+    min-width: 28px;
+    padding: 0 6px;
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I- svg {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    color: var(--s18-icon-colour);
+    fill: currentColor;
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.niFxGOEOod0-:not(._1WF1Jhm8u-E-):is(:hover, .gpfocus) {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.niFxGOEOod0-:not(._1WF1Jhm8u-E-):is(:hover, .gpfocus) :is(svg, .gUmyoD6WNJo-) {
+    color: var(--s18-text-hover);
+    fill: currentColor;
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.Q2WWmqHd7Do- {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-button-default), var(--s18-sheet));
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-._1WF1Jhm8u-E- {
+    color: var(--s18-label-disabled);
+    background: var(--s18-face-disabled);
+    opacity: 1;
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-._1WF1Jhm8u-E- svg {
+    color: var(--s18-label-disabled);
+}
+
+/* the view in use: lit, as the VIEW buttons of the library */
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.s8jGDmKU-V4-.r9ItPneiW4k- {
+    background: var(--s18-button-default);
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-.s8jGDmKU-V4-.r9ItPneiW4k- svg {
+    color: rgb(255, 255, 255);
+}
+
+/* "ComboBox": the chosen text and the arrow at the right end */
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-._4yv2nZjVbDg- {
+    flex: 0 1 auto;
+    justify-content: space-between;
+    width: 180px;
+    min-width: 60px;
+    max-width: none;
+    padding: 0 6px 0 8px;
+    text-transform: none;
+}
+
+.DC-f4I-fz5I-._4yv2nZjVbDg- .gUmyoD6WNJo- {
+    max-width: none;
+    color: var(--s18-text);
+    font: 400 11px/24px var(--s18-font);
+}
+
+.DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I-._4yv2nZjVbDg- svg {
+    width: 9px;
+    height: 9px;
+}
+
+/* smallest window: the longest languages need every pixel */
+@media (max-width: 760px) {
+    ._4mFaLvKZA4g- .rsRuk1J11Tk- ._3pL5Uayz0j0-._3pL5Uayz0j0-,
+    ._4mFaLvKZA4g- .rsRuk1J11Tk- ._0pNUsQOnsQ4-._0pNUsQOnsQ4- {
+        gap: 3px;
+    }
+
+    ._4mFaLvKZA4g- .DC-f4I-fz5I-.DC-f4I-fz5I-.DC-f4I-fz5I- {
+        min-width: 0;
+        padding-inline: 6px;
+    }
+}
+
+/* the list below the box */
+._9nmdNVdaIPc- {
+    margin-top: 0;
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu)) var(--s18-menu);
+    border-radius: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.Jc04tpt1nbM- {
+    padding: 4px 0;
+    color: var(--s18-text);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.Jc04tpt1nbM- .Z-c0hmPI-Ps-.Z-c0hmPI-Ps- {
+    padding: 4px 10px;
+    border-radius: 0;
+}
+
+.Jc04tpt1nbM- .Z-c0hmPI-Ps-.Z-c0hmPI-Ps-:hover {
+    color: var(--s18-text-hover);
+    background: var(--s18-button-hover);
+}
+
+/* the pictures */
+.eUcR1aVoP0g-.eUcR1aVoP0g- {
+    flex: none;
+    box-sizing: border-box;
+    height: calc(100% + var(--s18-lift));
+    margin-top: calc(-1 * var(--s18-lift));
+}
+
+.eUcR1aVoP0g- .cyj-dSQmAiY- {
+    margin-top: 0;
+}
+
+.eUcR1aVoP0g-::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background: none !important;
+}
+
+._9252NGp0Yxo-._9252NGp0Yxo- {
+    margin: 1px;
+    border: 1px solid rgb(0, 0, 0);
+    box-shadow: none;
+    filter: none;
+    transform: none;
+    transition: none;
+}
+
+._9252NGp0Yxo-._9252NGp0Yxo-:hover > :is(img.aNhCjdPCVKM-, .tl6tFGYqXx0-) {
+    filter: none;
+}
+
+._9252NGp0Yxo-._9252NGp0Yxo-:is(:hover, .gpfocus) {
+    border-color: var(--s18-border-focus);
+}
+
+/* BorderThumbnailSelected */
+._9252NGp0Yxo-._9252NGp0Yxo-.-PCsKG0KmF4-,
+._9252NGp0Yxo-._9252NGp0Yxo-.-PCsKG0KmF4-:hover {
+    border-color: rgb(139, 185, 224);
+    outline: 1px solid rgb(139, 185, 224);
+}
+
+/* no coloured glow behind a picture */
+.Fy0JLy88hLQ-.Fy0JLy88hLQ- {
+    display: none;
+}
+
+._9252NGp0Yxo- .uZ8gdNKM8z8-.uZ8gdNKM8z8- {
+    box-sizing: border-box;
+    width: 15px;
+    height: 15px;
+    background: rgba(22, 25, 28, 0.8);
+    border: 1px solid rgb(146, 146, 146);
+    border-radius: 0;
+}
+
+._9252NGp0Yxo- .uZ8gdNKM8z8- ._3PCR7-oS-OI-._3PCR7-oS-OI- {
+    display: block;
+    width: 13px;
+    height: 13px;
+    stroke: var(--s18-text);
+}
+
+:is(.SFdsdWBpHvw-, .cacuUPZFlos-, .nd69UDhrO8M-) {
+    color: var(--s18-text);
+    font: 400 11px/14px var(--s18-font);
+}
+
+/* the hint of a picture */
+._5M0GMixIHkM- {
+    min-width: 0;
+    padding: 6px 8px;
+    background: var(--s18-menu-top);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+._5M0GMixIHkM- .sTi-DVm2zMY- .ddY-0M7JaJA- {
+    color: var(--s18-text-hover);
+    font: 400 12px/16px var(--s18-font);
+}
+
+.ovLSAQ1gpLo- {
+    color: var(--s18-text);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.ovLSAQ1gpLo-.-sbok3Famdk- {
+    color: var(--s18-label);
+}
+
+/* the strip at the bottom, nothing to see in it */
+._4mFaLvKZA4g- .hNxfOE3-JHw-.hNxfOE3-JHw- {
+    height: 6px;
+    background: var(--s18-dialog);
+    border: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+}
+
+:is(.r1-tQ07YuwY-, .z-K9JZnpdAc-) {
+    color: var(--s18-label);
+    font: 400 12px/16px var(--s18-font);
+}
+
+/* list of recordings by day */
+.Bu1Bm5LcsfQ-.Bu1Bm5LcsfQ- {
+    height: calc(100vh + var(--s18-lift));
+    margin-top: calc(-1 * var(--s18-lift));
+}
+
+.Bu1Bm5LcsfQ- .MvK1BIRvrOo- {
+    margin-top: 10px;
+    padding-bottom: 3px;
+    color: var(--s18-text2);
+    font: 400 12px/16px var(--s18-font);
+    border-bottom: 1px solid var(--s18-divider);
+}
+
+.xI3gQjrwuDA-.xI3gQjrwuDA-:is(._74K6ouGcBXc-, .xAJWLAqfdk4-) {
+    box-sizing: border-box;
+    padding-bottom: 10px;
+}
+
+/* one picture: name of the game in the title bar, "SSDate" and "SSSize" below the picture, buttons at the bottom right */
+.xI3gQjrwuDA- ._4BOCkN2EgH0- {
+    flex: none;
+    box-sizing: border-box;
+    height: 34px;
+    padding: 4px 10px 0;
+}
+
+.xI3gQjrwuDA- .Kgb16ZWWDP0-.Kgb16ZWWDP0- {
+    height: 24px;
+    padding: 0 10px 0 0;
+    color: var(--s18-text2);
+    font: 400 11px/24px var(--s18-font);
+    letter-spacing: 0;
+}
+
+.xI3gQjrwuDA- .Kgb16ZWWDP0-.Kgb16ZWWDP0-:hover {
+    color: rgb(255, 255, 255);
+}
+
+.xI3gQjrwuDA- .Kgb16ZWWDP0- svg {
+    width: 14px;
+    height: 14px;
+}
+
+.vL1p-jKV8Zg-.vL1p-jKV8Zg- {
+    margin-top: 0;
+    padding-top: 8px;
+}
+
+.vL1p-jKV8Zg- .zuYAy7lwki0- {
+    width: 16px;
+    height: 16px;
+}
+
+.vL1p-jKV8Zg- .Ph-K5Jq4-Us- {
+    color: var(--s18-text-hover);
+    font: 400 11px/16px var(--s18-font);
+}
+
+.Vv1wqUoJ72A- .rdt9mr0PWec-.rdt9mr0PWec- {
+    flex: 1 1 0;
+    margin: 0 10px 6px;
+    background: rgb(0, 0, 0);
+    box-shadow: none;
+}
+
+.nCoYldoFN5w-.nCoYldoFN5w- {
+    flex: none;
+    gap: 6px;
+    padding: 0 10px;
+}
+
+.trgOg2v1Hqw-.trgOg2v1Hqw- {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.gIUsE3rV2Pg-.gIUsE3rV2Pg-,
+.iGePCFo8bLQ-.iGePCFo8bLQ- {
+    gap: 5px;
+}
+
+/* "publishcaption" */
+.GXEGVEkje5s-.GXEGVEkje5s- {
+    gap: 6px;
+    min-width: 0;
+    color: rgb(222, 222, 222);
+}
+
+.GXEGVEkje5s- .c3hFAzrBO8E- {
+    font: italic 400 17px/20px var(--s18-font);
+}
+
+._2uzgSghQACE- {
+    align-items: center;
+    color: var(--s18-label);
+    font-size: 11px;
+}
+
+._2uzgSghQACE- .pi5t-iRbVGE-.pi5t-iRbVGE- {
+    width: 14px;
+    height: 14px;
+    color: var(--s18-icon-colour);
+}
+
+/* back and forward beside the picture */
+.xKGlEQSR4Jo- .gechLbNbAAs-.gechLbNbAAs- {
+    width: 32px;
+    height: 48px;
+    line-height: 48px;
+    background: rgba(22, 25, 28, 0.7);
+    border-radius: 0;
+    transform: none;
+}

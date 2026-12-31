@@ -1,0 +1,122 @@
+{
+    "name": "Steam 2018",
+    "author": "NeTriXoN-BoT",
+    "description": "The Steam client as it looked from 2017 to 2019, with today's features fitted into it",
+    "version": "0.1.0",
+    "github": {
+        "owner": "NeTriXoN-BoT",
+        "repo_name": "Steam2018"
+    },
+    "header_image": "https://raw.githubusercontent.com/NeTriXoN-BoT/Steam2018/main/images/library.png",
+    "splash_image": "https://raw.githubusercontent.com/NeTriXoN-BoT/Steam2018/main/images/overlay.png",
+    "tags": [
+        "Classic",
+        "Dark",
+        "Blue"
+    ],
+    "UseDefaultPatches": false,
+    "Steam-WebKit": "css/webkit.css",
+    "Conditions": {
+        "Library opens with": {
+            "description": "The old client went straight to a game. Home is today's page with news and shelves.",
+            "default": "Last game",
+            "values": {
+                "Last game": {
+                    "TargetCss": {
+                        "affects": [
+                            "^Steam$"
+                        ],
+                        "src": "css/options/opens-game.css"
+                    }
+                },
+                "Home": {
+                    "TargetCss": {
+                        "affects": [
+                            "^Steam$"
+                        ],
+                        "src": "css/options/opens-home.css"
+                    }
+                }
+            }
+        }
+    },
+    "Patches": [
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/palette.css",
+            "TargetJs": "js/convert.js"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/controls.css"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/dialogs.css",
+            "TargetJs": "js/account.js"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/notifications.css"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/plugins.css"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/bigpicture.css",
+            "TargetJs": "js/bigstart.js"
+        },
+        {
+            "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+            "TargetCss": "css/store.css",
+            "TargetJs": "js/web.js"
+        },
+        {
+            "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+            "TargetCss": "css/narrow.css"
+        },
+        {
+            "MatchRegexString": "https://steamcommunity\\.com/.*",
+            "TargetCss": "css/community.css"
+        },
+        {
+            "MatchRegexString": "^SP Overlay",
+            "TargetCss": "css/overlay.css",
+            "TargetJs": "js/overlay.js"
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/main.css"
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/library.css",
+            "TargetJs": "js/layout.js"
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/gamepage.css"
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/downloads.css"
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/home.css"
+        },
+        {
+            "MatchRegexString": ".friendsui-container",
+            "TargetCss": [
+                "css/friends-2018.css",
+                "css/friends.css"
+            ]
+        },
+        {
+            "MatchRegexString": "^(?:Steam|Cписок ігор у Steam|Daftar Game Steam|Danh sách trò chơi Steam|Elenco dei giochi di Steam|Lista de juegos de Steam|Lista gier Steam|Lista jocurilor de pe Steam|Liste der Steam-Spiele|Steam Games List|Steam Oyun Listesi|Steam játéklista|Steam – liste over spill|Steam – seznam her|Steam — Lista de jogos|Steam 游戏列表|Steam 遊戲列表|Steam 게임 목록|Steam-pelien lista|Steam-spellista|Steam-spilliste|Steam: Lista de jogos|Steam: spellenlijst|Steam : liste de jeux|Steamゲームリスト|Λίστα παιχνιδιών Steam|Список игр в Steam|Списък със Steam игри|قائمة ألعاب Steam|รายชื่อเกมบน Steam)$",
+            "TargetCss": "css/metrics.css"
+        }
+    ]
+}
