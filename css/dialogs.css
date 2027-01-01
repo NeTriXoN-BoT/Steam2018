@@ -1126,9 +1126,7 @@
     border-radius: 0;
     --s18-i-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 3.8 9 9 14.2M4.2 9H14.6'/%3E%3C/svg%3E");
     --s18-i-forward: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 14.2 9 9 14.2M13.8 9H3.4'/%3E%3C/svg%3E");
-    --s18-i-reload: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 14.3A5.6 5.6 0 1 1 13.9 7.2'/%3E%3Cpath d='M15.4 3.6 14.7 8.2 10.2 7.6'/%3E%3C/svg%3E");
     --s18-i-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.8' d='M2.4 8.6 9 2.8l6.6 5.8M4.6 7.4v7.4h8.8V7.4'/%3E%3C/svg%3E");
-    --s18-i-lock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.9' d='M5.8 8V6.2a3.2 3.2 0 0 1 6.4 0V8'/%3E%3Cpath fill='%23000' stroke-width='1' fill-rule='evenodd' d='M3.6 8h10.8v7H3.6zM8.5 10.4v2.4h1v-2.4z'/%3E%3C/svg%3E");
 }
 
 /* the frame lies on top, so that it takes no room */
@@ -3801,4 +3799,168 @@ button.DialogButton:is(.VSdq9NebNCc-, .wx-76l-3D3s-).hB-FTNoXsIU-,
     bottom: auto;
     font-size: 11px;
     line-height: 14px;
+}
+
+/* ==== "Choose how to launch", after LaunchOptionsDialog.res: title, a sunk field with plain round buttons, two buttons at the bottom right ==== */
+
+._3ZGAogR97jc- {
+    padding: 0;
+    color: var(--s18-text);
+    background: linear-gradient(rgba(21, 24, 31, 0.314), transparent 48px) var(--s18-dialog);
+}
+
+.DesktopUI ._3ZGAogR97jc- .fvQMzWsdSWQ- {
+    margin: 0;
+    padding-block: 9px 7px;
+    padding-inline: 10px 40px;
+    color: var(--s18-text-hover);
+    font: 700 12px/16px var(--s18-font);
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- {
+    padding: 8px 12px 0;
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .x5RCvDpIEl8- {
+    margin: 0 0 8px;
+    color: var(--s18-text);
+    font: 400 12px/16px var(--s18-font);
+    letter-spacing: 0;
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .zyhbxDURg58- {
+    padding: 6px 10px;
+    overflow-y: auto;
+    background: var(--s18-sheet);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .zyhbxDURg58- .G4ycl6iKjew- {
+    flex: none;
+    min-height: 24px;
+    margin: 0 0 6px;
+    padding: 0;
+    color: var(--s18-text);
+    background: none;
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .zyhbxDURg58- .G4ycl6iKjew-:hover {
+    color: var(--s18-text-hover);
+    background: none;
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .zyhbxDURg58- .G4ycl6iKjew- label {
+    padding: 0;
+    padding-inline-start: 8px;
+    font: 400 12px/16px var(--s18-font);
+}
+
+._3ZGAogR97jc- .wE3y7enLwHY- .lW4kCjxd4kA- {
+    margin-top: 4px;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- {
+    gap: 8px;
+    margin: 0;
+    padding: 12px;
+    justify-content: flex-end;
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- :is(.WheQEuSrcjw-, .OZPm0WvYsbY-) {
+    box-sizing: border-box;
+    min-width: 96px;
+    height: 24px;
+    margin: 0;
+    padding-block: 0;
+    padding-inline: 7px 10px;
+    color: var(--s18-text);
+    font: 400 10px/24px var(--s18-font);
+    letter-spacing: 0;
+    text-align: start;
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    border-radius: 0;
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw- {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-button-default), var(--s18-sheet));
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- :is(.WheQEuSrcjw-, .OZPm0WvYsbY-):hover {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- :is(.WheQEuSrcjw-, .OZPm0WvYsbY-):active {
+    background: linear-gradient(var(--s18-dialog), var(--s18-sheet));
+}
+
+/* ==== A server and its players, after DialogGameInfo.res: two lists ("ListPanel") with a line of names above ==== */
+
+:is(.HiHxu8wXts0-, .Iv3r5fFp5-g-) {
+    background: var(--s18-sheet);
+}
+
+:is(.HiHxu8wXts0-, .Iv3r5fFp5-g-) ._3n4-JxBCzHw- {
+    margin: 0;
+    padding: 0 6px;
+    overflow: hidden;
+    color: var(--s18-label);
+    font: 400 11px/20px var(--s18-font);
+    letter-spacing: 0;
+    text-overflow: ellipsis;
+    text-transform: none;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--s18-dialog);
+}
+
+:is(.HiHxu8wXts0-, .Iv3r5fFp5-g-) .S-wwOGPCVd0- {
+    padding: 0 6px;
+    overflow: hidden;
+    font: 400 12px/20px var(--s18-font);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ==== A page that cannot be loaded: in 2018 two plain lines at the top left of an empty page ==== */
+
+.dMLrXEM5FyI-:not(.OuOrjxwjVp4-) {
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 0;
+    background: var(--s18-dialog);
+}
+
+.dMLrXEM5FyI-:not(.OuOrjxwjVp4-) > :is(.F5H17B2BUZk-, .rgfmsnq--A8-, .-w-H3lYAWzk-) {
+    display: none;
+}
+
+.dMLrXEM5FyI-:not(.OuOrjxwjVp4-) .TXy-10KDkrU- {
+    align-items: flex-start;
+    max-width: 620px;
+    padding: 20px;
+    text-align: start;
+}
+
+.dMLrXEM5FyI-:not(.OuOrjxwjVp4-) .bD7jFVGE26I- {
+    color: var(--s18-text);
+    font: 400 14px/20px var(--s18-font);
+}
+
+.dMLrXEM5FyI-:not(.OuOrjxwjVp4-) .TXy-10KDkrU- .VrRtu8VXZvE- {
+    min-width: 96px;
+    margin-top: 14px;
+}
+
+/* ==== Uploading a screenshot: one size of text, as in screenshotsuploaddialog.layout ==== */
+
+._8WIR4YPOXGM- ._-32ihywNiHA-,
+._8WIR4YPOXGM- .bpAvZ9H1YFE- {
+    font: 400 12px/16px var(--s18-font);
 }

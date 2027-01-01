@@ -922,9 +922,26 @@
 
     // ---- keep up with Steam ----
 
+    // Address row of a web page: the green lock of 2018 on a page that came over a secure line. Steam often leaves its globe there,
+    // so the address decides, as in Steam's own browser for Big Picture. A wrong certificate or a page that still loads gets no lock
+    const watchedRows = new WeakSet();
+    function addressRow() {
+        const row = document.querySelector(".AG1LMhd36Ls- ._2qaCGzBcyVI-");
+        if (!row || watchedRows.has(row)) return;
+        watchedRows.add(row);
+        const mark = () => {
+            const address = row.querySelector(".Sp7UnemH-R4-");
+            row.classList.toggle("s18-safe", !!address && address.textContent.startsWith("https://")
+                && !!row.querySelector(":scope > .gQ1eYGQmceY-") && !row.querySelector(".ACLNTwlZgVQ-"));
+        };
+        new MutationObserver(mark).observe(row, { childList: true, subtree: true, characterData: true });
+        mark();
+    }
+
     let wired = false, due = false;
     function update() {
         due = false;
+        addressRow();
         const bar = document.querySelector(".OMX-rn-oGME-");
         if (bar) {
             addButtons(bar);

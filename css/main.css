@@ -18,6 +18,126 @@
     box-shadow: none !important;
 }
 
+/* ---- Address row over a web page, after uinavigatorpanel.layout: reload, lock and address in one line of 20px. A safe page has
+   a green lock and a green address ("s18-safe" comes from layout.js), one with a wrong certificate has both in red ---- */
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- {
+    box-sizing: border-box;
+    gap: 1px;
+    height: 24px;
+    padding: 0 9px 4px;
+    padding-inline-start: 0;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY- {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    color: rgb(160, 163, 168);
+    background: none;
+    border-radius: 0;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY-:hover {
+    color: #fff;
+}
+
+/* while a page loads the button is gone and a circle turns in place of the lock. The address stays where it is, the circle turns
+   at the far end, as "PageLoadThrobber" did */
+.AG1LMhd36Ls- ._2qaCGzBcyVI-:not(:has(> .gQ1eYGQmceY-)) {
+    padding-inline: 41px 32px;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI-:not(:has(> .gQ1eYGQmceY-)) .q7jACyVjTGA- {
+    position: absolute;
+    inset-block-start: 1px;
+    inset-inline-end: 9px;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .g3QfAAQoQkU- {
+    box-sizing: border-box;
+    min-width: 0;
+    height: 20px;
+    padding-block: 0;
+    padding-inline: 0 6px;
+    border: 1px solid transparent;
+    border-radius: 0;
+    transition: none;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .g3QfAAQoQkU-:hover {
+    background: none;
+    border-color: rgba(86, 93, 106, 0.3);
+    border-radius: 0;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA- {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 20px;
+    height: 18px;
+    padding: 0;
+    color: rgb(130, 134, 140);
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA- > svg {
+    width: 14px;
+    height: 14px;
+}
+
+/* the signs of 2018. Each is found by its own picture, an unknown one keeps Steam's */
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY-:has(> svg > path[d^="M18 4C10.575"]) > svg,
+.AG1LMhd36Ls- ._2qaCGzBcyVI-.s18-safe .q7jACyVjTGA- > svg,
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA-:has(> svg > path[d^="M26 16V10C26"]) > svg {
+    display: none;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY-:has(> svg > path[d^="M18 4C10.575"])::before,
+.AG1LMhd36Ls- ._2qaCGzBcyVI-.s18-safe .q7jACyVjTGA-::before,
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA-:has(> svg > path[d^="M26 16V10C26"])::before {
+    content: "";
+    width: 18px;
+    height: 18px;
+    background: currentColor;
+    -webkit-mask: var(--s18-i-lock) center no-repeat;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .gQ1eYGQmceY-:has(> svg > path[d^="M18 4C10.575"])::before {
+    -webkit-mask-image: var(--s18-i-reload);
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .Sp7UnemH-R4- {
+    min-width: 0;
+    padding-inline-start: 3px;
+    color: var(--s18-text2);
+    font: 400 12px/18px var(--s18-font);
+    transition: none;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .g3QfAAQoQkU-:hover .Sp7UnemH-R4- {
+    color: #fff;
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI-.s18-safe :is(.q7jACyVjTGA-, .Sp7UnemH-R4-),
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA-:has(> svg > path[d^="M26 16V10C26"]),
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA-:has(> svg > path[d^="M26 16V10C26"]) + .Sp7UnemH-R4- {
+    color: rgb(126, 166, 75);
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI-.s18-safe .g3QfAAQoQkU-:hover .Sp7UnemH-R4- {
+    color: rgb(151, 196, 94);
+}
+
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA-:has(> .ACLNTwlZgVQ-),
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .q7jACyVjTGA- .ACLNTwlZgVQ-,
+.AG1LMhd36Ls- ._2qaCGzBcyVI- .Sp7UnemH-R4-.ACLNTwlZgVQ- {
+    color: rgb(173, 69, 72);
+}
+
 /* ---- Menu row: Steam View Friends Games Help ---- */
 
 .ytSNyYnMij4- {

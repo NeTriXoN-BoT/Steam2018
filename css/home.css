@@ -274,3 +274,30 @@
     text-align: center;
     background: none;
 }
+
+/* ==== A game bought in advance can be played: a plain field instead of the turning lights ==== */
+
+.DesktopUI .uMShbdKzXGk- {
+    background: var(--s18-dialog);
+}
+
+.DesktopUI .uMShbdKzXGk- .W-c9EA6D-r4-,
+.DesktopUI .uMShbdKzXGk- .GDAbxVgNJkU-::before {
+    display: none;
+}
+
+.DesktopUI .uMShbdKzXGk- .GDAbxVgNJkU- .O1PayW5JYjM- :is(.HSd7y0APYxY-, .w7-YS4cn04Q-) {
+    color: var(--s18-text);
+    font: 400 14px/18px var(--s18-font);
+    text-shadow: none;
+}
+
+.DesktopUI .uMShbdKzXGk- .GDAbxVgNJkU- .O1PayW5JYjM- .BJmo8NFeWao- .PvrboofyPTA- {
+    flex: none;
+    width: 160px;
+    height: 32px;
+    color: #fff !important;
+    font: 400 14px/32px var(--s18-font) !important;
+    letter-spacing: 0;
+    background: linear-gradient(var(--s18-launch-top), var(--s18-launch)) !important;
+}

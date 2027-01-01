@@ -175,7 +175,7 @@
 
 .s18-big :is(.DialogInput, .DialogTextInputBase, textarea):not(._7857uPIMnqs-):is(:focus, .gpfocus) {
     color: #1b1b1b;
-    background: linear-gradient(90deg, rgba(129, 163, 184, 0.93), rgba(198, 212, 223, 0.88)) !important;
+    background: linear-gradient(var(--s18-end, 90deg), rgba(129, 163, 184, 0.93), rgba(198, 212, 223, 0.88)) !important;
     border-color: #fdfefe;
     box-shadow: var(--s18-b-glow);
 }

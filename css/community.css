@@ -1018,6 +1018,12 @@ input.inputSplits {
     background-color: #000000;
 }
 
+/* Steam narrows this pop-up until a whole page would fit into it by its proportions. A long page, such as an item of the
+   workshop, became a strip with the layout for phones. It keeps the width it starts with */
+#modalContent.modal_frame {
+    min-width: min(990px, 95vw);
+}
+
 .breadcrumbs {
     text-align: start;
 }

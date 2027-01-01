@@ -929,3 +929,152 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 .Zq-h9GbGs8Y- .xmt7lsOQz2I- {
     display: none;
 }
+
+/* ==== Trading cards: gamespage_details_*.layout knew one size of text, and its buttons were all alike ==== */
+
+._59grqHX8fn8- .Wv1KI2wllcU- {
+    color: var(--s18-text);
+    font: 400 12px/16px var(--s18-font);
+}
+
+._59grqHX8fn8- .S5JNW9Cw2xc-,
+.DesktopUI .WJT7y62wM7g- {
+    color: var(--s18-label);
+    font: 400 12px/16px var(--s18-font);
+}
+
+._2nI-7dOfwxc-:hover:not(.CtNXsLoeKi4-) {
+    transform: none;
+}
+
+._2nI-7dOfwxc-:not(.CtNXsLoeKi4-) {
+    margin-top: 0;
+    margin-inline-start: 0;
+}
+
+.DesktopUI .WJT7y62wM7g-._8F7dKxCZaQ8- {
+    padding-block: 0;
+    padding-inline: 7px 10px;
+    color: var(--s18-text);
+    font: 400 10px/25px var(--s18-font);
+    text-align: start;
+    text-transform: uppercase;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    border-radius: 0;
+}
+
+.DesktopUI .WJT7y62wM7g-._8F7dKxCZaQ8-:hover {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
+}
+
+.DesktopUI .WJT7y62wM7g-.v9iT3bI2nsE- {
+    color: var(--s18-online);
+}
+
+/* ==== Workshop: name, text and links in the colours of the other sections, without the picture behind them ==== */
+
+.DesktopUI ._16XMX-NFf5I- {
+    background: none;
+}
+
+.w0GldJnsvs4- .yoztrxsZ8iY- {
+    height: 40px;
+    background: var(--s18-panel);
+}
+
+.w0GldJnsvs4- .yoztrxsZ8iY- :is(.hgtJrd1LUTk-, .dumv5zrxCSM-) {
+    font: 400 12px/16px var(--s18-font);
+}
+
+.jp4GKz5qoAs- .YQL7Sbp96LQ- .znZVns7iV38- {
+    color: var(--s18-online);
+    font: 400 12px/16px var(--s18-font);
+}
+
+.jp4GKz5qoAs- .YQL7Sbp96LQ- .XBnHkbAYLJg- {
+    margin-bottom: 8px;
+    color: var(--s18-text);
+    font: 700 13px/18px var(--s18-font);
+}
+
+.jp4GKz5qoAs- .YQL7Sbp96LQ- .jVG4u-UN7RI- {
+    color: var(--s18-label);
+    font: 400 12px/16px var(--s18-font);
+}
+
+.jp4GKz5qoAs- .YQL7Sbp96LQ- .SPFnu-Rmu-c- .eG4-ZdsuGW0- {
+    color: var(--s18-text2);
+    font: 400 12px/16px var(--s18-font);
+}
+
+/* ==== New DLC in the activity and the notice of a trial: no violet frame, no glow ==== */
+
+.r4eyiEKMBTI- .c4p-gOqY-Yw- {
+    padding: 0 8px;
+    color: var(--s18-text-hover);
+    font: 400 11px/20px var(--s18-font);
+    background: var(--s18-progress);
+}
+
+.r4eyiEKMBTI- .EC0eE-6D7cU- {
+    background: var(--s18-panel);
+    border: 1px solid transparent;
+    border-image: none;
+}
+
+.yxRAr4-mgtY- .F5VtSLVZAJ0- {
+    font: 400 12px/16px var(--s18-font);
+}
+
+.yxRAr4-mgtY- .F5VtSLVZAJ0-:hover {
+    background: none;
+}
+
+.cxuA3O9vbSY- {
+    background: var(--s18-panel);
+}
+
+.cxuA3O9vbSY- .bqBOvHNDjGQ- .mmi49zx7e1M- {
+    color: var(--s18-text-hover);
+    font: 700 16px/22px var(--s18-font);
+}
+
+.cxuA3O9vbSY- .bqBOvHNDjGQ- .yY-5NqXLY-k- {
+    color: var(--s18-text2);
+    font: 400 12px/16px var(--s18-font);
+}
+
+.cxuA3O9vbSY- .bqBOvHNDjGQ- ._-9stgUW-Dt8- {
+    font: 400 12px/18px var(--s18-font);
+    border-radius: 0;
+}
+
+/* ==== Information about a game and its extras ==== */
+
+.DesktopUI ._1Xf7shL-iHY- {
+    color: var(--s18-label);
+    font: 400 12px/16px var(--s18-font);
+    background: var(--s18-panel);
+}
+
+.DesktopUI ._1Xf7shL-iHY- .hl0d3nd8kys- .xftA50eui60- {
+    color: var(--s18-text2);
+    font: 400 12px/17px var(--s18-font);
+}
+
+.TGt-Ppi3xcc-:hover {
+    background: none;
+}
+
+:is(.TGt-Ppi3xcc- ._6To7MqHVMN0-, .b4imkUOg6-I- .m2l4Cq5mJDs- :is(.RnkWMPfHe-E-, ._4oOmiwRU87c-)) {
+    color: var(--s18-text2);
+    font: 400 12px/16px var(--s18-font);
+}
+
+/* ==== Screenshots ==== */
+
+.DesktopUI .C7Z0ls42HrA- :is(.zQ1uefy-clQ-, .xsNyEB6G24E-, .cyEFk2UjEM8-) {
+    color: var(--s18-label);
+    font: 400 12px/16px var(--s18-font);
+}
