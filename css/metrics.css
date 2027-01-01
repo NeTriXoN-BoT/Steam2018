@@ -672,7 +672,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 
 /* ==== No achievement yet: count and bar first, then the locked ones ==== */
 
-.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) > ._7Ul8rpgfZss- > * {
+.EbDIB4Z1fD4- > .z6sl2O9fNqw- ~ ._7Ul8rpgfZss- > * {
     order: 3;
 }
 
@@ -689,7 +689,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     font-size: 13px;
 }
 
-.EbDIB4Z1fD4-:not(:has(.WDeStG3BNfE-)) .DialogButton {
+.EbDIB4Z1fD4- .DialogButton {
     margin-top: 10px !important;
 }
 
@@ -1361,7 +1361,7 @@ html:has(.sVA9AvgOey4-) body {
     overflow: clip !important;
 }
 
-.EbDIB4Z1fD4-:has(> .z6sl2O9fNqw-) .DialogButton.d3J8HVSgp8Y- {
+.EbDIB4Z1fD4- > .z6sl2O9fNqw- ~ ._7Ul8rpgfZss- .DialogButton.d3J8HVSgp8Y- {
     translate: 0 1.2px;
 }
 

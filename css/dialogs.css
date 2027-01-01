@@ -107,7 +107,8 @@
     text-transform: none;
 }
 
-/* ---- Tall buttons with a picture: wide and low like all the others, the second line small behind it ---- */
+/* ---- Tall buttons with a picture: wide and low like all the others, the second line small behind it.
+   No "button:has(...) > div" here: with every new element anywhere, such a rule makes the browser go through the whole window ---- */
 
 .DialogBody .DialogButton:has(> svg):has(> div),
 .DialogBody .DialogButton:has(> div > svg):has(> div + div) {
@@ -129,15 +130,17 @@
     white-space: nowrap;
 }
 
-.DialogBody .DialogButton:has(> svg):has(> div) > svg,
-.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div:has(> svg) {
+.DialogBody .DialogButton > svg:has(~ div),
+.DialogBody .DialogButton > div ~ svg,
+.DialogBody .DialogButton > div:has(> svg):not(:only-of-type) {
     display: none;
 }
 
-.DialogBody .DialogButton:has(> svg):has(> div) > div,
-.DialogBody .DialogButton:has(> svg):has(> div) > div *,
-.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div,
-.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div * {
+.DialogBody .DialogButton > svg ~ div,
+.DialogBody .DialogButton > svg ~ div *,
+.DialogBody .DialogButton > div:has(~ svg),
+.DialogBody .DialogButton > div:has(> svg) ~ div,
+.DialogBody .DialogButton > div:has(> svg) ~ div * {
     display: inline;
     width: auto;
     margin: 0;
@@ -146,8 +149,8 @@
     line-height: 22px;
 }
 
-.DialogBody .DialogButton:has(> svg):has(> div) > div + div,
-.DialogBody .DialogButton:has(> div > svg):has(> div + div) > div + div + div {
+.DialogBody .DialogButton > svg ~ div + div,
+.DialogBody .DialogButton > div:has(> svg) ~ div + div {
     overflow: hidden;
     color: var(--s18-label);
     text-overflow: ellipsis;
@@ -443,8 +446,8 @@
     line-height: 15px;
 }
 
-:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton:has(> svg):has(> div) > div:first-of-type,
-:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton:has(> div > svg):has(> div + div) > div * {
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton > svg ~ div:first-of-type,
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogButton > div:has(> svg) ~ div * {
     font-size: 11px !important;
 }
 
