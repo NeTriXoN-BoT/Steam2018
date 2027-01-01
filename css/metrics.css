@@ -989,13 +989,13 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 
 /* ==== One background behind list and page, the game's picture in it ==== */
 
-:has(> .uht8-6ZJUF0-) {
+.vkanknXlxnc- {
     position: relative;
     isolation: isolate;
 }
 
-:has(> .uht8-6ZJUF0-)::before,
-:has(> .uht8-6ZJUF0-)::after {
+.vkanknXlxnc-::before,
+.vkanknXlxnc-::after {
     content: "";
     position: absolute;
     z-index: -1;
@@ -1003,7 +1003,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     pointer-events: none;
 }
 
-:has(> .uht8-6ZJUF0-)::before {
+.vkanknXlxnc-::before {
     z-index: -2;
     background: linear-gradient(var(--s18-dialog), var(--s18-almost-black));
 }
@@ -1013,7 +1013,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     position: relative;
 }
 
-:has(> .uht8-6ZJUF0-)::after {
+.vkanknXlxnc-::after {
     display: none;
 }
 

@@ -2,7 +2,7 @@
    670 for the text and 238 at the right. Steam uses the same parts in all three places.
    "#s18" is nowhere on the page: it only makes these rules count more than Steam's own, which come later. */
 
-:is(.FCDwJOWV1GM-, #s18) {
+:where(.FCDwJOWV1GM-):not(#s18) {
     background: #1b2838;
 
     /* the picture at the top stays, without the blurred copy behind it */
@@ -122,7 +122,7 @@
 
 /* several posts below one another: in the community and when a news item is opened in the library */
 
-:is(body.events_listing, #s18) {
+:where(body.events_listing):not(#s18) {
     background: #1b2838;
 
     ._63S-hd0G758- {
@@ -134,7 +134,7 @@
     }
 }
 
-:is(.zMH1K8bigkM-, #s18) {
+:where(.zMH1K8bigkM-):not(#s18) {
     max-width: 670px;
     background: rgba(0, 0, 0, .2);
     border: 0;

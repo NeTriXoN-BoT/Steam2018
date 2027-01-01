@@ -641,11 +641,11 @@
 /* ---- News: 670 for the posts, 238 at the right ("newsmaincol", "newsrightcol" and "newsPostBlock" in news.css) ---- */
 
 /* "#s18" is nowhere on the page: it only makes these rules count more than Steam's own, which come later */
-:is(body.events_hub, #s18) {
+:where(body.events_hub):not(#s18) {
     background: #1b2838;
 }
 
-:is(.QiZCPwhEAvE-, #s18) {
+:where(.QiZCPwhEAvE-):not(#s18) {
     grid-template: ". news . controls ." / 1fr minmax(100px, 670px) 32px 238px 1fr !important;
     background: none !important;
 
@@ -859,7 +859,7 @@
 
 /* ---- Sales, categories and special offers: 940 wide, headings and tabs of the start page ("home.css") ---- */
 
-:is(.SaleOuterContainer, #s18) {
+:where(.SaleOuterContainer):not(#s18) {
     .SaleSectionCtn > div {
         box-sizing: border-box;
         width: 100%;
@@ -920,7 +920,7 @@
 
 /* ---- Points shop: it came after 2018 and gets the parts of a shop page of that time ---- */
 
-:is(body.rewards, #s18) {
+:where(body.rewards):not(#s18) {
     background-color: #1b2838;
 }
 
@@ -1117,42 +1117,42 @@
 }
 
 /* what stands at the left gives way, the price never does */
-:is(.CapsuleBottomBar, #s18) > :first-child:not(:last-child) {
+:where(.CapsuleBottomBar):not(#s18) > :first-child:not(:last-child) {
     flex-shrink: 1;
     min-width: 0;
     overflow: hidden;
 }
 
-:is(.CapsuleBottomBar, #s18) > :last-child {
+:where(.CapsuleBottomBar):not(#s18) > :last-child {
     flex: none;
 }
 
 @container (max-width: 160px) {
-    :is(.CapsuleBottomBar, #s18) .StoreSaleDiscountBox {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSaleDiscountBox {
         padding-inline: 4px;
         font-size: 14px;
     }
 
-    :is(.CapsuleBottomBar, #s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) {
         padding-inline: 4px;
     }
 
-    :is(.CapsuleBottomBar, #s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) > div {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) > div {
         font-size: 11px;
     }
 }
 
 @container (max-width: 105px) {
-    :is(.CapsuleBottomBar, #s18) .StoreSaleDiscountBox {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSaleDiscountBox {
         padding-inline: 2px;
         font-size: 12px;
     }
 
-    :is(.CapsuleBottomBar, #s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) {
         padding-inline: 2px;
     }
 
-    :is(.CapsuleBottomBar, #s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) > div {
+    :where(.CapsuleBottomBar):not(#s18) .StoreSalePriceWidgetContainer > div:not(.StoreSaleDiscountBox) > div {
         margin-inline: 0;
         padding-inline: 0;
         font-size: 10px;
@@ -1161,7 +1161,7 @@
 
 /* ---- Windows that open over a shop page, such as "added to your cart" ("newmodal" in shared_global.css) ---- */
 
-:is(dialog.YAxuZ29pC9k-, #s18) {
+:where(dialog.YAxuZ29pC9k-):not(#s18) {
     border: 0;
 
     .u0AMI7eXw6w- {
@@ -1217,7 +1217,7 @@
 /* ---- Page of a game: what was added to it since 2018, in the parts of 2018 ---- */
 
 /* news of the game: flat, without the blurred copy of the picture */
-:is(.OtherEvents_EventCtn, #s18) {
+:where(.OtherEvents_EventCtn):not(#s18) {
     background: rgba(0, 0, 0, .2);
     border-radius: 0;
     box-shadow: none;
@@ -1250,7 +1250,7 @@
     }
 }
 
-:is(.OtherEvents_EventCtn, #s18):hover {
+:where(.OtherEvents_EventCtn):not(#s18):hover {
     filter: none;
 
     .FNsnxK3tYRI- {
@@ -1259,19 +1259,21 @@
 }
 
 /* "more like this" and its like */
-:is(._4fKmv-vjN18-, #s18) {
+:where(._4fKmv-vjN18-):not(#s18) {
     background: rgba(0, 0, 0, .2);
     border-radius: 0;
 }
 
-:is(.ghYXSqVPJ-U-, #s18),
-:is(.ghYXSqVPJ-U-, #s18) img {
+:where(.ghYXSqVPJ-U-):not(#s18),
+:where(.ghYXSqVPJ-U-):not(#s18) img {
     border-radius: 0;
 }
 
 /* buttons: "btnv6_blue_hoverfade", large and small */
-:is(a, button, #s18).XSeLQJSkxyo-,
-:is(.S0TPsOpik3c-, .d-5nAi7tljQ-, #s18) {
+:where(a):not(#s18).XSeLQJSkxyo-,
+:where(button):not(#s18).XSeLQJSkxyo-,
+:where(.S0TPsOpik3c-):not(#s18),
+:where(.d-5nAi7tljQ-):not(#s18) {
     color: #67c1f5;
     font-weight: normal;
     letter-spacing: normal;
@@ -1282,32 +1284,35 @@
     box-shadow: none;
 }
 
-:is(a, button, #s18).XSeLQJSkxyo- {
+:where(a):not(#s18).XSeLQJSkxyo-,
+:where(button):not(#s18).XSeLQJSkxyo- {
     height: 30px;
     min-height: 0;
     font-size: 15px;
     line-height: 30px;
 }
 
-:is(a, button, #s18).XSeLQJSkxyo-:hover,
-:is(.S0TPsOpik3c-, .d-5nAi7tljQ-, #s18):hover {
+:where(a):not(#s18).XSeLQJSkxyo-:hover,
+:where(button):not(#s18).XSeLQJSkxyo-:hover,
+:where(.S0TPsOpik3c-):not(#s18):hover,
+:where(.d-5nAi7tljQ-):not(#s18):hover {
     color: #fff;
     background: linear-gradient(-60deg, #417a9b 5%, #67c1f5 95%);
 }
 
 /* "Sign in" on sale and category pages: dark blue on light blue is hard to read */
-:is(.QSC5IqjmQXQ-, #s18) {
+:where(.QSC5IqjmQXQ-):not(#s18) {
     color: #67c1f5;
     background: rgba(103, 193, 245, .2);
 }
 
-:is(.QSC5IqjmQXQ-, #s18):hover {
+:where(.QSC5IqjmQXQ-):not(#s18):hover {
     color: #fff;
     background: linear-gradient(-60deg, #417a9b 5%, #67c1f5 95%);
 }
 
 /* tags next to the big picture: one line, and a tag that does not fit is left out instead of cut */
-:is(.KK3DL3vbFZU-, #s18) {
+:where(.KK3DL3vbFZU-):not(#s18) {
     flex-wrap: wrap;
     align-content: flex-start;
     height: 21px;

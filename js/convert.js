@@ -76,6 +76,9 @@
         return scale[scale.length - 1][1];
     }
 
+    // "font: var(--x); font-weight: 500" comes back from the browser as "font-style: ; font-weight: 500": written back as a whole it would be lost
+    const HOLLOW = /:\s*(?:;|$)/;
+
     function parse(text) {
         if (text[0] === "#") {
             let h = text.slice(1);
@@ -187,7 +190,12 @@
             if (next !== value) changed++;
             return `${name}: ${next}`;
         }).join("; ");
-        if (changed) rule.style.cssText = after;
+        if (!changed) return 0;
+        if (!HOLLOW.test(before)) rule.style.cssText = after;
+        else for (const [name, value] of declarations(before)) {
+            const next = value && (round && /radius/.test(name) ? "50%" : convertValue(name, value, hot));
+            if (next && next !== value) rule.style.setProperty(name, next.replace(/\s*!important$/, ""), /!important$/.test(next) ? "important" : "");
+        }
         return changed;
     }
 
@@ -203,23 +211,118 @@
     }
 
     const done = new WeakSet();
-    const stats = { sheets: 0, values: 0, ms: 0 };
+    const stats = { sheets: 0, ready: 0, values: 0, ms: 0 };
 
     // only Steam's own files, never this or another theme's
     const isSteams = sheet => /\/css\/(chunk~[0-9a-f]+|\d+)\.css/.test(sheet.href || "");
 
+    // Every window and every menu gets the same files of Steam. The first one converts them rule by rule; the result is kept as text in the
+    // page that opens all the others, and the next windows put it in at once (about a tenth of the time).
+    const home = (() => {
+        let w = window;
+        try { for (let i = 0; i < 5 && w.opener && w.opener.document; i++) w = w.opener; } catch { /* not ours */ }
+        return w;
+    })();
+    const ready = home.__s18Ready ??= new home.Map();
+    const keyOf = sheet => (big ? "big " : "") + sheet.href;
+    const putIn = new WeakMap();
+
+    function takeReady(sheet) {
+        const kept = ready.get(keyOf(sheet)), link = sheet.ownerNode;
+        if (!kept?.text || !link?.isConnected) return false;
+        const style = document.createElement("style");
+        if (link.media) style.media = link.media;
+        style.textContent = kept.text;
+        link.after(style);
+        if (style.sheet?.cssRules.length !== kept.rules) { style.remove(); return false; }
+        // only switched off: Steam waits for this file and looks into it
+        sheet.disabled = true;
+        putIn.set(link, style);
+        return true;
+    }
+
+    // The rules of a style file as they were written, in the order of its cssRules
+    function written(css) {
+        const list = [];
+        let depth = 0, quote = "", from = 0;
+        for (let i = 0; i < css.length; i++) {
+            const ch = css[i];
+            if (quote) { if (ch === "\\") i++; else if (ch === quote) quote = ""; }
+            else if (ch === '"' || ch === "'") quote = ch;
+            else if (ch === "/" && css[i + 1] === "*") { i = css.indexOf("*/", i) + 1; if (!i) break; }
+            else if (ch === "{") depth++;
+            else if ((ch === "}" && !--depth) || (ch === ";" && !depth)) { list.push(css.slice(from, i + 1).trim()); from = i + 1; }
+        }
+        return list;
+    }
+
+    // At its start Steam makes a dozen hidden windows for its menus within a few seconds, so the text is made right after the first window,
+    // in small steps that let everything else through (timers of a hidden window would wait for a second each).
+    // It is kept only if it reads back exactly as it was written
+    const pause = () => new Promise(go => {
+        const { port1, port2 } = new MessageChannel();
+        port1.onmessage = () => { port1.close(); go(); };
+        port2.postMessage(0);
+    });
+    const waiting = [];
+    let preparing = false;
+    async function prepare() {
+        if (preparing) return;
+        preparing = true;
+        while (waiting.length) {
+            const sheet = waiting.shift(), key = keyOf(sheet), rules = [];
+            // somebody else has made it, or is about to
+            const there = ready.get(key);
+            if (there && (there.text || !there.by.closed)) continue;
+            ready.set(key, { by: window });
+            try {
+                const whole = text => text.replace(/url\("(?!#|\/\/|[a-z][a-z\d+.-]*:)([^"]+)"\)/gi, (all, path) => `url("${new URL(path, sheet.href)}")`);
+                const all = [...sheet.cssRules];
+                for (let i = 0; i < all.length; i += 1000) {
+                    await pause();
+                    for (const rule of all.slice(i, i + 1000)) rules.push(whole(rule.cssText));
+                }
+                await pause();
+                const copy = new CSSStyleSheet(), one = new CSSStyleSheet();
+                copy.replaceSync(rules.join("\n"));
+                let same = copy.cssRules.length === rules.length && rules.length > 0, source;
+                for (let i = 0; same && i < rules.length; i += 1000) {
+                    await pause();
+                    for (let k = i; same && k < Math.min(i + 1000, rules.length); k++) {
+                        if (copy.cssRules[k].cssText === rules[k]) continue;
+                        // some rules cannot be read back from the browser: these few are taken from the file itself
+                        source ??= written(await (await fetch(sheet.href)).text());
+                        // rules with an unknown selector are in the file but not in the browser's list, so it may stand a little further on
+                        const plain = name => name.replace(/[\s"']/g, "").replace(/::/g, ":"), name = plain(copy.cssRules[k].selectorText || "");
+                        const body = source.slice(k, k + 1 + source.length - rules.length).map(rule => /^([^{]*)\{([^{}]*)\}$/.exec(rule)).find(parts => parts && plain(parts[1]) === name);
+                        if (!body) { same = false; break; }
+                        const hot = HOT.test(body[1]), wanted = rules[k];
+                        rules[k] = `${body[1]}{${declarations(body[2]).map(([name, value]) => `${name}: ${convertValue(name, value, hot)}`).join("; ")}}`.replace(/url\(\s*(?!["']?(?:#|\/\/|[a-z][a-z\d+.-]*:))["']?([^"')]+)["']?\s*\)/gi, (all, path) => `url("${new URL(path, sheet.href)}")`);
+                        one.replaceSync(rules[k]);
+                        same = one.cssRules.length === 1 && one.cssRules[0].cssText === wanted;
+                    }
+                }
+                if (same) ready.set(key, { text: rules.join("\n"), rules: rules.length });
+            } catch { /* this file goes on being converted rule by rule */ }
+        }
+        preparing = false;
+    }
+
     function run() {
         if (chat) return;
         const start = performance.now();
-        for (const sheet of document.styleSheets) {
+        for (const sheet of [...document.styleSheets]) {
             if (done.has(sheet) || !isSteams(sheet)) continue;
             let rules;
             try { rules = sheet.cssRules; } catch { continue; }
             done.add(sheet);
             stats.sheets++;
+            if (takeReady(sheet)) { stats.ready++; continue; }
             stats.values += walk(rules);
+            waiting.push(sheet);
         }
         stats.ms += performance.now() - start;
+        prepare();
     }
 
     // the style files for the client's windows are not for Big Picture and not for the chat
@@ -272,6 +375,7 @@
                 if (node.sheet) run();
                 else node.addEventListener("load", run, { once: true });
             }
+            for (const node of change.removedNodes) putIn.get(node)?.remove();
         }
     }).observe(document.documentElement, { childList: true, subtree: true });
     window.addEventListener("load", run, { once: true });
