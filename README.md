@@ -56,5 +56,3 @@ Sizes, colours and wording follow the Steam client of June 2018 as closely as po
 - `css/friends-2018.css`, `css/store.css`, `css/community.css` and `css/narrow.css` carry values from the style files that Steam used in 2018, where today's differ from them.
 - The old wording in `js/layout.js` and `js/overlay.js` comes from Steam's own language files.
 - Pictures belonging to Valve are not included. The few that are needed are loaded from Steam's own servers.
-
-This is a fan project. It is not made, checked or supported by Valve. Steam and the Steam logo are trademarks of Valve Corporation.
