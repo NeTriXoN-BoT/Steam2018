@@ -7,7 +7,7 @@
 
     // the menu bar counts how many entries fit; it has to count again when the narrow layout and the fonts are there
     const count = () => window.dispatchEvent(new Event("resize"));
-    for (const wait of [0, 300, 1500]) setTimeout(count, wait);
+    for (const wait of [0, 300, 1500, 5000, 12000]) setTimeout(count, wait);   // the last two for slow connections
     window.addEventListener("load", () => setTimeout(count, 100), { once: true });
     document.fonts?.ready.then(count);
 

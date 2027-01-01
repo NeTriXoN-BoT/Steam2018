@@ -53,7 +53,7 @@
     height: 22px;
     margin: 0;
     padding: 0 8px;
-    background: linear-gradient(90deg, var(--s18-border-disabled), transparent);
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-border-disabled), transparent);
 }
 
 /* without a size of its own the line is measured with Steam's larger letters and the text sinks */
@@ -138,7 +138,8 @@
     grid-area: 1 / 1 / 2 / 2;
     z-index: 4;
     width: auto;
-    padding: 10px 0 0 10px;
+    padding-block: 10px 0;
+    padding-inline: 10px 0;
     overflow: visible;
 }
 
@@ -202,7 +203,8 @@
     grid-area: 1 / 1 / 2 / -1;
     z-index: 3;
     height: 104px;
-    margin: 10px 112px 0 192px;
+    margin-block: 10px 0;
+    margin-inline: 192px 112px;
 }
 
 .Qz0frAUxmsA-::before,
@@ -227,7 +229,7 @@
 
 .a6xH5atXYKg- {
     mix-blend-mode: normal;
-    -webkit-mask-image: linear-gradient(90deg, transparent 50px, #000 100px) !important;
+    -webkit-mask-image: linear-gradient(90deg, transparent 50px, #000 100px) !important;   /* the graph runs the same way in every language */
 }
 
 .a6xH5atXYKg- ._4Z4W0MDE81Q- {
@@ -325,11 +327,12 @@
 .JrWOCrOivs0- :is(._796lEMgdwyo-, .DDHgFeLf04o-) {
     position: relative;
     grid-column: 1;
-    left: auto;
+    inset-inline-start: auto;
     z-index: 2;
     width: 184px !important;
     height: 69px;
-    margin: 20px 0 0 12px;
+    margin-block: 20px 0;
+    margin-inline: 12px 0;
     overflow: hidden;
 }
 
@@ -380,7 +383,7 @@
 }
 
 .DDHgFeLf04o- .SXMWF2dyTqg- {
-    left: 22px;
+    inset-inline-start: 22px;
     width: 140px;
     height: 53px;
     margin: 0;
@@ -431,7 +434,8 @@
     width: auto;
     height: 24px;
     min-height: 0;
-    padding: 0 8px 0 6px !important;
+    padding-block: 0 !important;
+    padding-inline: 6px 8px !important;
     color: var(--s18-text);
     font: 400 13px/24px var(--s18-font) !important;
     background: none !important;
@@ -469,7 +473,8 @@
     justify-self: end;
     width: 26px;
     height: 22px;
-    margin: 50px 52px 0 0 !important;
+    margin-block: 50px 0 !important;
+    margin-inline: 0 52px !important;
 }
 
 .JrWOCrOivs0-:not(.siWAbdBaY88-) .et-fFy37f00-.Sxh-NqzOD80- {
@@ -629,7 +634,8 @@
     z-index: 3;
     justify-self: end;
     max-width: calc(100% - 16px);
-    margin: 80px 16px 0 0 !important;
+    margin-block: 80px 0 !important;
+    margin-inline: 0 16px !important;
     color: var(--s18-text);
     font: 400 11px/15px var(--s18-font) !important;
     letter-spacing: 0;
@@ -648,7 +654,8 @@
     position: static;
     grid-column: 4;
     justify-self: end;
-    margin: 18px 16px 0 0;
+    margin-block: 18px 0;
+    margin-inline: 0 16px;
 }
 
 .yxoJju6lIIQ- ._8CLLToMmnTM- .yM4aVpfp-Ig- {

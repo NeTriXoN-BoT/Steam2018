@@ -1294,3 +1294,22 @@
     color: #fff;
     background: linear-gradient(-60deg, #417a9b 5%, #67c1f5 95%);
 }
+
+/* "Sign in" on sale and category pages: dark blue on light blue is hard to read */
+:is(.QSC5IqjmQXQ-, #s18) {
+    color: #67c1f5;
+    background: rgba(103, 193, 245, .2);
+}
+
+:is(.QSC5IqjmQXQ-, #s18):hover {
+    color: #fff;
+    background: linear-gradient(-60deg, #417a9b 5%, #67c1f5 95%);
+}
+
+/* tags next to the big picture: one line, and a tag that does not fit is left out instead of cut */
+:is(.KK3DL3vbFZU-, #s18) {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    height: 21px;
+    margin-inline-end: 0;
+}

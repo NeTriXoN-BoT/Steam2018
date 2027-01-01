@@ -36,7 +36,8 @@
 .AvYYV-KXj-0- {
     height: 38px;
     min-height: 38px;
-    padding: 0 0 0 11px;
+    padding-block: 0;
+    padding-inline: 11px 0;
 }
 
 ._9i6wly5eFP8- {

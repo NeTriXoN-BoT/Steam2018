@@ -1564,14 +1564,14 @@ html body.widestore .rightcol .review_developer_response_container .rightcol {
 
 @media screen and (max-width: 910px) {
 html body.widestore .carousel_container .arrow.left {
-    background: linear-gradient( to right, rgba( 0, 0, 0, 0.3) 5%,rgba( 0, 0, 0, 0) 95%);
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 0, 0, 0, 0.3) 5%,rgba( 0, 0, 0, 0) 95%);
     inset-inline-start: -46px;
 }
 }
 
 @media screen and (max-width: 910px) {
 html body.widestore .carousel_container .arrow.right {
-    background: linear-gradient( to right, rgba( 0, 0, 0, 0) 5%,rgba( 0, 0, 0, 0.3) 95%);
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 0, 0, 0, 0) 5%,rgba( 0, 0, 0, 0.3) 95%);
 }
 }
 

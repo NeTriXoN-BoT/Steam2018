@@ -69,7 +69,7 @@
     padding: 0 8px;
     color: var(--s18-text);
     font-size: 12px;
-    background: linear-gradient(90deg, var(--s18-border-disabled), transparent);
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-border-disabled), transparent);
     border: 0;
 }
 

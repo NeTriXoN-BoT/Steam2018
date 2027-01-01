@@ -4,21 +4,21 @@
 /* ---- globalv2 ---- */
 
 body {
-    text-align: left;
+    text-align: start;
 }
 
 .perf_timing_data {
-    text-align: left;
+    text-align: start;
 }
 
 .commentthread_subscribe_checkbox {
-    border-left-color: #070a0f;
+    border-inline-start-color: #070a0f;
     border-top-right-radius: 1px;
     border-bottom-left-radius: 1px;
 }
 
 .commentthread_entry_submitlink {
-    text-align: right;
+    text-align: end;
 }
 
 .commentthread_comment_timestamp {
@@ -26,21 +26,21 @@ body {
 }
 
 .commentthread_edit_buttons {
-    text-align: right;
+    text-align: end;
 }
 
 .modal_box {
-    text-align: left;
+    text-align: start;
 }
 
 .gray_square_button .button_label {
-    text-align: left;
+    text-align: start;
 }
 
 #SharePopup {
     background-color: #323232;
     border: 1px solid #4a4943;
-    text-align: left;
+    text-align: start;
 }
 
 .shareItemLink .btn_medium > span {
@@ -56,7 +56,7 @@ body {
 /* ---- Community/friendsv2 ---- */
 
 .profile_friends.manage_link {
-    text-align: right;
+    text-align: end;
 }
 
 .invite_section_ctn .header_row {
@@ -96,7 +96,7 @@ body {
 }
 
 .friend_block_link_overlay {
-    border-right-style: solid;
+    border-inline-end-style: solid;
 }
 
 .group_block_medium img {
@@ -113,7 +113,7 @@ body {
 .popup_menu .popup_menu_item {
     color: #b8b6b4;
     font-size: 13px;
-    text-align: left;
+    text-align: start;
 }
 
 .popup_menu .popup_menu_item:hover {
@@ -126,7 +126,7 @@ body {
 
 .newmodal_header {
     line-height: 44px;
-    text-align: left;
+    text-align: start;
     font-size: 16px;
     border-top-left-radius: 3px;
     border-top-right-radius: 3px;
@@ -151,7 +151,7 @@ body {
 }
 
 .newmodal_buttons {
-    text-align: right;
+    text-align: end;
 }
 
 .gray_bevel input {
@@ -173,7 +173,7 @@ div#global_header .content {
 }
 
 div.admin_actions {
-    text-align: right;
+    text-align: end;
 }
 
 div#global_header .menuitem {
@@ -182,7 +182,7 @@ div#global_header .menuitem {
 }
 
 #header_wallet_ctn {
-    text-align: right;
+    text-align: end;
 }
 
 .global_header_toggle_button {
@@ -225,7 +225,7 @@ div#global_header .submenuitem.moderator:hover {
 
 .supernav_content {
     box-shadow: 3px 3px 5px -3px #000;
-    text-align: left;
+    text-align: start;
 }
 
 .pagebtn {
@@ -273,7 +273,7 @@ a.pagebtn.disabled:hover {
 .dynamiclink_content {
     color: #c6d4df;
     font-size: 11px;
-    text-align: left;
+    text-align: start;
 }
 
 .dynamiclink_name {
@@ -287,7 +287,7 @@ a.pagebtn.disabled:hover {
 }
 
 .jsTooltip {
-    text-align: left;
+    text-align: start;
 }
 
 .bb_wysiwyg blockquote {
@@ -323,31 +323,31 @@ span.bb_link_host {
 /* ---- apphub ---- */
 
 .apphub_NormallyHiddenBanner {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_HeaderTop {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_HeaderStandardTop {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_HeaderBottomText {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_Content {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_Discussion_Content {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_Card {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- apphub ---- */
@@ -359,7 +359,7 @@ body {
 /* ---- Community/apphub_guides ---- */
 
 .apphub_ContentGuides {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_Guides .subtitle {
@@ -367,7 +367,7 @@ body {
 }
 
 #ig_bottom {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/apphub_home ---- */
@@ -377,19 +377,19 @@ body {
 }
 
 div.filterselect {
-    text-align: left;
+    text-align: start;
 }
 
 div.filterselect_options {
-    text-align: left;
+    text-align: start;
 }
 
 div.statsselect {
-    text-align: left;
+    text-align: start;
 }
 
 div.statsselect_options {
-    text-align: left;
+    text-align: start;
 }
 
 .appHubSearchTextInput {
@@ -399,25 +399,25 @@ div.statsselect_options {
 }
 
 .apphub_StoreInfoHeader {
-    text-align: left;
+    text-align: start;
 }
 
 .apphub_StoreAppText {
-    text-align: left;
+    text-align: start;
 }
 
 .reported_item {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/apphub_workshop ---- */
 
 .workshop_home_content {
-    text-align: left;
+    text-align: start;
 }
 
 .left_column {
-    text-align: left;
+    text-align: start;
 }
 
 .home_tab {
@@ -433,11 +433,11 @@ div.statsselect_options {
 /* ---- Community/badges ---- */
 
 .badge_title_stats {
-    text-align: right;
+    text-align: end;
 }
 
 .badge_details_set_favorite {
-    text-align: right;
+    text-align: end;
 }
 
 .profile_xp_block {
@@ -447,15 +447,15 @@ div.statsselect_options {
 /* ---- Community/communityhome ---- */
 
 .community_home_header {
-    text-align: left;
+    text-align: start;
 }
 
 .community_home_title {
-    text-align: left;
+    text-align: start;
 }
 
 .community_home_subtitle {
-    text-align: left;
+    text-align: start;
 }
 
 .community_home_app_shortcuts {
@@ -483,17 +483,17 @@ input.community_home_search_players_input {
 }
 
 .community_home_sort_options {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/discussions ---- */
 
 .discussions_forumlist_topiccount {
-    text-align: right;
+    text-align: end;
 }
 
 .discussions_forumlist_lastpost {
-    text-align: right;
+    text-align: end;
 }
 
 .discussions_forumlist_icon {
@@ -501,19 +501,19 @@ input.community_home_search_players_input {
 }
 
 .discussions_game_header .discussions_game_discussioncount {
-    text-align: right;
+    text-align: end;
 }
 
 .discussions_game_footer {
-    text-align: right;
+    text-align: end;
 }
 
 div.quicklistselect {
-    text-align: left;
+    text-align: start;
 }
 
 div.quicklistselect_options {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/forums ---- */
@@ -523,11 +523,11 @@ div.quicklistselect_options {
 }
 
 .forum_newtopic_textcontrols {
-    text-align: right;
+    text-align: end;
 }
 
 .forum_newtopic_action {
-    text-align: right;
+    text-align: end;
 }
 
 .forum_paging {
@@ -548,15 +548,15 @@ div.quicklistselect_options {
 }
 
 .discussions_searchSort {
-    text-align: right;
+    text-align: end;
 }
 
 .forum_banuser_label {
-    text-align: right;
+    text-align: end;
 }
 
 .forum_topic_tooltip {
-    text-align: left;
+    text-align: start;
 }
 
 .grouped_searchresults_forumname {
@@ -565,15 +565,15 @@ div.quicklistselect_options {
 }
 
 .forum_topic_tradeoffer_button_ctn {
-    text-align: right;
+    text-align: end;
 }
 
 .subforum_select_area {
-    text-align: right;
+    text-align: end;
 }
 
 .subforum_radio_ctn {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/groupv2 ---- */
@@ -583,7 +583,7 @@ div.quicklistselect_options {
 }
 
 .grouppage_header_name {
-    text-align: left;
+    text-align: start;
 }
 
 .grouppage_join_area {
@@ -591,7 +591,7 @@ div.quicklistselect_options {
 }
 
 .grouppage_friendsingroup_title {
-    text-align: right;
+    text-align: end;
 }
 
 .group_tab {
@@ -613,23 +613,23 @@ div.quicklistselect_options {
 }
 
 .announcementsPaging .announcementsPagingRight {
-    text-align: right;
+    text-align: end;
 }
 
 fieldset.editRow_text label {
-    text-align: right;
+    text-align: end;
 }
 
 fieldset.editRow_textID label {
-    text-align: right;
+    text-align: end;
 }
 
 fieldset.editRow_textarea label {
-    text-align: right;
+    text-align: end;
 }
 
 fieldset.editRow_select label {
-    text-align: right;
+    text-align: end;
 }
 
 .member_block .rank_icon {
@@ -638,7 +638,7 @@ fieldset.editRow_select label {
 }
 
 .announcement_TagWorkshop {
-    text-align: left;
+    text-align: start;
 }
 
 .curation_warning_box {
@@ -652,27 +652,27 @@ fieldset.editRow_select label {
 /* ---- Community/header ---- */
 
 #headerBar {
-    text-align: left;
+    text-align: start;
 }
 
 div#userControls {
-    text-align: left;
+    text-align: start;
 }
 
 #CommunityNavigation {
-    text-align: left;
+    text-align: start;
 }
 
 #reportAbuseModal {
-    text-align: left;
+    text-align: start;
 }
 
 .reportAbuseButtons {
-    text-align: right;
+    text-align: end;
 }
 
 .community_content_update_text {
-    text-align: left;
+    text-align: start;
 }
 
 /* ---- Community/profilev2 ---- */
@@ -772,7 +772,7 @@ div.profile_page.private_profile {
 }
 
 .recent_game .game_info .game_info_details {
-    text-align: right;
+    text-align: end;
 }
 
 .recent_game .game_info_stats {
@@ -901,55 +901,55 @@ a:hover {
 }
 
 #BG_top {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_top_workshop {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_top_workshop_small {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_top_workshop_medium {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_bottom {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_bottom.paymentinfo_background {
-    text-align: left;
+    text-align: start;
 }
 
 #mainContents {
-    text-align: left;
+    text-align: start;
 }
 
 .hasLinkedItems {
-    text-align: left;
+    text-align: start;
 }
 
 .bannedNotification {
-    text-align: left;
+    text-align: start;
 }
 
 .incompatibleNotification {
-    text-align: left;
+    text-align: start;
 }
 
 .needsAcceptanceNotification {
-    text-align: left;
+    text-align: start;
 }
 
 .needsFinalizeNotification {
-    text-align: left;
+    text-align: start;
 }
 
 .payment_info {
-    text-align: left;
+    text-align: start;
 }
 
 div.sortselect {
@@ -963,19 +963,19 @@ div.sortselect #sortselect_activesort {
 }
 
 .formRowFields {
-    text-align: left;
+    text-align: start;
 }
 
 .savedPaymentInfo {
-    text-align: left;
+    text-align: start;
 }
 
 .paymentformfaqdesc {
-    text-align: left;
+    text-align: start;
 }
 
 .ratingSection {
-    text-align: right;
+    text-align: end;
 }
 
 .workshopBrowseSortingControls a.dropdown.hover {
@@ -1003,7 +1003,7 @@ a.commentsTab {
 }
 
 input.inputSplits {
-    text-align: right;
+    text-align: end;
 }
 
 .searchedForTerm {
@@ -1011,7 +1011,7 @@ input.inputSplits {
 }
 
 .modal_box_preview_image {
-    text-align: left;
+    text-align: start;
 }
 
 .modal_frame {
@@ -1019,15 +1019,15 @@ input.inputSplits {
 }
 
 .breadcrumbs {
-    text-align: left;
+    text-align: start;
 }
 
 #BG_top_new_collection {
-    text-align: left;
+    text-align: start;
 }
 
 #greenlight_retired_modal {
-    text-align: left;
+    text-align: start;
 }
 
 #greenlight_retired_modal .greenlight_home_vote_box {

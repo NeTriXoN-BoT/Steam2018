@@ -114,7 +114,8 @@
 
 .ZhRwp4aSW-8- .u95III-ojfU-.Kv7QdVcb2UI- {
     gap: 10px;
-    padding: 0 24px 16px 6px;
+    padding-block: 0 16px;
+    padding-inline: 6px 24px;
     color: var(--s18-label);
     font-size: 11px;
 }
@@ -266,9 +267,10 @@
 .ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA-::before {
     content: "";
     position: absolute;
-    inset: 0 0 auto 20px;
+    inset-block: 0 auto;
+    inset-inline: 20px 0;
     height: 1px;
-    background: linear-gradient(90deg, var(--s18-divider), var(--s18-sheet));
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-divider), var(--s18-sheet));
 }
 
 .ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M- {
@@ -500,7 +502,7 @@
     position: absolute;
     inset: 0 0 auto;
     height: 1px;
-    background: linear-gradient(90deg, var(--s18-divider), transparent);
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-divider), transparent);
 }
 
 /* nothing above the first group */
@@ -898,7 +900,8 @@
 /* lists to choose from: the arrow in its own box */
 :is(.DialogBody, .MillenniumDesktopSidebar) :is(.DialogDropDown, .bwL5luxY6HM- > .rC6xro2ZWbk-) {
     position: relative;
-    padding: 5px 28px 5px 6px !important;
+    padding-block: 5px !important;
+    padding-inline: 6px 28px !important;
     background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
     border: 0;
 }
@@ -909,7 +912,8 @@
 
 :is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown_Arrow {
     position: absolute;
-    inset: 2px 0 4px auto;
+    inset-block: 2px 4px;
+    inset-inline: auto 0;
     width: 21px;
     height: auto;
     margin: 0;
@@ -1072,7 +1076,8 @@
     min-width: 70px;
     height: 28px;
     min-height: 0;
-    padding: 0 9px 4px 6px;
+    padding-block: 0 4px;
+    padding-inline: 6px 9px;
     color: var(--s18-label);
     font: 400 10px/24px var(--s18-font);
     text-transform: uppercase;
@@ -1105,7 +1110,8 @@
     max-width: none;
     height: 100%;
     margin: 0;
-    padding: 18px 0 0 20px !important;
+    padding-block: 18px 0 !important;
+    padding-inline: 20px 0 !important;
     background: none !important;
 }
 
@@ -1137,7 +1143,8 @@
 }
 
 .DialogContent._DialogLayout:not(.rLxoT9L8pa8-, .DialogContentFullSize, .NoContentPadding, ._63n14KE-T3w-) .DialogHeader:first-child {
-    margin: 0 80px 14px 0;
+    margin-block: 0 14px;
+    margin-inline: 0 80px;
     color: var(--s18-text-hover);
     font: 400 11px/14px var(--s18-font);
     letter-spacing: 0;
@@ -1236,7 +1243,8 @@
     flex-direction: column;
     gap: 0;
     order: 1;
-    margin: 12px 0 0 6px;
+    margin-block: 12px 0;
+    margin-inline: 6px 0;
 }
 
 .JZOtoRuE4jA- .xWSyVArf6eI- > * {
@@ -1698,13 +1706,17 @@
     color: var(--s18-url, var(--s18-text2)) !important;
     font: 400 12px/22px var(--s18-font) !important;
     background: linear-gradient(var(--s18-line), var(--s18-line)) left / 1px 100% no-repeat,
-        linear-gradient(90deg, var(--s18-line), transparent) top / 100% 1px no-repeat,
-        linear-gradient(90deg, var(--s18-line), transparent) bottom / 100% 1px no-repeat !important;
+        linear-gradient(var(--s18-end, 90deg), var(--s18-line), transparent) top / 100% 1px no-repeat,
+        linear-gradient(var(--s18-end, 90deg), var(--s18-line), transparent) bottom / 100% 1px no-repeat !important;
     border: 0 !important;
     border-radius: 0;
     box-shadow: none;
     outline: 0;
     --s18-line: var(--s18-border);
+}
+
+html[dir="rtl"] .a924d-UhvAk- ._2Yu5V-q6G-I- ._950jsipmLZs- .DialogInput_Wrapper > input.DialogInput {
+    background-position: right, top, bottom !important;
 }
 
 .a924d-UhvAk- ._2Yu5V-q6G-I- ._950jsipmLZs- .DialogInput_Wrapper > input.DialogInput:is(:hover, :focus) {
@@ -1947,7 +1959,7 @@
     top: 32px;
     inset-inline: 10px;
     height: 1px;
-    background: linear-gradient(90deg, var(--s18-border-disabled), var(--s18-sheet));
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-border-disabled), var(--s18-sheet));
 }
 
 .s18-settings .s18-close {
@@ -2000,7 +2012,8 @@
 }
 
 .rLxoT9L8pa8-:has(.s18-account) {
-    padding: 0 0 0 20px;
+    padding-block: 0;
+    padding-inline: 20px 0;
     container-type: inline-size;
 }
 
@@ -2210,7 +2223,8 @@
 .s18-account .s18-login-explanation {
     grid-row: 10;
     grid-column: 1 / -1;
-    padding: 12px 0 22px 24px;
+    padding-block: 12px 22px;
+    padding-inline: 24px 0;
     color: var(--s18-label);
     max-width: 370px;
 }
@@ -2562,7 +2576,8 @@
     justify-content: flex-start;
     min-width: 72px;
     height: 24px;
-    padding: 0 10px 0 7px;
+    padding-block: 0;
+    padding-inline: 7px 10px;
     color: var(--s18-text);
     font: 400 10px/24px var(--s18-font);
     letter-spacing: 0;
@@ -2628,7 +2643,8 @@
     width: 180px;
     min-width: 60px;
     max-width: none;
-    padding: 0 6px 0 8px;
+    padding-block: 0;
+    padding-inline: 8px 6px;
     text-transform: none;
 }
 
@@ -2861,7 +2877,8 @@
 
 .xI3gQjrwuDA- .Kgb16ZWWDP0-.Kgb16ZWWDP0- {
     height: 24px;
-    padding: 0 10px 0 0;
+    padding-block: 0;
+    padding-inline: 0 10px;
     color: var(--s18-text2);
     font: 400 11px/24px var(--s18-font);
     letter-spacing: 0;

@@ -37,7 +37,8 @@ The pictures on this page are made with test pages: the players, play times and 
 
 ## Good to know
 
-- Works with every interface scaling and window size. The few words of its own are there in 30 languages, in the wording of the old client.
+- Works with every interface scaling and window size.
+- Works in every language of Steam. Arabic is mirrored, as in Steam itself. The few words of the theme's own follow the old client, and are newly written for the languages it did not have.
 - If Steam changes a part the theme builds by itself, such as the start screen of the overlay, today's version of that part is shown instead.
 - The menus and the search list of the shop are dark. In 2018 they were light, which dazzles with everything the shop puts there today.
 - Made and tested on Windows. Nothing in it depends on Windows, and without Arial it uses Liberation Sans or Steam's own font, but it has not been tried on Linux yet.

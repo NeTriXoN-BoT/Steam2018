@@ -34,7 +34,7 @@
 
 .extensions-bar-container .extension-button .update-dot {
     top: 0;
-    right: 0;
+    inset-inline-end: 0;
     width: 6px;
     height: 6px;
     background: var(--s18-ingame);
@@ -417,7 +417,8 @@
 }
 
 .extension-buttons.extension-buttons > :last-child {
-    margin: 0 0 0 auto;
+    margin-block: 0;
+    margin-inline: auto 0;
 }
 
 .extension-buttons .afIqIzaVohw- {

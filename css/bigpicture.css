@@ -17,7 +17,7 @@
 .s18-big .BasicUI.GamepadMode,
 .s18-big .Atj4xeM5i3U- {
     background:
-        linear-gradient(90deg, rgba(2, 22, 57, 0.6), transparent 40%, transparent 70%, rgba(4, 18, 36, 0.35)),
+        linear-gradient(var(--s18-end, 90deg), rgba(2, 22, 57, 0.6), transparent 40%, transparent 70%, rgba(4, 18, 36, 0.35)),
         linear-gradient(rgb(11, 51, 74), rgb(10, 36, 64) 25%, rgb(8, 32, 56) 50%, rgb(6, 20, 44) 75%, rgb(6, 15, 40)) !important;
 }
 
@@ -282,10 +282,10 @@
     content: "";
     position: absolute;
     top: calc(200 * var(--u) + var(--head));
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     height: max(1px, calc(2 * var(--u)));
-    background: linear-gradient(90deg, transparent, #1c4869 50%, transparent);
+    background: linear-gradient(var(--s18-end, 90deg), transparent, #1c4869 50%, transparent);
 }
 
 .s18-start::after {
@@ -296,8 +296,8 @@
 .s18-start-top {
     position: absolute;
     top: calc(58 * var(--u) + var(--head));
-    left: calc(290 * var(--u));
-    right: calc(74 * var(--u));
+    inset-inline-start: calc(290 * var(--u));
+    inset-inline-end: calc(74 * var(--u));
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -383,8 +383,8 @@
 .s18-start-row {
     position: absolute;
     top: calc(278 * var(--u) + var(--head));
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     display: flex;
     justify-content: center;
     gap: calc(20 * var(--u));
@@ -421,8 +421,8 @@
 .s18-start-row span {
     position: absolute;
     bottom: calc(5 * var(--u));
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     overflow: hidden;
     margin: 0 calc(12 * var(--u));
     font-size: calc(50 * var(--u));
@@ -452,13 +452,13 @@
 }
 
 .s18-start-row .s18-tile-web {
-    left: calc(-228 * var(--u));
-    padding-left: calc(230 * var(--u));
+    inset-inline-start: calc(-228 * var(--u));
+    padding-inline-start: calc(230 * var(--u));
 }
 
 .s18-start-row .s18-tile-friends {
-    right: calc(-228 * var(--u));
-    padding-right: calc(230 * var(--u));
+    inset-inline-end: calc(-228 * var(--u));
+    padding-inline-end: calc(230 * var(--u));
 }
 
 .s18-start-row :is(.s18-tile-web, .s18-tile-friends) span {
@@ -466,11 +466,11 @@
 }
 
 .s18-start-row .s18-tile-web span {
-    left: calc(230 * var(--u));
+    inset-inline-start: calc(230 * var(--u));
 }
 
 .s18-start-row .s18-tile-friends span {
-    right: calc(230 * var(--u));
+    inset-inline-end: calc(230 * var(--u));
 }
 
 /* the light around the chosen one breathes */

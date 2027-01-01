@@ -1,5 +1,9 @@
 /* Colours and sizes of the 2017-2019 client. Names follow the old style file. */
 :root {
+    /* where a line of text runs to, for shadows that fade along it. Steam mirrors its windows for Arabic */
+    --s18-end: 90deg;
+    --s18-start: -90deg;
+
     /* Liberation Sans and Arimo have the same letter widths and stand in for Arial on Linux.
        Steam brings Motiva Sans along, so it is always there */
     --s18-font: Arial, "Liberation Sans", Arimo, Helvetica, "Motiva Sans", "Noto Sans", sans-serif;
@@ -98,4 +102,9 @@
     --s18-bar-height: 26px;
     --s18-footer-height: 60px;
     --s18-links-width: 150px;
+}
+
+html[dir="rtl"] {
+    --s18-end: -90deg;
+    --s18-start: 90deg;
 }

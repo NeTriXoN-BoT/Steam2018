@@ -41,7 +41,8 @@
     grid-area: 1 / 1;
     min-width: 0;
     height: var(--s18-bar-height);
-    margin: 0 0 5px 2px;
+    margin-block: 0 5px;
+    margin-inline: 2px 0;
     background: var(--s18-grouper);
     border-radius: 0;
 }
@@ -139,7 +140,7 @@
 /* ---- Group headers ---- */
 
 .MSDmMwRUhl8- {
-    background: linear-gradient(90deg, var(--s18-sheet), transparent 250px);
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-sheet), transparent 250px);
     border-color: transparent;
     border-radius: 0;
 }
@@ -522,7 +523,7 @@
     text-transform: uppercase;
     text-overflow: ellipsis;
     white-space: nowrap;
-    background: linear-gradient(90deg, var(--s18-sheet), transparent 250px);
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-sheet), transparent 250px);
     cursor: pointer;
 }
 

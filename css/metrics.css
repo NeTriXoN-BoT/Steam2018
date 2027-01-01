@@ -20,7 +20,7 @@
 
 .VDQJuFEEWG0- {
     gap: 0;
-    padding-left: 3.5px;
+    padding-inline-start: 3.5px;
 }
 
 .ytSNyYnMij4- {
@@ -45,7 +45,7 @@
 
 ._9i6wly5eFP8-:first-of-type,
 ._9i6wly5eFP8-:first-child {
-    padding-left: 9.6px;
+    padding-inline-start: 9.6px;
 }
 
 ._9i6wly5eFP8- ._7Ncqx72nJZs- {
@@ -171,7 +171,8 @@
 }
 
 .e7kJUePEtDg- > .Aq5NYlWgszU- {
-    margin: 0 0 48px 2px;
+    margin-block: 0 48px;
+    margin-inline: 2px 0;
     max-width: min(100% - 2px, 1140px);
 }
 
@@ -200,7 +201,8 @@
 
 .KdVXoRuMVqo- {
     height: 24px;
-    padding: 0 8px 0 8.6px;
+    padding-block: 0;
+    padding-inline: 8.6px 8px;
 }
 
 .KdVXoRuMVqo- > svg {
@@ -296,7 +298,8 @@
 /* ==== Sections ==== */
 
 .e7kJUePEtDg- > .HXrEg6CEJKI- {
-    padding: 0 0 10px 2px;
+    padding-block: 0 10px;
+    padding-inline: 2px 0;
 }
 
 /* requests such as "would you recommend this game" come last */
@@ -338,7 +341,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 
 .EbDIB4Z1fD4- > ._7Ul8rpgfZss- > .WDeStG3BNfE- {
     height: 69px;
-    margin: 15.4px 0 16px 2px;
+    margin-block: 15.4px 16px;
+    margin-inline: 2px 0;
 }
 
 .WDeStG3BNfE- .dc7pWlMQLmU-,
@@ -348,7 +352,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 }
 
 .WDeStG3BNfE- ._5uKxIzwAE-U- {
-    padding: 0 0 0 4.6px;
+    padding-block: 0;
+    padding-inline: 4.6px 0;
 }
 
 .WDeStG3BNfE- ._5uKxIzwAE-U-::before {
@@ -482,7 +487,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 
 ._--1xTZwIX4E- {
     position: relative;
-    padding: 0 24.2px 0 15.2px;
+    padding-block: 0;
+    padding-inline: 15.2px 24.2px;
 }
 
 .HlivdmRReCw- {
@@ -532,7 +538,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 }
 
 .EbDIB4Z1fD4- .H8XUB95CsZU- ._5Hx3QdjAWRs- {
-    margin: 6.6px 0 0 3.2px !important;
+    margin-block: 6.6px 0 !important;
+    margin-inline: 3.2px 0 !important;
     grid-auto-rows: 44px;
 }
 
@@ -720,7 +727,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
         radial-gradient(ellipse 210px 34px at 270px 2px, rgba(40, 95, 95, 0.2), transparent),
         radial-gradient(ellipse 260px 34px at 600px 2px, rgba(70, 55, 90, 0.18), transparent),
         linear-gradient(rgba(33, 32, 34, 0.1), rgba(31, 31, 30, 0.4) 30px, rgba(31, 31, 30, 0.65) 68px, rgba(31, 31, 30, 0.6) 101px, rgba(36, 38, 40, 0));
-    -webkit-mask: linear-gradient(90deg, #000 800px, transparent 1080px);
+    -webkit-mask: linear-gradient(var(--s18-end, 90deg), #000 800px, transparent 1080px);
 }
 
 /* a blue line along the top edge */
@@ -731,7 +738,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     inset: 0 0 auto;
     height: 1px;
     pointer-events: none;
-    background: linear-gradient(90deg, rgb(34, 46, 70), rgb(27, 45, 64) 320px, rgb(25, 38, 54) 800px, rgb(21, 30, 45) 1400px, rgb(20, 26, 38));
+    background: linear-gradient(var(--s18-end, 90deg), rgb(34, 46, 70), rgb(27, 45, 64) 320px, rgb(25, 38, 54) 800px, rgb(21, 30, 45) 1400px, rgb(20, 26, 38));
 }
 
 /* menus: darker while another window is in front */
@@ -784,7 +791,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 .lTKivHuJlDM- {
     align-items: flex-start;
     height: 33px;
-    margin: 0 15px 0 0;
+    margin-block: 0;
+    margin-inline: 0 15px;
     padding-top: 9px;
 }
 
@@ -844,7 +852,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     min-width: 0;
     width: 18px;
     height: 24px;
-    margin: 0 0 0 7px;
+    margin-block: 0;
+    margin-inline: 7px 0;
     padding: 6px 0;
 }
 
@@ -890,7 +899,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     top: 0;
     width: 2px;
     height: 24px;
-    background: linear-gradient(90deg, var(--s18-persona), var(--s18-dialog));
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-persona), var(--s18-dialog));
 }
 
 /* arrow of 6 x 3, 11px from the top */
@@ -1015,14 +1024,14 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     position: absolute;
     z-index: -1;
     top: 32px;
-    left: -157px;
+    inset-inline-start: -157px;
     width: min(1024px, calc(100% + 157px));
     height: min(550px, calc(100% - 32px));
     pointer-events: none;
     background: var(--s18-hero, none) center top / cover no-repeat;
     opacity: 0.5;
     clip-path: inset(0 2px);
-    -webkit-mask: linear-gradient(90deg, transparent 90px, #000 330px, #000 600px, transparent 990px), linear-gradient(#000 30%, transparent 95%);
+    -webkit-mask: linear-gradient(var(--s18-end, 90deg), transparent 90px, #000 330px, #000 600px, transparent 990px), linear-gradient(#000 30%, transparent 95%);
     -webkit-mask-composite: source-in;
     mask-composite: intersect;
 }
@@ -1446,4 +1455,61 @@ html:has(.sVA9AvgOey4-) body {
 
 .sVA9AvgOey4-:has(> .XE0-5ReyAJc- > .jsz9DAW75D8-) .ytSNyYnMij4- {
     height: 24px;
+}
+
+/* ---- Arabic: Steam mirrors its windows, and nearly everything follows by itself. Here is what has a fixed side ---- */
+
+html[dir="rtl"] ._--1xTZwIX4E- {
+    background: radial-gradient(ellipse 60px 22px at 62px 0, rgba(118, 170, 200, 0.55), transparent) !important;
+}
+
+html[dir="rtl"] .jMO7czlJARs- .S-tynbigxQA- .DialogInput_Wrapper {
+    background-position: right 4px center;
+}
+
+html[dir="rtl"] .sVA9AvgOey4-::before {
+    --s18-end: 90deg;
+    transform: scaleX(-1);
+}
+
+html[dir="rtl"] .s18-dlc-row > :first-child {
+    background-position: right;
+}
+
+html[dir="rtl"] .JrWOCrOivs0- :is(._796lEMgdwyo-, .DDHgFeLf04o-) {
+    left: auto;
+}
+
+html[dir="rtl"] .DDHgFeLf04o- .SXMWF2dyTqg- {
+    left: auto;
+    right: 22px;
+}
+
+html[dir="rtl"] .Zq-h9GbGs8Y-.Zq-h9GbGs8Y- .gXgENsjUNSk- {
+    right: auto;
+    left: 24px;
+}
+
+html[dir="rtl"] .QYmNDIL-cJk- {
+    right: auto;
+    left: 10px;
+}
+
+html[dir="rtl"] .Qz0frAUxmsA-::before,
+html[dir="rtl"] .Qz0frAUxmsA-::after {
+    background-position: right 2px;
+}
+
+/* names of games and numbers with their unit are read from left to right: "4.2 GB" and "Good!", not "GB 4.2" and "!Good" */
+html[dir="rtl"] :is(.UKRxXJKPRQ4-, .uW-1BQoyNPM-, ._2a1N51LfkC0-, ._9VZ4D8zFSsU-, .sYRZ1aKuhKk-, .GTPWjQJhCws-, .jzhiXsy5C-8-, .mf0Opmkrs5Y-, ._36OzmTZ5Kwo-),
+html[dir="rtl"] ._1AOe7sZG5s0- > div,
+html[dir="rtl"] .YLKRbLP83xg- > span {
+    unicode-bidi: plaintext;
+    text-align: right;
+}
+
+/* Steam's own gap next to the small picture in the news of the library has a fixed side */
+html[dir="rtl"] .dJqzHJwwVZI- .EhH2-hoozxs- {
+    margin-right: 0;
+    margin-left: 5px;
 }

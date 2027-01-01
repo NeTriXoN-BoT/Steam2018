@@ -148,7 +148,8 @@ body,
 
 .DialogButton {
     min-height: 25px;
-    padding: 0 10px 0 7px !important;
+    padding-block: 0 !important;
+    padding-inline: 7px 10px !important;
     color: var(--s18-text) !important;
     font-size: 10px !important;
     font-weight: 400 !important;
@@ -288,7 +289,8 @@ input.DialogInput {
 /* menu rows as close together as they used to be */
 .contextMenuItem {
     min-height: 0 !important;
-    padding: 3px 22px 3px 10px !important;
+    padding-block: 3px !important;
+    padding-inline: 10px 22px !important;
     color: var(--s18-label) !important;
     font-size: 11px !important;
     font-weight: 400 !important;
@@ -323,7 +325,8 @@ input.DialogInput {
     box-sizing: border-box;
     width: auto;
     height: 1px;
-    margin: 3px 4px 3px 0;
+    margin-block: 3px;
+    margin-inline: 0 4px;
     background: var(--s18-divider);
     border: 0;
 }
@@ -342,7 +345,8 @@ input.DialogInput {
 
 :root:not(.friendsui-container, .s18-big) .S7ceo4XABGY- {
     min-height: 0;
-    padding: 3px 8px 3px 5px;
+    padding-block: 3px;
+    padding-inline: 5px 8px;
     color: var(--s18-label);
     font: 400 11px/17px var(--s18-font);
     letter-spacing: 0;
@@ -359,7 +363,8 @@ input.DialogInput {
 :root:not(.friendsui-container, .s18-big) .HqQV85GkSvw- {
     min-height: 0;
     height: 1px;
-    margin: 3px 4px 3px 0;
+    margin-block: 3px;
+    margin-inline: 0 4px;
     padding: 0;
     background: var(--s18-divider);
 }
@@ -427,7 +432,8 @@ input.DialogInput {
 .sT2QLMTaLYc-,
 .DfVfulWxy6w-,
 .da3-q7PH8EY- {
-    padding: 4px 8px 5px 6px;
+    padding-block: 4px 5px;
+    padding-inline: 6px 8px;
     color: var(--s18-text);
     font: 11px/14px var(--s18-font);
     letter-spacing: 0;
@@ -499,7 +505,8 @@ input[type="radio"]:disabled {
 .lTCTwzSuWec-,
 .lTCTwzSuWec-.wUV6ipJKOzY- {
     gap: 8px;
-    padding: 6px 40px 6px 0;
+    padding-block: 6px;
+    padding-inline: 0 40px;
     background: none;
     border: 0;
     box-shadow: none;

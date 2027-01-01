@@ -336,7 +336,7 @@ body.v6 .game_area_description h2 {
     :is([data-featuretarget="store-menu-v7"], [data-react-nav-root="StoreTemplate"]) [role="navigation"] > div:last-child:has(> a) {
         position: absolute;
         top: -23px;
-        right: 0;
+        inset-inline-end: 0;
         display: flex;
         gap: 1px;
         height: 20px !important;
@@ -406,7 +406,8 @@ body.v6 .game_area_description h2 {
 :is([data-featuretarget="store-menu-v7"], [data-react-nav-root="StoreTemplate"]) [role="navigation"] > div > div:has(> [role="search"]) {
     flex: 0 0 230px !important;
     min-width: 0;
-    margin: 0 4px 0 auto;
+    margin-block: 0;
+    margin-inline: auto 4px;
 }
 
 :is([data-featuretarget="store-menu-v7"], [data-react-nav-root="StoreTemplate"]) [role="search"] {
@@ -566,7 +567,8 @@ body.v6 .game_area_description h2 {
     box-sizing: border-box;
     gap: 10px !important;
     min-height: 0 !important;
-    padding: 0 8px 0 4px !important;
+    padding-block: 0 !important;
+    padding-inline: 4px 8px !important;
     overflow: hidden;
     color: #c7d5e0 !important;
     background: rgba(0, 0, 0, 0.2) !important;
@@ -985,7 +987,7 @@ footer#footer > div:is(:hover, :focus-within) > h3 {
 
 footer#footer > div > h3 ~ a {
     position: absolute;
-    left: 0;
+    inset-inline-start: 0;
     z-index: 5;
     box-sizing: border-box;
     width: 210px;
@@ -1177,7 +1179,7 @@ body.v6:not(.has_takeover) {
 .search_result_row .discount_block .discount_prices {
     min-width: 78px;
     padding: 0;
-    text-align: right;
+    text-align: end;
     background: none;
 }
 
@@ -1252,13 +1254,19 @@ body.v6:not(.has_takeover) {
 
 .workshop_header .workshop_browse_menu_area {
     position: absolute;
-    right: 0;
+    inset-inline-end: 0;
     bottom: 0;
-    left: 0;
+    inset-inline-start: 0;
 }
 
 /* ---- News of a hub: the name of the game ends before the thumbs and comments ---- */
 
 .apphub_CardContentAuthorName.newsIcon {
     max-width: min(175px, calc(100% - 226px));
+}
+
+/* Valve mirrors its pages for Arabic; shadows that fade along a line of text follow */
+html[dir="rtl"] {
+    --s18-end: -90deg;
+    --s18-start: 90deg;
 }

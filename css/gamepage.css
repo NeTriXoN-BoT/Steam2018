@@ -16,7 +16,8 @@
     grid-column: 1;
     display: flex;
     flex-direction: column;
-    padding: 0 0 10px 5px;
+    padding-block: 0 10px;
+    padding-inline: 5px 0;
     background: transparent;
 }
 
@@ -38,7 +39,8 @@
 .Aq5NYlWgszU- {
     width: fit-content;
     max-width: 100%;
-    margin: 10px 0 10px 5px;
+    margin-block: 10px;
+    margin-inline: 5px 0;
     background: var(--s18-play-panel);
 }
 
@@ -53,7 +55,8 @@
 
 .KdVXoRuMVqo- {
     justify-content: flex-start;
-    padding: 0 10px 0 9px;
+    padding-block: 0;
+    padding-inline: 9px 10px;
     color: #fff;
     font-family: var(--s18-font);
     font-size: 13px;
@@ -87,7 +90,7 @@
 }
 
 .HAmKIz4fv-I- {
-    margin-left: 0;
+    margin-inline-start: 0;
 }
 
 /* YOU'VE PLAYED / LAST PLAYED */
@@ -266,7 +269,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     height: 550px !important;
     max-height: none !important;
     overflow: hidden;
-    -webkit-mask: linear-gradient(#000 30%, transparent), linear-gradient(90deg, transparent, #000 160px, #000 calc(100% - 160px), transparent);
+    -webkit-mask: linear-gradient(#000 30%, transparent), linear-gradient(var(--s18-end, 90deg), transparent, #000 160px, #000 calc(100% - 160px), transparent);
     -webkit-mask-composite: source-in;
     mask-composite: intersect;
     opacity: 0.45;
@@ -321,7 +324,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 /* Steam's small title for the scrolled page, used as the old title box */
 .Aq5NYlWgszU- .r-2mVh4ikSM- .NVloNz72g-c- {
     position: absolute;
-    inset: auto auto calc(100% + 10px) 0;
+    inset-block: auto calc(100% + 10px);
+    inset-inline: 0 auto;
     width: auto;
     height: 46px;
     padding: 0 10px;
@@ -523,7 +527,8 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 
 .WDeStG3BNfE- ._5uKxIzwAE-U- {
     margin: 0;
-    padding: 2px 0 0 10px;
+    padding-block: 2px 0;
+    padding-inline: 10px 0;
 }
 
 .WDeStG3BNfE- ._5uKxIzwAE-U-::before {
@@ -713,7 +718,7 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
 .Zq-h9GbGs8Y-.Zq-h9GbGs8Y- .gXgENsjUNSk- {
     box-sizing: border-box;
     top: 6px;
-    right: 24px;
+    inset-inline-end: 24px;
     display: grid;
     place-items: center;
     width: 22px;
@@ -840,14 +845,15 @@ button.DialogButton.d3J8HVSgp8Y-.X7iFWcf0VTY- {
     gap: 7px;
     min-height: 64px;
     margin: 0;
-    padding: 0 12px 0 0;
-    background: linear-gradient(to right, transparent 71px, rgba(0, 0, 0, 0.5) 71px);
+    padding-block: 0;
+    padding-inline: 0 12px;
+    background: linear-gradient(var(--s18-end, 90deg), transparent 71px, rgba(0, 0, 0, 0.5) 71px);
     border: 0;
     border-radius: 0;
 }
 
 .Zq-h9GbGs8Y- .hA-ldQzzhLQ-:hover {
-    background: linear-gradient(to right, transparent 71px, rgba(0, 0, 0, 0.7) 71px);
+    background: linear-gradient(var(--s18-end, 90deg), transparent 71px, rgba(0, 0, 0, 0.7) 71px);
 }
 
 .Zq-h9GbGs8Y- .gEM5qnbRU58- > div {

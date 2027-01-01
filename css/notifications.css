@@ -4,7 +4,7 @@
     box-sizing: border-box;
     font-family: var(--s18-font);
     background:
-        linear-gradient(90deg, var(--s18-client), rgb(24, 53, 82)) 0 100% / 100% 1px no-repeat,
+        linear-gradient(var(--s18-end, 90deg), var(--s18-client), rgb(24, 53, 82)) 0 100% / 100% 1px no-repeat,
         linear-gradient(var(--s18-client), rgb(24, 53, 82)) 100% 0 / 1px 100% no-repeat,
         linear-gradient(var(--s18-client), var(--s18-client)) 0 0 / 100% 1px no-repeat,
         linear-gradient(var(--s18-client), var(--s18-client)) 0 0 / 1px 100% no-repeat,

@@ -48,7 +48,8 @@ body:has(> #CommunityTemplate) {
         box-sizing: border-box;
         height: 57px;
         margin: 0;
-        padding: 0 0 0 10px;
+        padding-block: 0;
+        padding-inline: 10px 0;
         overflow: auto hidden;
         border-bottom: 5px solid #0d121a;
         scrollbar-width: none;
@@ -260,7 +261,8 @@ body:has(> #CommunityTemplate) {
     }
 
     ._0rX4KuKZ9dM- ._5NV8H1NkbsQ- {
-        inset: 0 auto auto 60%;
+        inset-block: 0 auto;
+        inset-inline: 60% auto;
         width: auto;
         max-width: calc(40% - 12px);
         height: 160px;
@@ -288,8 +290,9 @@ body:has(> #CommunityTemplate) {
         gap: 0 4px;
         height: 45px;
         margin-top: -45px;
-        padding: 0 0 0 20px;
-        background: linear-gradient(to right, rgba(43, 60, 85, .8) 5%, rgba(42, 63, 95, .2) 95%);
+        padding-block: 0;
+        padding-inline: 20px 0;
+        background: linear-gradient(var(--s18-end, 90deg), rgba(43, 60, 85, .8) 5%, rgba(42, 63, 95, .2) 95%);
         backdrop-filter: none;
     }
 
@@ -373,7 +376,7 @@ body:has(> #CommunityTemplate) {
         min-height: 0;
         padding: 12px;
         font-size: 13px;
-        background: linear-gradient(to right, rgba(0, 0, 0, .2) 0%, rgba(0, 0, 0, .5) 100%);
+        background: linear-gradient(var(--s18-end, 90deg), rgba(0, 0, 0, .2) 0%, rgba(0, 0, 0, .5) 100%);
         backdrop-filter: none;
     }
 
@@ -632,7 +635,8 @@ body:has(> #CommunityTemplate) {
     }
 
     :is(.tYCWuqm2E-A-, .hIuyWTKvAow-, ._4ExMYuP4ajQ-) .MF-NOtRcYFc- {
-        padding: 1px 4px 1px 10px;
+        padding-block: 1px;
+        padding-inline: 10px 4px;
     }
 
     :is(.tYCWuqm2E-A-, .hIuyWTKvAow-, ._4ExMYuP4ajQ-) .MF-NOtRcYFc- .Sw3NXcvOA4Y- {
@@ -933,7 +937,7 @@ body:has(> #CommunityTemplate) {
 
     .oezn6J72GJQ- {
         height: 121px;
-        background: linear-gradient(to right, #46602a, #5c7c38 50%, #46602a);
+        background: linear-gradient(var(--s18-end, 90deg), #46602a, #5c7c38 50%, #46602a);
     }
 
     .gXydmc2EKLk- {

@@ -435,7 +435,8 @@ body ._8ZdEUsSJfZk-:not(._9mqe3k-6agA-, .q-LWNpQCaSA-) {
     width: auto !important;
     min-width: 0 !important;
     height: 24px !important;
-    padding: 0 10px 0 8px !important;
+    padding-block: 0 !important;
+    padding-inline: 8px 10px !important;
     overflow: hidden;
     font-size: 10px !important;
     line-height: 24px !important;
@@ -624,7 +625,8 @@ body ._8ZdEUsSJfZk-:not(._9mqe3k-6agA-, .q-LWNpQCaSA-) {
     gap: 12px;
     width: 126px;
     height: 84px;
-    padding: 0 19px 22px 0;
+    padding-block: 0 22px;
+    padding-inline: 0 19px;
     color: var(--s18-label-focus);
     font: 400 11px/12px var(--s18-font);
     text-align: start;
@@ -634,11 +636,16 @@ body ._8ZdEUsSJfZk-:not(._9mqe3k-6agA-, .q-LWNpQCaSA-) {
     cursor: pointer;
 }
 
+html[dir="rtl"] .s18-chat {
+    background: linear-gradient(to bottom right, rgba(120, 140, 146, 0.75), rgba(120, 140, 146, 0) 62%) left top / 49px 34px no-repeat;
+}
+
+/* the longest words, such as "ÉS CSEVEGÉS", reach out of the button to its free side */
 .s18-chat span {
+    flex: none;
+    width: max-content;
+    max-width: 84px;
     white-space: pre-line;
-    max-width: 62px;
-    overflow: hidden;
-    overflow-wrap: anywhere;
 }
 
 .s18-chat::after {

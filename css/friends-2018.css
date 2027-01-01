@@ -73,11 +73,11 @@
 }
 
 .friendsui-container button.DialogButton.Primary {
-    background: linear-gradient( to right, #11aaff 1%, #3366ff 20% );
+    background: linear-gradient(var(--s18-end, 90deg), #11aaff 1%, #3366ff 20% );
 }
 
 .friendsui-container button.DialogButton.Primary:hover {
-    background: linear-gradient( to right, #11aaff 1%, #3366ff 60% );
+    background: linear-gradient(var(--s18-end, 90deg), #11aaff 1%, #3366ff 60% );
 }
 
 .friendsui-container button.DialogButton:hover {
@@ -187,7 +187,7 @@
 
 .friendsui-container .confirmInviteButton.confirmInvites {
     background-color: #3366ff;
-    background: linear-gradient( to right, #3366ff 0%, #3366ff 50% );
+    background: linear-gradient(var(--s18-end, 90deg), #3366ff 0%, #3366ff 50% );
 }
 
 .friendsui-container .confirmInviteButton.confirmInvites:hover {
@@ -406,7 +406,7 @@
 
 .friendsui-container .msg .OpenGraphMessageURL {
     background-color: rgba( 0, 0, 0, 0.5 );
-    background: linear-gradient( to right, rgba( 0, 0, 0, .2 ) 0%, rgba( 0, 0, 0, .1 ) 30%, rgba( 0, 0, 0, 0.1 ) 100% );
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 0, 0, 0, .2 ) 0%, rgba( 0, 0, 0, .1 ) 30%, rgba( 0, 0, 0, 0.1 ) 100% );
 }
 
 .friendsui-container .OpenGraphMessageURL_full {
@@ -568,12 +568,12 @@
 }
 
 .friendsui-container .MemberListColumn .friend.online .avatarHolder .avatarStatus {
-    background: linear-gradient( to right, rgba( 109, 207, 246, 1 ) 0%, rgba( 109, 207, 246, 1 ) 2px, rgba( 109, 207, 246, 0 ) 2px, rgba( 109, 207, 246, 0 ) 100% );
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 109, 207, 246, 1 ) 0%, rgba( 109, 207, 246, 1 ) 2px, rgba( 109, 207, 246, 0 ) 2px, rgba( 109, 207, 246, 0 ) 100% );
     background-color: rgba( 109, 207, 246, 0 );
 }
 
 .friendsui-container .MemberListColumn .friend.ingame .avatarHolder .avatarStatus {
-    background: linear-gradient( to right, rgba( 140, 214, 29, 1 ) 0%, rgba( 140, 214, 29, 1 ) 2px, rgba( 140, 214, 29, 0 ) 2px, rgba( 140, 214, 29, 0 ) 100% );
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 140, 214, 29, 1 ) 0%, rgba( 140, 214, 29, 1 ) 2px, rgba( 140, 214, 29, 0 ) 2px, rgba( 140, 214, 29, 0 ) 100% );
     background-color: rgba( 140, 214, 29, 0 );
 }
 
@@ -598,7 +598,7 @@
 }
 
 .friendsui-container .chatRoomGroupNavCollapsed .chatRoomTextChannel.ActiveTextChannel:hover {
-    background: linear-gradient( to right, rgba( 58, 62, 70, 1 ) 0px, rgba( 58, 62, 70, 1 ) 46px, rgba( 58, 62, 70, 0 ) 47px, rgba( 0, 0, 0, 0 ) 100% );
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 58, 62, 70, 1 ) 0px, rgba( 58, 62, 70, 1 ) 46px, rgba( 58, 62, 70, 0 ) 47px, rgba( 0, 0, 0, 0 ) 100% );
 }
 
 .friendsui-container .chatWindow .chatEntry {
@@ -753,11 +753,11 @@
 }
 
 .friendsui-container .HorizontalMiniSliderArrow.Left {
-    background: linear-gradient( to left, rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
+    background: linear-gradient(var(--s18-start, -90deg), rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
 }
 
 .friendsui-container .HorizontalMiniSliderArrow.Right {
-    background: linear-gradient( to right, rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
+    background: linear-gradient(var(--s18-end, 90deg), rgba( 0, 0, 0, 0 ) 0%, rgba( 0, 0, 0, .9 ) 50%, rgba( 0, 0, 0, .9 ) 100% );
 }
 
 .friendsui-container .chatActionMenuButton {
@@ -1033,7 +1033,7 @@
 
 .friendsui-container .chatRoomVoiceChannel .ActiveTextChannel .chatRoomTextChannelName {
     background-color: rgba( 58, 72, 79, 1 );
-    background: linear-gradient( to left, rgba( 46, 47, 53, 1 ) 0%, rgba( 46, 47, 53, 1 ) 22px, rgba( 58, 72, 79, 1 ) 44px );
+    background: linear-gradient(var(--s18-start, -90deg), rgba( 46, 47, 53, 1 ) 0%, rgba( 46, 47, 53, 1 ) 22px, rgba( 58, 72, 79, 1 ) 44px );
 }
 
 .friendsui-container .dropGroupInviteDialog .dropGroupInviteDialog_Graphic .ChatRoomGroupAvatar .ChatRoomGroupAvatar_initials {
