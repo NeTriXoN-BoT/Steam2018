@@ -82,6 +82,14 @@
             "TargetCss": "css/community.css"
         },
         {
+            "MatchRegexString": "https://steamcommunity\\.com/.*",
+            "TargetCss": "css/community-new.css"
+        },
+        {
+            "MatchRegexString": "https://steamcommunity\\.com/(?:sharedfiles|workshop)/filedetails/.*",
+            "TargetJs": "js/workshop.js"
+        },
+        {
             "MatchRegexString": "^SP Overlay",
             "TargetCss": "css/overlay.css",
             "TargetJs": "js/overlay.js"
