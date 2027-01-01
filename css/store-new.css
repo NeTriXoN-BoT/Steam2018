@@ -1313,3 +1313,147 @@
     height: 21px;
     margin-inline-end: 0;
 }
+
+/* ---- "Create your account": the fields and labels of the shop's forms of 2018 (cart.css), a page as wide as its text ---- */
+
+body.v6.joinsteam.joinsteam {
+    color: #c6d4df;
+}
+
+body.joinsteam .joinsteam_content_container {
+    max-width: 616px;
+    min-height: 0;
+    padding: 24px 30px 40px;
+}
+
+body.joinsteam.joinsteam .section_title,
+body.joinsteam h2.newaccount_email_header_text.newaccount_email_header_text {
+    margin-bottom: 16px;
+    color: #fff;
+    font-family: "Motiva Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 300;
+    line-height: 32px;
+    letter-spacing: 2px;
+    text-shadow: none;
+    text-transform: uppercase;
+}
+
+body.joinsteam #account_form_box .join_form {
+    padding: 16px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+body.joinsteam.joinsteam .form_row {
+    margin: 0 0 14px;
+}
+
+body.joinsteam .form_row:empty,
+body.joinsteam .form_row:last-child {
+    margin-bottom: 0;
+}
+
+body.joinsteam.joinsteam label {
+    color: #8f98a0;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+body.joinsteam #create_account input:is([type="text"], [type="password"], [type="email"]),
+body.joinsteam #create_account select,
+body.joinsteam .join_form select#country {
+    box-sizing: border-box;
+    width: 320px;
+    max-width: 100%;
+    height: 33px;
+    margin-top: 2px;
+    padding: 5px;
+    color: #fff;
+    font: 400 16px/21px "Motiva Sans", sans-serif;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid #000;
+    border-radius: 3px;
+    outline: none;
+    box-shadow: 1px 1px 0 #45556c;
+    transition: none;
+}
+
+body.joinsteam #create_account select option {
+    color: #c6d4df;
+    background: #1b2838;
+}
+
+body.joinsteam .form_area {
+    width: 320px;
+}
+
+body.joinsteam #create_account input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    margin-block: 2px 0;
+    margin-inline: 0 6px;
+    margin-inline: 0 6px;
+}
+
+body.joinsteam #eu_ssa_box,
+body.joinsteam .ssa_box {
+    box-sizing: border-box;
+    width: 100%;
+    height: 200px;
+    margin-bottom: 14px;
+    overflow: auto;
+    padding: 10px;
+    color: #acb2b8;
+    font-size: 12px;
+    line-height: 17px;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid #000;
+    border-radius: 3px;
+    box-shadow: 1px 1px 0 #45556c;
+}
+
+body.joinsteam .ssa_box :is(h3, h3 *) {
+    color: #fff;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+body.joinsteam .ssa_box :is(p, li, li a) {
+    color: inherit;
+    font-size: 12px;
+    line-height: 17px;
+}
+
+body.joinsteam.joinsteam :is(#ssa_agree, #priv_and_sub, #privacy_link) {
+    margin-top: 10px;
+}
+
+body.joinsteam.joinsteam :is(.form_note, .form_notes, .choose_accountname, p) {
+    color: #8f98a0;
+    font-size: 12px;
+    line-height: 17px;
+}
+
+body.joinsteam .joinsteam_content_container button > span,
+body.joinsteam .joinsteam_button > span {
+    padding: 0 24px;
+}
+
+body.joinsteam .form_row .form_area > :is(input, select) {
+    margin-bottom: 0;
+}
+
+body.joinsteam .row_flex + .form_row.row_flex,
+body.joinsteam .form_row.row_flex:has(#country) {
+    margin-top: -2px;
+}
+
+body.joinsteam #label_agree input[type="checkbox"] {
+    vertical-align: -2px;
+}
+
+body.joinsteam.joinsteam button.joinsteam_button.joinsteam_button {
+    display: inline-block;
+    width: auto;
+    min-width: 140px;
+}

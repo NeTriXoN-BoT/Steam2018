@@ -381,11 +381,12 @@
     }
 
     async function ask(appid) {
-        // Steam's envelope for such questions, found by what it can do
+        // Steam's envelope for such questions, found by what it can do. It has to be the copy in Steam's main window, so the import happens there
         const bring = new steam.Function("address", "return import(address)");
         let Envelope;
         for (const { name } of steam.performance.getEntriesByType("resource")) {
-            if (!/\/chunk~[0-9a-f]+\.js\?contenthash=/.test(name)) continue;
+            // only files Steam has loaded itself, from its own address inside the client
+            if (!name.startsWith(steam.location.origin + "/") || !/\/chunk~[0-9a-f]+\.js\?contenthash=[\w-]+$/.test(name)) continue;
             Envelope = Object.values(await bring(name).catch(() => ({}))).find(v => typeof v === "function" && v.InitFromPacket && v.InitFromMsg && v.InitFromObject);
             if (Envelope) break;
         }

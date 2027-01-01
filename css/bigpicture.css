@@ -86,6 +86,215 @@
     background: rgba(28, 83, 115, 0.4);
 }
 
+/* text of buttons and lists: light blue, dark when selected */
+.s18-big .DialogButton:not(._7857uPIMnqs-, .gpfocus, :hover, .Disabled, :disabled),
+.s18-big button.VCubv9Yx4Q0-.DialogButton:not(.gpfocus, :hover, .Disabled, :disabled, .BarButton, .EmptyButton),
+.s18-big .DialogDropDown:not(.gpfocus, :hover, .Disabled, :disabled) {
+    color: #67c1f5;
+}
+
+/* ---- On and off: a square with a tick ("TickBox") ---- */
+
+.s18-big .afIqIzaVohw-:has(> .mF7P-GaWW84-) {
+    width: 26px;
+    height: 26px;
+    background: #22495d;
+}
+
+.s18-big .afIqIzaVohw- > .mF7P-GaWW84- {
+    display: none;
+}
+
+.s18-big .afIqIzaVohw- > .MGJwtg4H5Gw- {
+    inset: 0;
+    width: auto;
+    margin: 0 !important;
+    background: #66c0f4;
+    border: 0 !important;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none !important;
+    transition: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23000' stroke-width='3.4'%3E%3Cpath d='M6 13.5 11 18.5 20.5 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.s18-big .afIqIzaVohw-:not(.kYWJ-fTvdPQ-) > .MGJwtg4H5Gw- {
+    visibility: hidden;
+}
+
+.s18-big :is(.afIqIzaVohw-:is(.gpfocus, :hover), .kwxrGJQL5-4-.gpfocus .afIqIzaVohw-):has(> .mF7P-GaWW84-) {
+    background: #ccc;
+    box-shadow: var(--s18-b-glow);
+}
+
+.s18-big :is(.afIqIzaVohw-:is(.gpfocus, :hover), .kwxrGJQL5-4-.gpfocus .afIqIzaVohw-) > .MGJwtg4H5Gw- {
+    background: #144066;
+}
+
+.s18-big .afIqIzaVohw-.tZJ0p3KkoMw-:has(> .mF7P-GaWW84-) {
+    background: #22495d;
+    box-shadow: none;
+    opacity: 0.5;
+}
+
+/* ---- Sliders: a dark track, blue up to the small round handle ---- */
+
+.s18-big .bhfWNpXbH4Q- {
+    --left-track-color: #5492b8;
+    height: 7px;
+    background-color: #283842;
+    border-radius: 2px;
+}
+
+.s18-big ._1MCEBwX9aDk- {
+    width: 14px;
+    height: 14px;
+    margin: 5px;
+    background: #3885b5;
+    box-shadow: 1px 1px 3px #000;
+}
+
+.s18-big .Ct1W6wKv3q8-:not(._3xlF3xf0oqs-).gpfocus ._1MCEBwX9aDk- {
+    margin: 5px;
+    background: #b6e1fa;
+    border: 0;
+    box-shadow: var(--s18-b-glow);
+}
+
+/* ---- Text fields: a blue frame, grey blue while writing ---- */
+
+.s18-big :is(.DialogInput, .DialogTextInputBase, textarea):not(._7857uPIMnqs-) {
+    box-sizing: border-box;
+    color: #f2f2f2;
+    background: #203e59 !important;
+    border: 3px solid #2975a1;
+    border-radius: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+.s18-big :is(.DialogInput, .DialogTextInputBase, textarea):not(._7857uPIMnqs-):is(:focus, .gpfocus) {
+    color: #1b1b1b;
+    background: linear-gradient(90deg, rgba(129, 163, 184, 0.93), rgba(198, 212, 223, 0.88)) !important;
+    border-color: #fdfefe;
+    box-shadow: var(--s18-b-glow);
+}
+
+.s18-big :is(.DialogInput, .DialogTextInputBase, textarea):is(:focus, .gpfocus)::placeholder {
+    color: rgba(27, 27, 27, 0.6);
+}
+
+/* ---- Bars of progress, scroll bars, the waiting sign with three bars ---- */
+
+.s18-big .SdxWUK9cfZk- {
+    background: #283842;
+    border-radius: 2px;
+}
+
+.s18-big .SdxWUK9cfZk- .HdqP7qEXraE- {
+    background: #5492b8 !important;
+    border-radius: 0;
+}
+
+.s18-big ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.s18-big ::-webkit-scrollbar-track {
+    background: rgba(218, 218, 218, 0.19) content-box;
+    border: 2px solid transparent;
+    border-radius: 0;
+}
+
+.s18-big ::-webkit-scrollbar-thumb {
+    background: #66bff3 content-box;
+    border: 2px solid transparent;
+    border-radius: 0;
+}
+
+.s18-big .bOE8Shi4bNA- img[alt="Steam Spinner"] {
+    display: none;
+}
+
+.s18-big .bOE8Shi4bNA- .ToVqP8nsCN8-:has(> img[alt="Steam Spinner"])::before,
+.s18-big .SteamLogoThrobber::before {
+    content: "";
+    display: block;
+    flex: none;
+    width: 32px;
+    height: 60px;
+    margin: auto;
+    background:
+        linear-gradient(#14c6fc, #14c6fc) 0 50% / 8px 60% no-repeat,
+        linear-gradient(#14c6fc, #14c6fc) 50% 50% / 8px 60% no-repeat,
+        linear-gradient(#14c6fc, #14c6fc) 100% 50% / 8px 60% no-repeat;
+    animation: s18-bars 1s linear infinite;
+}
+
+.s18-big .SteamLogoThrobber.small::before {
+    width: 16px;
+    height: 30px;
+    background-size: 4px 60%, 4px 60%, 4px 60%;
+    animation-name: s18-bars-small;
+}
+
+.s18-big .SteamLogoThrobber :is(.SVGIcon_Throbber, img[src*="steam_spinner"]) {
+    display: none;
+}
+
+@keyframes s18-bars {
+    0%, 55%, 100% { background-size: 8px 60%, 8px 60%, 8px 60%; }
+    20% { background-size: 8px 100%, 8px 70%, 8px 60%; }
+    32% { background-size: 8px 80%, 8px 100%, 8px 70%; }
+    45% { background-size: 8px 60%, 8px 80%, 8px 100%; }
+}
+
+@keyframes s18-bars-small {
+    0%, 55%, 100% { background-size: 4px 60%, 4px 60%, 4px 60%; }
+    20% { background-size: 4px 100%, 4px 70%, 4px 60%; }
+    32% { background-size: 4px 80%, 4px 100%, 4px 70%; }
+    45% { background-size: 4px 60%, 4px 80%, 4px 100%; }
+}
+
+/* text in a dialog never takes the black of an empty page */
+.s18-big .GenericConfirmDialog :is(.DialogBody, .DialogContent_InnerWidth) {
+    color: rgb(198, 212, 223);
+}
+
+/* connecting and loading: the blue of the other pages instead of black */
+.s18-big .bOE8Shi4bNA-.Fs9b97xiHiA-,
+.s18-big .yHPcFV--zo0- {
+    background: linear-gradient(rgb(11, 51, 74), rgb(8, 32, 56) 50%, rgb(6, 15, 40)) !important;
+    animation: none;
+}
+
+/* ---- Keyboard without a bought look: keys like the buttons, the selected one light blue ---- */
+
+.s18-big .DefaultTheme .XAg5S4OXHfs-:not(.KYyL28hMlIs-) {
+    color: #c6d4df;
+    background: rgba(28, 83, 115, 0.45);
+}
+
+.s18-big .DefaultTheme .XAg5S4OXHfs-.OdOHeN6pUSU-:not(.KYyL28hMlIs-) {
+    background: rgba(18, 49, 74, 0.9);
+}
+
+.s18-big .DefaultTheme .XAg5S4OXHfs-.KYyL28hMlIs- {
+    color: #072e47;
+    background: var(--s18-b-focus);
+    box-shadow: var(--s18-b-glow);
+}
+
+/* Steam turns the whole switch around for Arabic; a tick looks the same everywhere */
+.s18-big[dir="rtl"] .afIqIzaVohw- > .MGJwtg4H5Gw- {
+    transform: scaleX(-1) !important;
+}
+
+.s18-big body {
+    color: rgb(198, 212, 223);
+}
+
 /* ---- Game page: Play ---- */
 
 .s18-big .-hiWGIFEsJs- .KdVXoRuMVqo- {

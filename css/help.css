@@ -1,0 +1,9 @@
+/* Steam Support still has its pages of 2018. Only the thick frame around a field in use is newer. */
+
+:is(input, textarea, select):is(:focus, :focus-visible) {
+    outline: none !important;
+}
+
+:is(input[type="text"], input[type="password"], textarea):focus {
+    border-color: #67c1f5 !important;
+}

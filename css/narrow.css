@@ -39,6 +39,8 @@ body.widestore .glance_ctn {
 body.widestore .glance_ctn .release_date {
     padding-top: 9px;
     padding-bottom: 13px;
+    display: flex;
+    line-height: 16px;
     font-size: revert;
 }
 
@@ -55,12 +57,6 @@ body.widestore .glance_ctn .user_reviews_summary_row {
 }
 
 body.widestore .glance_ctn .dev_row {
-    display: flex;
-    line-height: 16px;
-    font-size: revert;
-}
-
-body.widestore .glance_ctn .release_date {
     display: flex;
     line-height: 16px;
     font-size: revert;

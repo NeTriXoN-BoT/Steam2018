@@ -99,259 +99,10 @@
     color: #fff;
 }
 
-/* ---- Login window after SteamLoginDialog.res: names in front of the boxes, a line, then the two other ways.
-   The code for the phone app is newer and stands at the right. ---- */
-
-.ZhRwp4aSW-8- {
-    font-family: var(--s18-font);
-}
-
-.ZhRwp4aSW-8- :is(.u95III-ojfU-, ._3M1tVbU6uAM-).IN_CLIENT,
-.ZhRwp4aSW-8- .u95III-ojfU-.Kv7QdVcb2UI-,
-.ZhRwp4aSW-8- ._3M1tVbU6uAM-.rvRWTXNBcK4- {
-    background: linear-gradient(var(--s18-title-focus), transparent 48px) var(--s18-dialog);
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU-.Kv7QdVcb2UI- {
-    gap: 10px;
-    padding-block: 0 16px;
-    padding-inline: 6px 24px;
-    color: var(--s18-label);
-    font-size: 11px;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- ._4p53BqicMtw- {
-    height: 46px;
-    padding-inline-start: 67px;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- ._19NDBszdpt8- {
-    width: 126px;
-    height: 38px;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .QV15rhpdkBI- {
-    justify-content: space-between;
-    padding-top: 0;
-}
-
-.ZhRwp4aSW-8- .KE-CI3fCrt4- {
-    flex: 0 1 441px;
-    align-content: start;
-    gap: 10px;
-}
-
-.ZhRwp4aSW-8- .WNU0cJCzPqA- {
-    grid-template: "label input" auto "hint hint" auto / 100px minmax(0, 331px);
-    align-items: center;
-    gap: 0 10px;
-}
-
-.ZhRwp4aSW-8- .F2-23fRyFdg-,
-.ZhRwp4aSW-8- .F2-23fRyFdg-.jAjiX6ujKzY-,
-.ZhRwp4aSW-8- .Lw5H9Bgq0ww- .t972389vN-Y- {
-    color: var(--s18-label);
-    font: 400 11px/14px var(--s18-font);
-    letter-spacing: 0;
-    text-transform: none;
-}
-
-.ZhRwp4aSW-8- .WNU0cJCzPqA- .F2-23fRyFdg- {
-    grid-area: label;
-    text-align: end;
-}
-
-.ZhRwp4aSW-8- .sljnSz9B7VM- {
-    box-sizing: border-box;
-    grid-area: input;
-    width: 100%;
-    height: 24px;
-    padding: 0 6px;
-    color: var(--s18-text);
-    font: 400 11px var(--s18-font);
-    background: none;
-    border: 1px solid var(--s18-border);
-    border-radius: 0;
-    outline: 0;
-}
-
-.ZhRwp4aSW-8- .sljnSz9B7VM-:is(:hover, :focus) {
-    color: var(--s18-text-hover);
-    background: none;
-    border-color: var(--s18-border-focus);
-}
-
-.ZhRwp4aSW-8- .sljnSz9B7VM-.kbZo38RXgJ0- {
-    border-color: rgb(169, 72, 71);
-}
-
-.ZhRwp4aSW-8- .KE-CI3fCrt4- > :not(.WNU0cJCzPqA-) {
-    margin-inline-start: 110px;
-}
-
-.ZhRwp4aSW-8- ._9ehBJOSNpjY- .H2e67uoFTZo- {
-    padding-inline-start: 9px;
-    color: var(--s18-label);
-    font: 400 11px/15px var(--s18-font);
-}
-
-.ZhRwp4aSW-8- ._9ehBJOSNpjY-:hover .H2e67uoFTZo- {
-    color: var(--s18-text);
-}
-
-.ZhRwp4aSW-8- ._5HbDhenxKKA- {
-    display: block;
-    text-align: start;
-}
-
-.ZhRwp4aSW-8- ._5HbDhenxKKA- button,
-.ZhRwp4aSW-8- ._7xRNYgociu0-,
-.ZhRwp4aSW-8- .Lw5H9Bgq0ww- .-HdQ6mrZKtA- {
-    box-sizing: border-box;
-    width: 161px;
-    height: 24px;
-    margin: 0;
-    padding: 0 7px;
-    color: var(--s18-text-hover);
-    font: 400 10px/24px var(--s18-font);
-    letter-spacing: 0;
-    text-align: start;
-    text-transform: uppercase;
-    background: linear-gradient(var(--s18-button-default), var(--s18-sheet)) !important;
-    border: 0;
-    border-radius: 0;
-}
-
-.ZhRwp4aSW-8- ._5HbDhenxKKA- button:hover {
-    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet)) !important;
-}
-
-.ZhRwp4aSW-8- .A44IVG2oXaA- {
-    min-height: 14px;
-    color: rgb(215, 90, 90);
-    font: 400 11px/14px var(--s18-font);
-    text-align: start;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .Lw5H9Bgq0ww- {
-    flex: none;
-    width: 180px;
-    margin: 0;
-    margin-inline-start: 24px;
-    text-align: center;
-}
-
-.ZhRwp4aSW-8- .Lw5H9Bgq0ww- ._17vA1ePJ-dw- .hYiUBswjB8E- {
-    margin-block: 8px;
-    border-radius: 0;
-}
-
-.ZhRwp4aSW-8- .Lw5H9Bgq0ww- :is(.l-m0O8YsKvg-, .l-m0O8YsKvg- *) {
-    padding: 0;
-    color: var(--s18-label);
-    font: 400 11px/14px var(--s18-font);
-}
-
-/* "forgot password" and "new account": text at the left, button at the right */
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA-.Kv7QdVcb2UI- {
-    position: relative;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    width: 441px;
-    padding: 15px 0 0;
-    color: var(--s18-label);
-    font-size: 11px;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA-::before {
-    content: "";
-    position: absolute;
-    inset-block: 0 auto;
-    inset-inline: 20px 0;
-    height: 1px;
-    background: linear-gradient(var(--s18-end, 90deg), var(--s18-divider), var(--s18-sheet));
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M- {
-    box-sizing: border-box;
-    flex: 0 0 237px;
-    width: 237px;
-    height: 24px;
-    overflow: hidden;
-    padding: 0 7px;
-    color: var(--s18-text);
-    font: 400 10px/24px var(--s18-font);
-    text-align: start;
-    text-decoration: none;
-    text-transform: uppercase;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- > .aDxXoSR2-2M- {
-    flex: none;
-    margin-inline-start: 204px;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M-:hover {
-    color: var(--s18-text-hover);
-    background: linear-gradient(var(--s18-face-hover), var(--s18-sheet));
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- ._0wUoYmLYupw-.Kv7QdVcb2UI- {
-    display: flex;
-    align-items: center;
-    width: 100%;
-}
-
-.ZhRwp4aSW-8- .u95III-ojfU- .-iy7zxvavFA- .V6VD9IECTcA- {
-    flex: 1;
-    margin-inline-end: 10px;
-    text-align: end;
-}
-
-/* headings of the other steps, such as the code from the phone */
-.ZhRwp4aSW-8- ._3M1tVbU6uAM- .G3u-Es6yEe8- {
-    color: var(--s18-text-hover);
-    font: 400 16px/20px var(--s18-font);
-}
-
-/* the same window in Big Picture */
+/* ---- The login window in Big Picture (the desktop's is in signin.css) ---- */
 .Xm6RTcfdpj4- .Y68aFQnTMsE- .DialogLabel {
     color: var(--s18-label);
     font-family: var(--s18-font);
-    letter-spacing: 0;
-    text-transform: none;
-}
-
-/* ---- "Connecting to Steam" while the client starts: one line of small text behind the waiting sign ---- */
-
-.qeijEUL7oHU-.ZV64fnc7PdA- {
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    min-height: 380px;
-    padding: 0;
-}
-
-.qeijEUL7oHU-.ZV64fnc7PdA- .SteamLogoThrobber {
-    width: auto;
-    height: auto;
-    margin: 0;
-}
-
-.qeijEUL7oHU-.ZV64fnc7PdA- .SteamLogoThrobber::before {
-    width: 20px;
-    height: 20px;
-}
-
-.qeijEUL7oHU- .DSy9L5eaj5o- {
-    padding: 0;
-    color: var(--s18-text);
-    font: 400 11px/20px var(--s18-font);
     letter-spacing: 0;
     text-transform: none;
 }
@@ -739,6 +490,7 @@
     background: none;
     border: 0;
     box-shadow: none;
+    flex-wrap: wrap;
 }
 
 :is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton {
@@ -755,6 +507,9 @@
     border: 0;
     border-radius: 0;
     box-shadow: none;
+    flex-direction: row;
+    gap: 0 4px;
+    white-space: nowrap;
 }
 
 :is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton:hover {
@@ -767,15 +522,6 @@
 }
 
 /* a remark such as "(recommended)" stands behind the name, on the same line */
-:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group {
-    flex-wrap: wrap;
-}
-
-:is(.DialogBody, .MillenniumDesktopSidebar) .Shared_Radio_Group > .RadioButton {
-    flex-direction: row;
-    gap: 0 4px;
-    white-space: nowrap;
-}
 
 .Shared_Radio_Group > .RadioButton > span {
     font: inherit;
@@ -1378,6 +1124,11 @@
     color: var(--s18-text);
     background: linear-gradient(rgba(21, 24, 31, 0.314), transparent 48px) var(--s18-dialog) !important;
     border-radius: 0;
+    --s18-i-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 3.8 9 9 14.2M4.2 9H14.6'/%3E%3C/svg%3E");
+    --s18-i-forward: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 14.2 9 9 14.2M13.8 9H3.4'/%3E%3C/svg%3E");
+    --s18-i-reload: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 14.3A5.6 5.6 0 1 1 13.9 7.2'/%3E%3Cpath d='M15.4 3.6 14.7 8.2 10.2 7.6'/%3E%3C/svg%3E");
+    --s18-i-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.8' d='M2.4 8.6 9 2.8l6.6 5.8M4.6 7.4v7.4h8.8V7.4'/%3E%3C/svg%3E");
+    --s18-i-lock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.9' d='M5.8 8V6.2a3.2 3.2 0 0 1 6.4 0V8'/%3E%3Cpath fill='%23000' stroke-width='1' fill-rule='evenodd' d='M3.6 8h10.8v7H3.6zM8.5 10.4v2.4h1v-2.4z'/%3E%3C/svg%3E");
 }
 
 /* the frame lies on top, so that it takes no room */
@@ -1558,14 +1309,6 @@
 
 /* ---- Web browser of the overlay, after overlaywebbrowser.layout: arrows, reload, home, lock and address in one line of 24px.
    Steam lays the page at the place it has measured, so tabs and line together are exactly as high as today (68px, 30px without tabs) ---- */
-
-.PopupFullWindow.a924d-UhvAk- {
-    --s18-i-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 3.8 9 9 14.2M4.2 9H14.6'/%3E%3C/svg%3E");
-    --s18-i-forward: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.8 14.2 9 9 14.2M13.8 9H3.4'/%3E%3C/svg%3E");
-    --s18-i-reload: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 14.3A5.6 5.6 0 1 1 13.9 7.2'/%3E%3Cpath d='M15.4 3.6 14.7 8.2 10.2 7.6'/%3E%3C/svg%3E");
-    --s18-i-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.8' d='M2.4 8.6 9 2.8l6.6 5.8M4.6 7.4v7.4h8.8V7.4'/%3E%3C/svg%3E");
-    --s18-i-lock: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='1.9' d='M5.8 8V6.2a3.2 3.2 0 0 1 6.4 0V8'/%3E%3Cpath fill='%23000' stroke-width='1' fill-rule='evenodd' d='M3.6 8h10.8v7H3.6zM8.5 10.4v2.4h1v-2.4z'/%3E%3C/svg%3E");
-}
 
 .a924d-UhvAk- ._2Yu5V-q6G-I- {
     box-sizing: border-box;
@@ -3336,7 +3079,8 @@ button.DialogButton:is(.VSdq9NebNCc-, .wx-76l-3D3s-).hB-FTNoXsIU-,
 
 :is(.DialogBody, .MillenniumDesktopSidebar) ._7fe-kS7-kOA- .DialogDropDown {
     height: 34px;
-    padding: 0 28px 0 8px !important;
+    padding-block: 0 !important;
+    padding-inline: 8px 28px !important;
 }
 
 ._7fe-kS7-kOA- .HwicZfNiEaI- {
@@ -3524,7 +3268,8 @@ button.DialogButton:is(.VSdq9NebNCc-, .wx-76l-3D3s-).hB-FTNoXsIU-,
     min-width: 90px;
     height: 25px;
     margin: 0;
-    padding: 0 10px 0 7px !important;
+    padding-block: 0 !important;
+    padding-inline: 7px 10px !important;
     line-height: 25px;
 }
 
@@ -3561,4 +3306,499 @@ button.DialogButton:is(.VSdq9NebNCc-, .wx-76l-3D3s-).hB-FTNoXsIU-,
 .UWswVkYOJ1w- .c51dWmppZ-I- .y4N85F9aTII- {
     font-size: 11px;
     letter-spacing: 0;
+}
+
+/* ---- Properties of a game and Game Recording, seen with Steam's own code (part 29) ---- */
+
+/* Controller: kind of controller and its state on one line */
+._2udqjZxUYZ8- .DialogBody.DialogBody .Hz0kfNgBexQ- > div {
+    min-height: 25px;
+    line-height: 25px !important;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody .Hz0kfNgBexQ- > .NknO1sRfZe0- {
+    align-items: center;
+}
+
+/* Updates: both lists are about as wide as their text, not as the window */
+:is(.DialogBody, .MillenniumDesktopSidebar) .DialogDropDown:has(.mYpDuVHVsJM-) {
+    max-width: 420px;
+}
+
+/* Betas and DLC: headings as high as in every other list */
+._2udqjZxUYZ8- .DialogBody.DialogBody .X1ChXI1mIQg-.X1ChXI1mIQg- {
+    padding: 0;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody .X1ChXI1mIQg- > :is(.yKYJFdL0w4Q-, .UGR5jENdtJM-) {
+    margin-block: 3px;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody ._3kKLl3QpdkA- .-gPAsiRrZdw-.-gPAsiRrZdw- {
+    padding: 3px 8px;
+    line-height: 15px;
+}
+
+/* DLC: names are names, the line comes with the mouse */
+._2udqjZxUYZ8- .DialogBody.DialogBody ._3kKLl3QpdkA- a {
+    text-decoration: none !important;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody ._3kKLl3QpdkA- a:hover .knHav0fSqh4- {
+    color: #fff;
+    text-decoration: underline;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody ._3kKLl3QpdkA- .tzjnPisLJmE- {
+    font-size: 11px;
+    line-height: 13px;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody .xDH7E-8iBtM- > .ne87ERA5VCg-.DialogButton {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 150px;
+}
+
+._2udqjZxUYZ8- .DialogBody.DialogBody .xDH7E-8iBtM- > .DialogInput_Wrapper {
+    flex: 0 1 260px;
+    margin-inline-start: auto;
+}
+
+/* Game Recording: length x quality = space, with the signs beside the lists */
+.BfBGh76gmAU- > .HibNQOdwl5g- {
+    align-self: flex-start;
+    height: 24px;
+    margin-top: 19px;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.BfBGh76gmAU- > .HibNQOdwl5g- svg {
+    width: 14px;
+    height: 14px;
+}
+
+.DialogBody.DialogBody .-sBvgHXz8Zg- > .EuXRWFfTTiU- {
+    color: var(--s18-label);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.-sBvgHXz8Zg- .u5oljNIcRyA- {
+    height: 24px;
+    font-size: 13px;
+    line-height: 24px;
+}
+
+/* Storage: how much is free stands at the end of the line */
+._7fe-kS7-kOA- .HwicZfNiEaI- > .PudT8BgYLqA- {
+    width: auto;
+    white-space: nowrap;
+    text-align: end;
+}
+
+.GWoTl7XqUdw- .P1tB3G7Elh0- .NQDXaVdE3gk- > :is(.p80KJ3SNgV0-, .VqB7FDTyJZU-) {
+    font-size: 11px;
+    font-weight: 400;
+}
+
+/* ---- Steam's small windows (uninstall, new collection, cloud conflict, product code ...), seen with Steam's own code (part 29) ---- */
+
+/* the old windows had no coloured line on top */
+:root:not(.s18-big) .ModalPosition_TopBar {
+    display: none;
+}
+
+/* text, then the buttons: no hole between them */
+:root:not(.s18-big) .GenericConfirmDialog .DialogBodyText:has(+ .DialogFooter) {
+    margin-bottom: 0;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogFooter {
+    padding-top: 22px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogFooter ._DialogColLayout {
+    margin-top: 0;
+}
+
+/* a single button is as wide as one of two */
+:root:not(.s18-big) .GenericConfirmDialog .DialogFooter > .DialogButton,
+:root:not(.s18-big) .GenericConfirmDialog .DialogBody > .DialogButton:last-child {
+    flex: none;
+    align-self: flex-end;
+    width: auto;
+    min-width: 92px;
+    max-width: none;
+    margin-block: 0;
+    margin-inline: auto 0;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogBody .DialogBody.DialogBody {
+    margin: 0;
+    padding: 0;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogBody > .DialogBody + .DialogButton:last-child {
+    margin-top: 14px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogBody > .DialogBody > .DialogCheckbox_Container {
+    align-self: flex-start;
+    margin: 0;
+    padding-inline-start: 0;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .fqjqqn6XBRA- {
+    margin: 10px 0;
+}
+
+/* windows that were as wide as the screen are as wide as their text */
+:root:not(.s18-big) .GenericConfirmDialog:is(.VMRpspPt-5I-, .kiwMNhEg-Jc-) {
+    width: 520px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogHeader:has(> svg) {
+    display: flex;
+    gap: 8px !important;
+    align-items: center;
+    min-height: 20px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog .DialogHeader > svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+/* borrowing a game: no bar for scrolling sideways */
+:root:not(.s18-big) .GenericConfirmDialog .jxsZSWkO-1o- {
+    width: auto;
+    max-width: 500px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog ._8cgo-9wtOB4- > .DialogButton {
+    width: auto;
+    max-width: 100%;
+}
+
+/* cloud conflict: two rows to choose from, each with its two lines */
+.DialogBody .aIzIizkfztY- {
+    height: auto;
+    margin-top: 6px;
+}
+
+.DialogBody .aIzIizkfztY- > .yJivaitEoNM-.DialogButton.DialogButton {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: none;
+    height: 44px !important;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 12px;
+    text-transform: none;
+}
+
+.DialogBody .aIzIizkfztY- .sJu3jJpf1YM- {
+    box-sizing: border-box;
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    background: none;
+    border: 1px solid var(--s18-border-disabled);
+    border-radius: 50%;
+    box-shadow: none;
+    transition: none;
+}
+
+.DialogBody ._0GEcBDgbbpg- .sJu3jJpf1YM- {
+    background: var(--s18-i-radio) center no-repeat;
+}
+
+.DialogBody .aIzIizkfztY- .yJivaitEoNM- ._2MwpEnB55QY- {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+}
+
+.DialogBody .aIzIizkfztY- .yJivaitEoNM- .mMmok87KCa4- {
+    flex: 1;
+    gap: 2px;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+}
+
+.DialogBody .aIzIizkfztY- .yJivaitEoNM- .mMmok87KCa4- :is(.-vWC5FGoI9o-, .EF7l6YPn3J8-) {
+    margin: 0;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+    text-align: start;
+    text-transform: none;
+}
+
+.DialogBody .aIzIizkfztY- .yJivaitEoNM- .mMmok87KCa4- .-vWC5FGoI9o- {
+    color: var(--s18-text-hover);
+}
+
+.DialogBody.DialogBody .kiwMNhEg-Jc- :is(.sD1uSCwgl3U-, .e2fA8e3pGT0-),
+.kiwMNhEg-Jc- .DialogFooter :is(.sD1uSCwgl3U-, .e2fA8e3pGT0-).DialogButton {
+    width: auto;
+    height: 25px;
+    margin: 0;
+}
+
+/* a new collection: two kinds next to each other, button above its explanation */
+.DialogFooter .VZny6A2mLgk- {
+    gap: 10px;
+    background: none;
+    border-radius: 0;
+}
+
+.DialogFooter .VZny6A2mLgk- .T5ghNn-PsxE-.T5ghNn-PsxE- {
+    justify-content: flex-start;
+    gap: 6px;
+    margin: 0;
+    font-size: 11px;
+}
+
+.DialogFooter .VZny6A2mLgk- .T5ghNn-PsxE- ._39aHHVhQDAY-.DialogButton {
+    margin: 0;
+}
+
+.DialogFooter .VZny6A2mLgk- .T5ghNn-PsxE- ._39aHHVhQDAY- span {
+    justify-content: flex-start;
+}
+
+.DialogFooter .VZny6A2mLgk- .T5ghNn-PsxE- .bx7i3QFcHWk- {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 7px;
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 15px;
+    background: none;
+}
+
+.GenericConfirmDialog .DialogFooter:has(> .VZny6A2mLgk-) {
+    padding-top: 6px !important;
+}
+
+/* headings inside a small window */
+:root:not(.s18-big) .GenericConfirmDialog .DialogBody :is(.DialogSubHeader, .DialogControlsSectionHeader) {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 15px;
+}
+
+/* waiting: the old sign in place of today's turning picture */
+:root:not(.s18-big) img[alt="Steam Spinner"] {
+    box-sizing: content-box;
+    width: 20px !important;
+    height: 20px !important;
+    content: var(--s18-i-wait);
+}
+
+:root:not(.s18-big) .bOE8Shi4bNA- {
+    background: none !important;
+}
+
+/* product code: everything in one small size, in line with the other windows */
+:root:not(.s18-big) .GenericConfirmDialog.D-q4a9zc2y0- :is(.MPXNXJa9wxc-, .W-Zhz4c4mcM-, .DialogFooter) {
+    margin-inline-start: 10px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog.D-q4a9zc2y0- .MPXNXJa9wxc- {
+    margin-block: 0 12px;
+}
+
+:root:not(.s18-big) .GenericConfirmDialog.D-q4a9zc2y0- .MPXNXJa9wxc- > * {
+    margin-block: 0 8px;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+:root:not(.s18-big) .GenericConfirmDialog.D-q4a9zc2y0- .MPXNXJa9wxc- > .tiOvs-K9tI4- {
+    margin-block: 0;
+    color: var(--s18-text);
+}
+
+/* ---- News and offers at the start of Steam, pending gifts, "Launching ...", after ProductMarketingDialog.res: a page of the shop
+   below the title, 20px of frame around it, small print at the left and Close at the right ---- */
+.ModalDialogPopup .DialogContent._DialogLayout:is(.OHqriWEZ3J0-, .KU1edsursY8-, .Db-Xi7a0MOA-) {
+    padding: 32px 20px 14px;
+}
+
+.ModalDialogPopup .KU1edsursY8-.DialogContent._DialogLayout {
+    padding-bottom: 20px;
+}
+
+:is(.OHqriWEZ3J0-, .KU1edsursY8-) :is(.CDZGBLU0BV8-, ._63bUHIXMyjg-) {
+    background: #1b2838;
+}
+
+.OHqriWEZ3J0- .AO5mAC9Fj8g- {
+    gap: 16px;
+    padding: 12px 0 0;
+}
+
+.OHqriWEZ3J0- .AO5mAC9Fj8g- .XhlcH423u-Y- {
+    color: var(--s18-label2);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.OHqriWEZ3J0- .AO5mAC9Fj8g- .nhQ91dOCkus- button.DialogButton.DialogButton {
+    width: auto;
+    min-width: 74px;
+    height: 24px;
+    margin: 0;
+    padding: 0 7px;
+}
+
+.ModalDialogPopup .TitleBar[data-s18-title]::before {
+    content: attr(data-s18-title);
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 10px;
+    color: var(--s18-text-hover);
+    font: 400 11px/32px var(--s18-font);
+    pointer-events: none;
+}
+
+/* "Launching ...": picture at the left, name and state in the sizes of the other windows */
+.Db-Xi7a0MOA- .YjH1FfkWJLs- {
+    gap: 16px;
+    margin: 0;
+}
+
+.Db-Xi7a0MOA-.DialogContent._DialogLayout,
+.Db-Xi7a0MOA- .DialogContent_InnerWidth {
+    overflow: hidden;
+}
+
+.Db-Xi7a0MOA- .YjH1FfkWJLs- .Y4522OaCBQw- {
+    align-items: flex-start;
+    gap: 4px;
+    padding: 0;
+}
+
+.Db-Xi7a0MOA- .MGdX4ctUPBs- {
+    width: 148px;
+    height: 222px;
+}
+
+.Db-Xi7a0MOA- :is(._7EleBSPis7w-, .ldD-gEQxTow-, .gHfxoigATHI-, .gHfxoigATHI- *) {
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+.Db-Xi7a0MOA- .zfeLLe-2v7w- {
+    color: var(--s18-text-hover);
+    font: 400 20px/26px var(--s18-font);
+}
+
+.Db-Xi7a0MOA- .ldD-gEQxTow- {
+    margin-top: 8px;
+}
+
+.Db-Xi7a0MOA- .kOnIQHAIZJ4-.DialogButton.DialogButton {
+    align-self: flex-end;
+    width: auto;
+    min-width: 92px;
+    height: 24px;
+    margin: auto 0 0;
+    padding: 0 7px;
+}
+
+/* ---- Windows of the menus: About Steam, server browser ---- */
+
+/* one button below stands at the right and is as wide as its word */
+.ModalDialogPopup .DialogContent._DialogLayout:not(.rLxoT9L8pa8-) .DialogFooter:has(> .DialogButton:only-child) {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ModalDialogPopup .DialogContent._DialogLayout:not(.rLxoT9L8pa8-) .DialogFooter > .DialogButton:only-child {
+    flex: none;
+    width: auto;
+    min-width: 92px;
+    max-width: none;
+    margin: 0;
+}
+
+.VkpmUf6R0uY-.DialogContent .DialogContent_InnerWidth {
+    overflow: hidden;
+}
+
+/* the list of servers takes the room that is left, so the buttons below it never leave the window */
+.DialogBody._4iXVNmMWOkk- {
+    overflow: hidden;
+}
+
+.DialogBody._4iXVNmMWOkk- > ._1ndmiuwdvVs- {
+    flex: 1 1 0 !important;
+    min-height: 0;
+}
+
+.DialogBody._4iXVNmMWOkk- ._1ndmiuwdvVs- > .YNGT5LGjhuQ- {
+    flex: 1 1 0 !important;
+    min-height: 60px;
+}
+
+.DialogBody._4iXVNmMWOkk- ._1ndmiuwdvVs- > :not(.YNGT5LGjhuQ-) {
+    flex-shrink: 0;
+}
+
+.DialogBody._4iXVNmMWOkk- .Vv1AjynMxqM- .DialogFooter {
+    padding: 0;
+}
+
+.DialogBody._4iXVNmMWOkk- .Vv1AjynMxqM- .DialogFooter ._DialogColLayout {
+    margin-top: 2px;
+}
+
+/* system report: the text takes the room above the buttons */
+.GenericConfirmDialog .DialogBodyText > .og8-oRO1fEg-,
+.GenericConfirmDialog .DialogBodyText > div > .og8-oRO1fEg- {
+    flex: 1 1 0;
+    min-height: 0;
+}
+
+.GenericConfirmDialog .og8-oRO1fEg- .rA50GpNmQL0- {
+    background: var(--s18-panel);
+    border: 1px solid var(--s18-almost-black);
+}
+
+/* windows from the menus start at the top, not in the middle */
+.ModalDialogPopup .VkpmUf6R0uY-.DialogContent {
+    justify-content: flex-start;
+}
+
+/* today's turning logo inside other waiting signs */
+:root:not(.s18-big) .SteamLogoThrobber img[src*="steam_spinner"] {
+    display: none;
+}
+
+.ModalDialogPopup .VkpmUf6R0uY-.DialogContent > .DialogContent_InnerWidth {
+    flex: 1 1 auto;
+    max-height: none;
+}
+
+/* a small cover without a picture shows the name in two whole lines, not in two and a half */
+.DialogBody .x2N19gZL-3A- .tzjnPisLJmE- {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    bottom: auto;
+    font-size: 11px;
+    line-height: 14px;
 }

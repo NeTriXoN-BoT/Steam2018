@@ -1,0 +1,984 @@
+/* The window while Steam starts and the login window. js/signin.js makes the window as small as its content
+   and fills in the old client's words; without it everything still fits Steam's own 700 x 440. */
+
+/* ---- The window itself: title at the left, no picture of today behind it ---- */
+
+.vFrnDKZM1hQ- {
+    background: linear-gradient(var(--s18-title-focus), transparent 48px) var(--s18-dialog);
+    font-family: var(--s18-font);
+}
+
+.vFrnDKZM1hQ- > ._0bxuA37JkKU- {
+    visibility: hidden;
+    animation: none;
+}
+
+.vFrnDKZM1hQ- > .nDeyaiwwOlE-.nDeyaiwwOlE- {
+    border: 0;
+    box-shadow: none;
+}
+
+.vFrnDKZM1hQ- .whfPHUzUIzY- {
+    flex: none;
+    height: 32px;
+}
+
+.vFrnDKZM1hQ- .whfPHUzUIzY- .title-area {
+    height: 32px;
+    min-height: 0;
+}
+
+.vFrnDKZM1hQ- .whfPHUzUIzY-::before {
+    content: "Steam";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 10px;
+    color: var(--s18-text-hover);
+    font: 400 11px/32px var(--s18-font);
+    pointer-events: none;
+}
+
+.vFrnDKZM1hQ- .whfPHUzUIzY-[data-s18-title]::before {
+    content: attr(data-s18-title);
+}
+
+.vFrnDKZM1hQ- .title-bar-actions {
+    height: 32px;
+    padding-inline-end: 6px;
+}
+
+.vFrnDKZM1hQ- .title-area-icon {
+    display: grid;
+    place-items: center;
+    width: 22px !important;
+    min-width: 0;
+    height: 28px !important;
+    padding: 0;
+    background: none !important;
+}
+
+.vFrnDKZM1hQ- .closeButton .title-area-icon-inner {
+    width: 10px;
+    height: 10px;
+    background: var(--s18-icon-colour);
+    -webkit-mask: var(--s18-i-close) center no-repeat;
+}
+
+.vFrnDKZM1hQ- .closeButton .title-area-icon-inner > * {
+    display: none;
+}
+
+.vFrnDKZM1hQ- .closeButton:hover .title-area-icon-inner {
+    background: #f2f2f2;
+}
+
+/* a word of the old client in place of Steam's own */
+.vFrnDKZM1hQ- [data-s18-say] {
+    font-size: 0 !important;
+    line-height: 0 !important;
+}
+
+.vFrnDKZM1hQ- [data-s18-say]::after {
+    content: attr(data-s18-say);
+    display: block;
+    overflow: hidden;
+    font-size: var(--s18-say, 11px);
+    line-height: var(--s18-say-line, 14px);
+    text-overflow: ellipsis;
+}
+
+/* ---- While Steam starts ("DialogCheckForUpdates.res"): one line of text, below it the bar when there is one ---- */
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- {
+    flex: none;
+    box-sizing: border-box;
+    padding: 8px 24px 20px;
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- :is(.bOE8Shi4bNA-, .ToVqP8nsCN8-) {
+    display: block;
+    height: auto;
+    background: none !important;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .bOE8Shi4bNA- img,
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .Bpm70Aoxu4o- {
+    display: none;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- ._0R2teCjQnX0- {
+    display: block;
+    margin: 0;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- ._66wxc2vLW9A- {
+    min-height: 15px;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU- {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 8px;
+    transition: none;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU-:not(._1dSgBLXeIO4-) {
+    display: none;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU-:not(.-DvqMdWoC1k-) {
+    height: 14px;
+    padding: 2px;
+    border: 1px solid var(--s18-border);
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU- [role="progressbar"] {
+    height: 100%;
+    background: none !important;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU- [role="progressbar"] > div {
+    height: 100%;
+    background: var(--s18-progress) !important;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU-.-DvqMdWoC1k- {
+    justify-content: flex-end;
+    height: auto;
+    margin-top: 12px;
+}
+
+/* the old window had no cross while Steam connects; it comes with the mouse */
+:root[data-s18-signin="start"] .vFrnDKZM1hQ-:not(:hover) .title-bar-actions {
+    opacity: 0;
+}
+
+/* ---- Buttons of all steps ---- */
+
+.vFrnDKZM1hQ- :is(.Rq9MD5lNpxw-, .JRre8-r--eY-, .Y0ZBzWFxTiU-, .-wYn7tUZ-Qc-, ._7xRNYgociu0-, .BTAfaXSkiew-, .-HdQ6mrZKtA-, .s18-cancel),
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU- .dUs0GOC7jSs-,
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M- {
+    --s18-say: 10px;
+    --s18-say-line: 24px;
+    box-sizing: border-box;
+    flex: none;
+    width: auto;
+    height: 24px;
+    margin: 0;
+    overflow: hidden;
+    padding: 0 7px;
+    color: var(--s18-text);
+    font: 400 10px/24px var(--s18-font);
+    letter-spacing: 0;
+    text-align: start;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background: linear-gradient(var(--s18-button-top), var(--s18-sheet));
+    border: 0;
+    border-radius: 0;
+    cursor: default;
+}
+
+.vFrnDKZM1hQ- :is(.Rq9MD5lNpxw-, .JRre8-r--eY-, .Y0ZBzWFxTiU-, .-wYn7tUZ-Qc-, ._7xRNYgociu0-, .BTAfaXSkiew-, .-HdQ6mrZKtA-, .s18-cancel):hover,
+.vFrnDKZM1hQ- .ALIKoeQQuBs- .TarvQgON2HU- .dUs0GOC7jSs-:hover,
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M-:hover {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-button-hover), var(--s18-sheet));
+}
+
+.vFrnDKZM1hQ- .Rq9MD5lNpxw-[type="submit"] {
+    color: var(--s18-text-hover);
+    background: linear-gradient(var(--s18-button-default), var(--s18-sheet));
+}
+
+.vFrnDKZM1hQ- .Rq9MD5lNpxw-:disabled {
+    color: var(--s18-text-disabled);
+    opacity: 1;
+}
+
+/* the old waiting sign, in the button and on the phone code */
+.vFrnDKZM1hQ- .Rq9MD5lNpxw- ._7C2-lQ9GWRA- {
+    justify-content: flex-end;
+    padding-inline-end: 5px;
+}
+
+.vFrnDKZM1hQ- .Rq9MD5lNpxw- ._7C2-lQ9GWRA- > *,
+.vFrnDKZM1hQ- .hYiUBswjB8E- .UmXCdAcOnc0- {
+    box-sizing: border-box;
+    width: 14px;
+    height: 14px;
+    background: var(--s18-i-wait) center / contain no-repeat;
+    border: 0;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .Rq9MD5lNpxw- ._7C2-lQ9GWRA- > * > * {
+    display: none;
+}
+
+.vFrnDKZM1hQ- .hYiUBswjB8E- .UmXCdAcOnc0- {
+    width: 20px;
+    height: 20px;
+}
+
+/* ---- Login after SteamLoginDialog.res: names in front of the boxes, a line, then the two other ways.
+   The code for the phone app is newer: it stands at the right, as high as the rest ---- */
+
+.vFrnDKZM1hQ- .ZhRwp4aSW-8- {
+    flex: none;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU-.u95III-ojfU-.Kv7QdVcb2UI- {
+    display: grid;
+    grid-template: "logo code" auto "again code" auto "form code" auto "more code" 1fr / 456px 1fr;
+    gap: 0;
+    align-items: start;
+    width: auto;
+    min-width: 0;
+    padding-block: 8px 20px;
+    padding-inline: 0 24px;
+    background: none;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU-.Kv7QdVcb2UI-:not(:has(.Lw5H9Bgq0ww-)) {
+    grid-template-columns: 1fr 0;
+    padding-inline-end: 0;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- ._4p53BqicMtw- {
+    grid-area: logo;
+    position: relative;
+    height: 35px;
+    padding-inline-start: 75px;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- ._19NDBszdpt8-,
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- ._4p53BqicMtw- svg:not(.NoRFObwpjo0-) {
+    width: 117px;
+    height: 35px;
+}
+
+.vFrnDKZM1hQ- ._4p53BqicMtw- .LJXTU0Fs0Mc- {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    margin: 0;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- ._4p53BqicMtw- .LJXTU0Fs0Mc- {
+    position: absolute;
+    inset-inline-start: 24px;
+}
+
+.vFrnDKZM1hQ- ._4p53BqicMtw- .NoRFObwpjo0- {
+    width: 8px;
+    height: 12px;
+    color: var(--s18-icon-colour);
+}
+
+html[dir="rtl"] .vFrnDKZM1hQ- ._4p53BqicMtw- .NoRFObwpjo0- {
+    transform: scaleX(-1);
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .dfnWU-vLcuI- {
+    grid-area: again;
+    gap: 2px;
+    padding-block: 0 14px;
+    padding-inline: 24px 8px;
+}
+
+.vFrnDKZM1hQ- .e5FVer86lmY- {
+    color: var(--s18-text-hover);
+    font: 400 16px/20px var(--s18-font);
+    text-transform: none;
+}
+
+.vFrnDKZM1hQ- .O8iS-RxIxMc- {
+    margin: 0;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .QV15rhpdkBI-.rvRWTXNBcK4- {
+    display: contents;
+}
+
+.vFrnDKZM1hQ- .KE-CI3fCrt4- {
+    grid-area: form;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: auto;
+    margin: 0;
+    padding-block: 13px 0;
+    padding-inline: 6px 8px;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .dfnWU-vLcuI- + .QV15rhpdkBI- .KE-CI3fCrt4- {
+    padding-top: 0;
+}
+
+.vFrnDKZM1hQ- .WNU0cJCzPqA- {
+    grid-template: "label input" auto "hint hint" auto / 100px minmax(0, 1fr);
+    gap: 0 10px;
+    align-items: center;
+}
+
+.vFrnDKZM1hQ- :is(.F2-23fRyFdg-, .F2-23fRyFdg-.jAjiX6ujKzY-, .H2e67uoFTZo-, .EWu0dHs0CgM-) {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.vFrnDKZM1hQ- .WNU0cJCzPqA- .F2-23fRyFdg- {
+    grid-area: label;
+    text-align: end;
+}
+
+.vFrnDKZM1hQ- .sljnSz9B7VM- {
+    box-sizing: border-box;
+    grid-area: input;
+    width: 100%;
+    height: 24px;
+    padding: 0 6px;
+    color: var(--s18-text);
+    font: 400 11px var(--s18-font);
+    background: none;
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+    outline: 0;
+}
+
+.vFrnDKZM1hQ- .sljnSz9B7VM-:is(:hover, :focus) {
+    color: var(--s18-text-hover);
+    background: none;
+    border-color: var(--s18-border-focus);
+}
+
+.vFrnDKZM1hQ- .sljnSz9B7VM-:disabled {
+    color: var(--s18-text-disabled);
+    border-color: var(--s18-border);
+}
+
+.vFrnDKZM1hQ- .sljnSz9B7VM-.kbZo38RXgJ0- {
+    border-color: rgb(169, 72, 71);
+}
+
+.vFrnDKZM1hQ- .KE-CI3fCrt4- > :not(.WNU0cJCzPqA-) {
+    margin-inline-start: 110px;
+}
+
+.vFrnDKZM1hQ- ._9ehBJOSNpjY- {
+    min-height: 15px;
+}
+
+.vFrnDKZM1hQ- ._9ehBJOSNpjY- .H2e67uoFTZo- {
+    padding-inline-start: 9px;
+}
+
+.vFrnDKZM1hQ- ._9ehBJOSNpjY-:hover .H2e67uoFTZo- {
+    color: var(--s18-text);
+}
+
+.vFrnDKZM1hQ- :is(._5HbDhenxKKA-, .SJJMt5-Nlqc-) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 0;
+}
+
+.vFrnDKZM1hQ- :is(._5HbDhenxKKA-, .SJJMt5-Nlqc-) button {
+    width: 100%;
+}
+
+/* what went wrong: between two red lines */
+.vFrnDKZM1hQ- .KE-CI3fCrt4- > .A44IVG2oXaA- {
+    min-height: 14px;
+    color: rgb(215, 90, 90);
+    font: 400 11px/14px var(--s18-font);
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- .KE-CI3fCrt4- > .A44IVG2oXaA-.s18-error {
+    margin-block: 4px 2px;
+    margin-inline: 18px 0;
+    padding: 7px 8px;
+    color: #fff;
+    background: linear-gradient(rgb(169, 72, 71) 0 2px, transparent 2px calc(100% - 2px), rgb(169, 72, 71) calc(100% - 2px));
+}
+
+:root[data-s18-signin] .vFrnDKZM1hQ- .KE-CI3fCrt4- > .A44IVG2oXaA-:not(.s18-error) {
+    display: none;
+}
+
+/* the phone code, in the middle of its column */
+.vFrnDKZM1hQ- .u95III-ojfU- .Lw5H9Bgq0ww-.Lw5H9Bgq0ww- {
+    grid-area: code;
+    box-sizing: border-box;
+    display: block;
+    align-self: stretch;
+    width: 196px;
+    margin: 0;
+    margin-inline-start: auto;
+    padding-block: 2px 0;
+    padding-inline-start: 20px;
+    text-align: center;
+    border-inline-start: 1px solid var(--s18-sheet);
+}
+
+.vFrnDKZM1hQ- .Lw5H9Bgq0ww- ._17vA1ePJ-dw- {
+    justify-content: space-between;
+    height: 100%;
+}
+
+.vFrnDKZM1hQ- .Lw5H9Bgq0ww- ._17vA1ePJ-dw- .hYiUBswjB8E- {
+    width: 172px;
+    margin: 6px 0;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .Lw5H9Bgq0ww- .hYiUBswjB8E- :is(div, svg, img, canvas):not(.LoadingWrapper *) {
+    max-width: 100%;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .Lw5H9Bgq0ww- .hYiUBswjB8E- .WrkY9vjgO-o- {
+    box-sizing: border-box;
+    width: 172px;
+    height: 172px;
+    padding: 4px;
+}
+
+.vFrnDKZM1hQ- .Lw5H9Bgq0ww- :is(.l-m0O8YsKvg-, .l-m0O8YsKvg- *) {
+    padding: 0 !important;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+/* "can't sign in" and "new account": text at the left, button at the right */
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA-.Kv7QdVcb2UI- {
+    grid-area: more;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 237px;
+    gap: 8px 10px;
+    align-items: center;
+    width: auto;
+    margin-top: 16px;
+    padding-block: 15px 0;
+    padding-inline: 16px 8px;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+    text-align: end;
+    background: linear-gradient(var(--s18-end, 90deg), var(--s18-divider), var(--s18-sheet)) 100% 0 / calc(100% - 26px) 1px no-repeat;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA-::before {
+    content: "";
+    grid-column: 1;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA-[data-s18-help]::before {
+    content: attr(data-s18-help);
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA- ._0wUoYmLYupw-.Kv7QdVcb2UI- {
+    display: contents;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA- .V6VD9IECTcA- {
+    margin: 0;
+}
+
+.vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA- .aDxXoSR2-2M- {
+    display: block;
+    width: 100%;
+}
+
+/* ---- The other steps: codes, "confirm on your phone", errors ---- */
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM-._3M1tVbU6uAM-.rvRWTXNBcK4- {
+    justify-content: flex-start;
+    gap: 14px;
+    width: auto;
+    min-height: 0;
+    padding: 8px 24px 20px;
+    background: none;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .nr0J1UoEl8s-.nr0J1UoEl8s- {
+    flex: none;
+    min-width: 0;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .DJzHz8vrR58- {
+    align-items: stretch;
+    max-width: none;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .DJzHz8vrR58-[style] {
+    gap: 12px !important;
+}
+
+.vFrnDKZM1hQ- ._6uA-qQnXgqs- {
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- ._6uA-qQnXgqs- :is(.zS2JKIAoqLs-, .g2m1tomZf5Y-) {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- ._6uA-qQnXgqs- .g2m1tomZf5Y- {
+    color: var(--s18-text-hover);
+}
+
+.vFrnDKZM1hQ- :is(._8tHxNur8iVQ-, .riI5q82cESo-) {
+    box-sizing: border-box;
+    gap: 14px;
+    width: 100%;
+    max-width: none;
+    padding: 16px;
+    background: var(--s18-panel);
+    border: 1px solid var(--s18-almost-black);
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .riI5q82cESo- {
+    align-items: center;
+}
+
+.vFrnDKZM1hQ- .riI5q82cESo- img {
+    width: auto;
+    height: 64px;
+}
+
+.vFrnDKZM1hQ- .riI5q82cESo- .gjs7dr1G9B4- {
+    margin: 0;
+    padding: 0;
+    color: var(--s18-text);
+    font: 400 11px/15px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .SoYZJobaqlk-.SoYZJobaqlk- {
+    align-self: center;
+    gap: 6px;
+    max-width: none;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .SoYZJobaqlk-.SoYZJobaqlk- .KQdWHvm1kCY- {
+    box-sizing: border-box;
+    width: 36px;
+    height: 40px;
+    color: var(--s18-text-hover);
+    font: 400 20px var(--s18-font);
+    text-transform: uppercase;
+    border: 1px solid var(--s18-border);
+}
+
+.vFrnDKZM1hQ- .SoYZJobaqlk-.SoYZJobaqlk-.eQsO7wBQCBc- .KQdWHvm1kCY- {
+    width: 32px;
+}
+
+.vFrnDKZM1hQ- .SoYZJobaqlk- .KQdWHvm1kCY-:is(:hover, :focus) {
+    border-color: var(--s18-border-focus);
+}
+
+.vFrnDKZM1hQ- .SoYZJobaqlk-.faQ-XEuPsJg- .KQdWHvm1kCY- {
+    border-color: rgb(169, 72, 71);
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .A44IVG2oXaA- {
+    padding-bottom: 8px;
+    color: rgb(215, 90, 90);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- :is(._4cSRMvOczro-, .urTXd9G8cNM-, .tk1GT5on9gQ-) {
+    justify-content: center !important;
+    gap: 12px;
+    padding: 0;
+}
+
+.vFrnDKZM1hQ- :is(._4cSRMvOczro-, .urTXd9G8cNM-, .tk1GT5on9gQ-) :is(.EUZmbwRThEY-, .koI0X-poWGo-) {
+    color: var(--s18-text);
+    font: 400 11px/15px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- :is(._4cSRMvOczro-, .urTXd9G8cNM-, .tk1GT5on9gQ-) .zS2JKIAoqLs- {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .ik9s3tnOv3M-.ik9s3tnOv3M- {
+    color: var(--s18-text-hover);
+}
+
+.vFrnDKZM1hQ- .QDXFvQ1VRGs- {
+    width: auto;
+    height: 32px;
+    color: var(--s18-blue);
+}
+
+.vFrnDKZM1hQ- .iI4-KPYmClQ- {
+    width: auto;
+    height: 24px;
+    color: var(--s18-blue);
+}
+
+.vFrnDKZM1hQ- .iI4-KPYmClQ- [fill^="#"] {
+    fill: currentColor;
+}
+
+.vFrnDKZM1hQ- .iI4-KPYmClQ- [stroke^="#"] {
+    stroke: currentColor;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .FCVI1-X5QXI- {
+    gap: 8px;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .FCVI1-X5QXI- > div[style] {
+    padding-bottom: 0 !important;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .aDxXoSR2-2M- {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+    text-align: center;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .aDxXoSR2-2M- + .aDxXoSR2-2M- {
+    margin-top: -4px;
+}
+
+.vFrnDKZM1hQ- ._3M1tVbU6uAM- .aDxXoSR2-2M-:hover {
+    color: #fff;
+}
+
+.vFrnDKZM1hQ- :is(.eDuVIFYKU84-, ._3M1tVbU6uAM- .G3u-Es6yEe8-) {
+    color: var(--s18-text-hover);
+    font: 400 16px/20px var(--s18-font);
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- .sH-b0kW7QCY- {
+    margin: 0;
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+    text-align: start;
+}
+
+.vFrnDKZM1hQ- .z8NjGLKg3z0- {
+    justify-content: flex-end !important;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.vFrnDKZM1hQ- .z8NjGLKg3z0- button {
+    min-width: 92px;
+}
+
+.vFrnDKZM1hQ- .La0SBF0lXr0-.La0SBF0lXr0- {
+    bottom: 20px;
+    inset-inline: 24px auto;
+    padding: 0;
+    color: var(--s18-label2);
+    font: 400 11px/24px var(--s18-font);
+}
+
+/* ---- Several accounts on this PC. 2018 had no such page: avatars as in the old friends list, names always there ---- */
+
+.vFrnDKZM1hQ- :is(._2kR6F-RzxEw-, .KUQRRDck5ss-) {
+    flex: none;
+    padding: 8px 24px 20px;
+    background: none !important;
+}
+
+.vFrnDKZM1hQ- :is(._2kR6F-RzxEw-, .KUQRRDck5ss-) .-K9zwTpW3Rs- {
+    flex: none;
+    gap: 14px;
+    padding: 0;
+}
+
+.vFrnDKZM1hQ- .-K9zwTpW3Rs- .cLR-lHLFrhI-.cLR-lHLFrhI- {
+    width: 117px;
+    height: 35px;
+}
+
+.vFrnDKZM1hQ- .-K9zwTpW3Rs- .uB2Ff-dOA4E-.uB2Ff-dOA4E- {
+    flex: none;
+    gap: 8px;
+    margin: 0;
+    background: none;
+}
+
+.vFrnDKZM1hQ- .uB2Ff-dOA4E- .h64NzMgcDZQ-.h64NzMgcDZQ- {
+    padding: 0;
+    color: var(--s18-text-hover);
+    font: 400 16px/20px var(--s18-font);
+    text-align: start;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .J2EqT-H6LPA- {
+    align-items: stretch;
+    gap: 12px;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .J2EqT-H6LPA- .JP-uQ9bgt4Q- {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    gap: 12px 4px;
+    padding: 12px 8px;
+    background: var(--s18-panel);
+    border: 1px solid var(--s18-almost-black);
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.NYFwsUw3zBw- {
+    flex: none;
+    padding: 0;
+    cursor: default;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.NYFwsUw3zBw- * {
+    transition: none;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.NYFwsUw3zBw- .wgcVdagL2Lo-.wgcVdagL2Lo- {
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0;
+    background: none;
+    border: 2px solid var(--s18-online);
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+    transform: none !important;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.Rkk7CwqzO4E- .wgcVdagL2Lo-.wgcVdagL2Lo- {
+    border: 1px solid var(--s18-border);
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-:is(:hover, :focus-within) .wgcVdagL2Lo-.wgcVdagL2Lo- {
+    border-color: var(--s18-online-hover);
+    box-shadow: none;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .wgcVdagL2Lo- > img {
+    width: 48px !important;
+    height: 48px;
+    margin: 0;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .Rkk7CwqzO4E- .wgcVdagL2Lo- svg {
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    color: var(--s18-icon-colour);
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.NYFwsUw3zBw- .JDKRfeNuz4w-.JDKRfeNuz4w- {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    color: var(--s18-online);
+    font: 400 11px/14px var(--s18-font);
+    text-align: center;
+    text-overflow: ellipsis;
+    unicode-bidi: plaintext;
+    white-space: nowrap;
+    opacity: 1;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw- .wgcVdagL2Lo- + .JDKRfeNuz4w-.JDKRfeNuz4w- {
+    margin-top: 6px;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.NYFwsUw3zBw- .JDKRfeNuz4w-.AykEVOIpXsk-.AykEVOIpXsk-,
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.Rkk7CwqzO4E- .JDKRfeNuz4w-.JDKRfeNuz4w- {
+    color: var(--s18-label);
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.Rkk7CwqzO4E- .JDKRfeNuz4w-.JDKRfeNuz4w- {
+    white-space: normal;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .JP-uQ9bgt4Q- .NYFwsUw3zBw-.Rkk7CwqzO4E- .JDKRfeNuz4w-.AykEVOIpXsk-.AykEVOIpXsk- {
+    display: none;
+}
+
+/* the small menu button on an avatar */
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .wgcVdagL2Lo- ._7fYw6qDY6lY-._7fYw6qDY6lY- {
+    width: 18px;
+    height: 18px;
+    min-height: 0;
+    padding: 0;
+    background: var(--s18-almost-black);
+}
+
+/* the tick box stands in front of its text */
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .J2EqT-H6LPA- .QSsiXA-DiE8-.QSsiXA-DiE8- {
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .J2EqT-H6LPA- .QSsiXA-DiE8-.QSsiXA-DiE8-.QSsiXA-DiE8- {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .QSsiXA-DiE8-.QSsiXA-DiE8- > div {
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 0;
+}
+
+:is(.vFrnDKZM1hQ-, .GenericConfirmDialog) .QSsiXA-DiE8-.QSsiXA-DiE8- .ApdBYSq-TZo- {
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+/* "Change account" in the menu shows the same list in a small window */
+.GenericConfirmDialog .J2EqT-H6LPA- {
+    width: 432px;
+    max-width: 100%;
+}
+
+.GenericConfirmDialog .J2EqT-H6LPA- .Catu-Nc52Eg- {
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.GenericConfirmDialog .J2EqT-H6LPA- .Catu-Nc52Eg- .h7ttK49pfIk-.h7ttK49pfIk- {
+    color: var(--s18-text-hover);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.GenericConfirmDialog .J2EqT-H6LPA- .Catu-Nc52Eg- ._9t3IjTej7UM-._9t3IjTej7UM- {
+    color: var(--s18-label);
+    font: 400 11px/15px var(--s18-font);
+}
+
+/* ---- The four digits of an account ---- */
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- {
+    gap: 14px;
+    max-width: none;
+    margin: 0;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .yf1BJ3osw1c- {
+    justify-content: flex-start;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .yf1BJ3osw1c- a,
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .MvrKEnb-QTw- a {
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .yf1BJ3osw1c- a:hover,
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .MvrKEnb-QTw- a:hover {
+    color: #fff;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- ._4kL3Jwh4mnU- {
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 12px;
+    background: var(--s18-panel);
+    border: 1px solid var(--s18-almost-black);
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .S1XisX0vTzs-.S1XisX0vTzs- {
+    gap: 6px;
+    padding: 0;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .S1XisX0vTzs- ._0mxYUWq2pns-._0mxYUWq2pns- {
+    width: 48px;
+    height: 48px;
+    background: none;
+    border: 2px solid var(--s18-online);
+    box-shadow: none;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .S1XisX0vTzs- .eFvWykB8A2g-.eFvWykB8A2g- {
+    max-width: 130px;
+    overflow: hidden;
+    color: var(--s18-online);
+    font: 400 11px/14px var(--s18-font);
+    text-overflow: ellipsis;
+    unicode-bidi: plaintext;
+    white-space: nowrap;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .z--MqfFXHGY-.z--MqfFXHGY- {
+    padding: 0;
+    color: var(--s18-label);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .z--MqfFXHGY- .alJ2UYbPof8- {
+    margin-bottom: 6px;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .z--MqfFXHGY- .px0MxfgvC6s-.px0MxfgvC6s- {
+    padding-bottom: 6px;
+    color: rgb(215, 90, 90);
+    font: 400 11px/14px var(--s18-font);
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .z--MqfFXHGY- .px0MxfgvC6s- svg {
+    width: 14px;
+    height: 14px;
+    stroke: currentColor;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .z--MqfFXHGY- ._5pUdL1LIfcI-._5pUdL1LIfcI- {
+    box-sizing: border-box;
+    width: 120px;
+    height: 24px;
+    padding: 0 6px;
+    color: var(--s18-text);
+    font: 400 11px var(--s18-font);
+    background: none;
+    border: 1px solid var(--s18-border);
+    border-radius: 0;
+}
+
+.vFrnDKZM1hQ- .RVhQsi-dFOs- .MvrKEnb-QTw- {
+    align-items: flex-start;
+}
+
+html[dir="rtl"] .vFrnDKZM1hQ- .u95III-ojfU- .-iy7zxvavFA-.Kv7QdVcb2UI- {
+    background-position: 0 0;
+}

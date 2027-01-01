@@ -90,8 +90,16 @@
         return [+n[0], +n[1], +n[2], a];
     }
 
-    // role: "surface" (backgrounds, borders) or "text" (text, icons)
+    // role: "surface" (backgrounds, borders) or "text" (text, icons). Steam uses a few hundred colours thousands of times
+    const known = new Map();
     function old(text, role, hot) {
+        const key = `${role}${hot ? "!" : ""}${text}`;
+        let answer = known.get(key);
+        if (answer === undefined) known.set(key, answer = work(text, role, hot));
+        return answer;
+    }
+
+    function work(text, role, hot) {
         const c = parse(text);
         if (!c) return text;
         const [r, g, b, a] = c;

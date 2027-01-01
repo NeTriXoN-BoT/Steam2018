@@ -61,6 +61,11 @@
         },
         {
             "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/signin.css",
+            "TargetJs": "js/signin.js"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
             "TargetCss": "css/plugins.css"
         },
         {
@@ -80,6 +85,10 @@
         {
             "MatchRegexString": "https://store\\.steampowered\\.com/.*",
             "TargetCss": "css/store-new.css"
+        },
+        {
+            "MatchRegexString": "https://help\\.steampowered\\.com/.*",
+            "TargetCss": "css/help.css"
         },
         {
             "MatchRegexString": "https://steamcommunity\\.com/.*",

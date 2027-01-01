@@ -229,7 +229,7 @@
 
 .a6xH5atXYKg- {
     mix-blend-mode: normal;
-    -webkit-mask-image: linear-gradient(90deg, transparent 50px, #000 100px) !important;   /* the graph runs the same way in every language */
+    -webkit-mask-image: linear-gradient(var(--s18-end, 90deg), transparent 50px, #000 100px) !important;   /* the graph runs the same way in every language */
 }
 
 .a6xH5atXYKg- ._4Z4W0MDE81Q- {

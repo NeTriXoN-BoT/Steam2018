@@ -10,14 +10,16 @@ The pictures on this page are made with test pages: the players, play times and 
 ## What it covers
 
 - **Library**: narrow game list, Play box, achievements, DLC table, links and categories. VIEW buttons for details, list and grid. The small + adds columns such as last played, play time or size on disk, in the narrow list as well
-- **Downloads, settings, game properties, screenshots, backups, login, dialogs, menus**: laid out as they were then
+- **Start and login**: the small "Connecting Steam account" window, the old login form with today's QR code beside it, list of accounts, codes, creating an account
+- **Downloads, settings, game properties, screenshots, backups, dialogs, menus**: laid out as they were then
+- **News and offers at the start of Steam, server browser, system information, About Steam** and the other windows of the menus
 - **Newer windows** such as library filters, game notes, recordings and the export of clips: drawn with the old buttons, lists and menus
 - **Friends and chat** as of June 2018, with links, pictures, invitations and group chats
 - **Shop and community**: the narrow pages with the blue menu bar, dark menus and a matching search list
 - **Wishlist, cart, charts, news, categories**: layout and colours of the old shop
 - **Workshop and Community Market**: the old width and colours, search and tags at the right; pictures of an item also appear when YouTube is blocked
 - **In-game overlay** (Shift+Tab): the old start screen with clock, play times and boxes, words at the bottom, the old web browser window
-- **Big Picture**: dark blue and teal, with the old start page of big tiles, usable with a controller
+- **Big Picture**: dark blue and teal, with the old start page of big tiles, usable with a controller. Tick boxes, sliders, text fields, keyboard and the waiting sign of three bars as in 2018
 
 ![List view](images/list.png)
 ![Grid view](images/grid.png)
@@ -55,5 +57,5 @@ Extendium, HLTB for Steam, ProtonDB, Player Count, Size on Disk, Game Renamer, E
 Sizes, colours and wording follow the Steam client of June 2018 as closely as possible, and they are taken from it:
 
 - `css/friends-2018.css`, `css/store.css`, `css/community.css` and `css/narrow.css` carry values from the style files that Steam used in 2018, where today's differ from them.
-- The old wording in `js/layout.js` and `js/overlay.js` comes from Steam's own language files.
+- The old wording in `js/layout.js`, `js/overlay.js` and `js/signin.js` comes from Steam's own language files.
 - Pictures belonging to Valve are not included. The few that are needed are loaded from Steam's own servers.

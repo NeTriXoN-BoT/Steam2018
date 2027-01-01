@@ -1171,3 +1171,13 @@ body:has(> #CommunityTemplate) {
         background: rgba(0, 0, 0, .2);
     }
 }
+
+/* ---- Small repairs: the open page in a list of pages stands out, no number is cut off in the market ---- */
+.workshop_apps_paging_controls .workshop_apps_paging_pagelink.active {
+    color: #67c1f5;
+    text-decoration: underline;
+}
+
+.TfblJ5tKSxE- .Qhm6jOAQZog- > .NWgTAn1-iiQ-.IokSIloSPlA- {
+    white-space: normal;
+}

@@ -556,14 +556,6 @@ textarea.gray_bevel {
     background-color: #565658;
 }
 
-.gray_bevel input {
-    background-color: #565658;
-}
-
-.gray_bevel textarea {
-    background-color: #565658;
-}
-
 #package_header_container {
     background-color: #000;
     background: linear-gradient(var(--s18-end, 90deg), rgba(0,0,0,0.2) 0%,rgba(0,0,0,0.5) 100%);

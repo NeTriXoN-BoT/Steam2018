@@ -139,6 +139,13 @@
     const properties = label("#GameAction_GameProperties");
     if (properties) document.documentElement.style.setProperty("--s18-t-properties", JSON.stringify(" - " + properties.replace(/[.…]+$/, "")));
 
+    // windows that show a page of the shop, and "Launching ...": the title stands in their title bar
+    const named = setInterval(() => {
+        const bar = document.querySelector(".PopupFullWindow:has(.OHqriWEZ3J0-, .KU1edsursY8-, .Db-Xi7a0MOA-) > .TitleBar");
+        if (bar && document.title) { bar.dataset.s18Title = document.title; clearInterval(named); }
+    }, 100);
+    setTimeout(() => clearInterval(named), 5000);
+
     // the install window, when it is a window of its own
     const space = label("#AppDetails_SectionTitle_DiskSpaceRequired");
     if (space) document.documentElement.style.setProperty("--s18-t-space", JSON.stringify(space));
