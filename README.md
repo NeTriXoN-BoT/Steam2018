@@ -10,7 +10,7 @@ The pictures on this page are made with test pages: the players, play times and 
 ## What it covers
 
 - **Library**: narrow game list, Play box, achievements, DLC table, links and categories. VIEW buttons for details, list and grid. The small + adds columns such as last played, play time or size on disk, in the narrow list as well
-- **Start and login**: the small "Connecting Steam account" window, the old login form with today's QR code beside it, list of accounts, codes, creating an account
+- **Login**: the old login form with today's QR code beside it, list of accounts, codes, creating an account, and the small "Connecting Steam account" window while Steam signs in
 - **Downloads, settings, game properties, screenshots, backups, dialogs, menus**: laid out as they were then
 - **News and offers at the start of Steam, server browser, system information, About Steam** and the other windows of the menus
 - **Newer windows** such as library filters, game notes, recordings and the export of clips: drawn with the old buttons, lists and menus
@@ -41,6 +41,7 @@ The pictures on this page are made with test pages: the players, play times and 
 
 - Works with every interface scaling and window size.
 - Works in every language of Steam. Arabic is mirrored, as in Steam itself. The few words of the theme's own follow the old client, and are newly written for the languages it did not have.
+- The picture with the Steam logo that Steam shows before anything else belongs to the program itself, a theme cannot change it. With a saved login it is all you see until the main window opens.
 - If Steam changes a part the theme builds by itself, such as the start screen of the overlay, today's version of that part is shown instead.
 - The menus and the search list of the shop are dark. In 2018 they were light, which dazzles with everything the shop puts there today.
 - Made and tested on Windows. Nothing in it depends on Windows, and without Arial it uses Liberation Sans or Steam's own font, but it has not been tried on Linux yet.
