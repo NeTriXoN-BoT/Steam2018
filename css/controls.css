@@ -187,6 +187,28 @@ body,
     opacity: 1 !important;
 }
 
+/* square buttons with nothing but a picture: the room for text would make them wider and push the picture aside */
+.DialogButton:is(.GOkSOjcE7hg-, .g17Ur8b3VkI-, .-L5exGP0mq4-, .jw8-WhY-s4c-, .zX5BnFi-hN0-, .Nf22S07W1u0-, .oS2xC2W9-AI-, ._0vkQVGP3AdU-,
+    .kmrRbiQnYZU-, .LbRlB7uJ82k-, .sZiLsyGMxkU-, .JLUTvujoPE4-, .gvuBWdwg-mI-, .oBYoSZy2Olg-, .m6hFwQSjc5s-, ._4-L4yT94l7s-, .uovoG-49-aA-,
+    .bWixMx68CWM-, .VSdq9NebNCc-, .wx-76l-3D3s-, .ClearHotKeyButton),
+:is(.oeghmCoSTd8-, .kWmpNwJ92-k-, .AuyF-O4X-Rs-, .TxzArhnTYjU-, .T3QZ9UjxMhk-, .OEdv4TCAhEw-) .DialogButton:not(._5QrKjkgDQ0Y-) {
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+}
+
+:is(.oeghmCoSTd8-, .kWmpNwJ92-k-, .TxzArhnTYjU-) .DialogButton {
+    display: inline-flex;
+}
+
+:is(.oeghmCoSTd8-, .TxzArhnTYjU-) .DialogButton {
+    padding: 0 5px !important;
+}
+
+.DialogButton._4-L4yT94l7s- {
+    padding: 12px !important;
+}
+
 /* ---- Text boxes ---- */
 
 .DialogInput,
@@ -441,6 +463,75 @@ input[type="radio"]:is(:hover, :focus-visible) {
 input[type="radio"]:disabled {
     border-color: #4a4a4a;
     opacity: 0.6;
+}
+
+/* Steam draws two kinds of its own: the choice in "Game Recording" and the one between two cloud saves */
+.lTCTwzSuWec- .geY4Y2WGjNE-,
+.sJu3jJpf1YM-,
+.sJu3jJpf1YM-:hover {
+    box-sizing: border-box;
+    flex: none;
+    width: 15px;
+    height: 15px;
+    background: center no-repeat;
+    border: 1px solid #999;
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+.lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI-,
+._0GEcBDgbbpg- .sJu3jJpf1YM-,
+._0GEcBDgbbpg- .sJu3jJpf1YM-:hover {
+    background: var(--s18-i-radio) center no-repeat;
+    border: 1px solid #999;
+    box-shadow: none;
+}
+
+.lTCTwzSuWec-:is(:hover, :focus-visible) .geY4Y2WGjNE- {
+    border-color: #b4b4b4;
+}
+
+/* plain lines of text next to the ring, no boxes around them */
+.HkSmMtIuMqI- {
+    gap: 2px;
+}
+
+.lTCTwzSuWec-,
+.lTCTwzSuWec-.wUV6ipJKOzY- {
+    gap: 8px;
+    padding: 6px 40px 6px 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+.lTCTwzSuWec- .geY4Y2WGjNE- {
+    margin: 0;
+}
+
+.lTCTwzSuWec- .HBoQhL-6o2c- .EuXRWFfTTiU- {
+    color: var(--s18-text);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+}
+
+.lTCTwzSuWec-:is(:hover, .wUV6ipJKOzY-) .HBoQhL-6o2c- .EuXRWFfTTiU- {
+    color: #fff;
+}
+
+.lTCTwzSuWec- .HBoQhL-6o2c- .gxf2EZ21nhE- {
+    gap: 6px;
+    margin-top: 3px;
+    color: var(--s18-label);
+    font-size: 11px;
+    line-height: 15px;
+}
+
+/* Steam writes this weight into the page itself in places; with Arial it would be "Arial Black" */
+[style*="font-weight: 800"],
+[style*="font-weight: 900"] {
+    font-weight: 700 !important;
 }
 
 /* ---- CheckButton and ListPanelCheckBox ----

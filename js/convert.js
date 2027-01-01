@@ -61,7 +61,7 @@
 
     const HOT = /:hover|:active|:focus|gpfocus|\.active|\.Active|[Ss]elected/;
     const SKIP_MEDIA = /prefers-contrast|forced-colors/;
-    const WORTH = /#[0-9a-f]{3}|rgb|radius|Motiva|letter-spacing/i;
+    const WORTH = /#[0-9a-f]{3}|rgb|radius|Motiva|letter-spacing|font-weight: [89]00/i;
     const COLOUR = /#[0-9a-f]{3,8}\b|rgba?\([^()]*\)/gi;
 
     function between(scale, y) {
@@ -156,6 +156,8 @@
     function convertValue(name, value, hot) {
         if (/radius/.test(name)) return /%|999|9001/.test(value) || value === "0px" ? value : "0px";
         if (big && /font-family|letter-spacing/.test(name)) return value;
+        // heavier than bold is another font with Arial ("Arial Black"), much wider than anything in the old client
+        if (name === "font-weight") return !big && /^[89]00$/.test(value) ? "700" : value;
         if (name === "font-family") return value.replace(/"?Motiva Sans"?.*$/, FONT);
         if (name === "letter-spacing") return /^-/.test(value) ? value : "normal";
         if (value.includes("url(")) {
@@ -170,8 +172,10 @@
         if (!WORTH.test(before)) return 0;
         const hot = HOT.test(rule.selectorText || "");
         let changed = 0;
+        // a dot or a ring (as wide as high, and rounded up to its middle) stays round
+        const side = parseFloat(rule.style.width), round = side > 0 && rule.style.width === rule.style.height && /px$/.test(rule.style.width) && parseFloat(rule.style.borderTopLeftRadius) >= side / 2;
         const after = declarations(before).map(([name, value]) => {
-            const next = convertValue(name, value, hot);
+            const next = round && /radius/.test(name) ? "50%" : convertValue(name, value, hot);
             if (next !== value) changed++;
             return `${name}: ${next}`;
         }).join("; ");

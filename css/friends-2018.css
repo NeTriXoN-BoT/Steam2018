@@ -477,8 +477,11 @@
     margin-inline-end: 24px;
     margin-inline-start: 24px;
     box-shadow: rgb( 0, 0, 0 ) 0px 0px 4px inset;
-    background: radial-gradient( 128px 128px at 20% 50%, rgb( 29, 168, 52 ) 0%, rgba( 27, 28, 32, 0 ) 100% );
-    background-color: rgb( 27, 28, 32 );
+    background: rgb( 27, 28, 32 ) radial-gradient( 128px 128px at 20% 50%, rgb( 29, 168, 52 ) 0%, rgba( 27, 28, 32, 0 ) 100% ) -190px 0 / 256px 128px no-repeat;
+}
+
+.friendsui-container .ChatMessageEntryVoice.Active {
+    background-position: 0 0;
 }
 
 .friendsui-container .ChatMessageEntryVoice .activeVoicePushToTalk {

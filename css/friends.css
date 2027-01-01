@@ -61,7 +61,8 @@ html.friendsui-container .chatWindow .chatEntry {
     padding-inline: 10px 6px;
 }
 
-.chatWindow .chatEntry form {
+/* the room under the row belongs to the row itself, so everything in it is 50 high */
+.chatWindow .chatEntry > :not(.chatUploadContainer) {
     margin-bottom: 0;
 }
 
@@ -168,8 +169,37 @@ html.friendsui-container .chatWindow .chatEntry {
     stroke: rgb(255, 255, 255);
 }
 
-.chatWindow .chatEntry .kzKCSSWaRZ4-:is(.KRQYA30hbUE-, ._1zsmA-mI3cU-):not(:hover, :focus) svg {
+.chatWindow .chatEntry .kzKCSSWaRZ4-:is(.KRQYA30hbUE-, ._1zsmA-mI3cU-):not(:hover, :focus) svg,
+.chatWindow .chatEntry .VoiceToggle.Inactive:not(:hover, :focus) svg {
     color: rgb(132, 146, 164);
+}
+
+/* the smiley hangs in a box of text and would sit too high */
+.chatWindow .chatEntry ._1zsmA-mI3cU- > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chatWindow .chatEntry:not(.compactView) .SVGIcon_Submit {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+}
+
+.chatWindow .chatEntry:not(.compactView) .KRQYA30hbUE- svg {
+    width: 26px;
+    height: 26px;
+}
+
+.chatWindow .chatEntry:not(.compactView) .VoiceToggleIconCtn svg {
+    width: 28px;
+    height: 28px;
+    margin: 0;
+}
+
+.chatWindow .chatEntry .VoiceToggle.Active:not(:hover, :focus) svg {
+    color: rgb(200, 241, 194);
 }
 
 /* ---- Windows such as "Create a new chat" ---- */

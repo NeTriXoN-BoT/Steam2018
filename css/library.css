@@ -686,6 +686,102 @@
     inset-inline-end: 3px;
 }
 
+/* ---- The filter panel: drawn like the menus, with the drop-down lists of the settings ---- */
+
+.jMO7czlJARs- .CZ3RkTDychM- .ANKP1tSFLB0- .FUKKf8hvFls- {
+    inset-inline-start: 21px;
+    color: var(--s18-text2);
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu) 140px) var(--s18-menu);
+    border: 1px solid var(--s18-menu-border);
+    border-radius: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* the little bridge between the button and the panel */
+.jMO7czlJARs- .CZ3RkTDychM- .ANKP1tSFLB0-::before {
+    display: none;
+}
+
+.yayQUvZlsGE- {
+    padding: 10px 16px 12px;
+}
+
+.yayQUvZlsGE- .cwl6-3b5GoI- {
+    margin-bottom: 10px;
+}
+
+.yayQUvZlsGE- .z4fNsCaK-Mc- .MYcc8hqNR6Q- {
+    color: var(--s18-blue);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 18px;
+}
+
+.yayQUvZlsGE- .RyboHMgwn9g- {
+    margin-block: 3px;
+    font-size: 11px;
+}
+
+.yayQUvZlsGE- .RyboHMgwn9g- .DialogDropDown {
+    justify-content: space-between;
+    min-height: 22px;
+    height: auto;
+    padding: 0 !important;
+    letter-spacing: 0;
+    font-weight: 400;
+}
+
+.yayQUvZlsGE- .RyboHMgwn9g- .DialogDropDown .DialogDropDown_CurrentDisplay {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 4px 8px;
+    line-height: 14px;
+    white-space: normal;
+    text-align: start;
+    border-radius: 0;
+}
+
+.yayQUvZlsGE- .RyboHMgwn9g- .DialogDropDown .DialogDropDown_Arrow {
+    top: 0;
+    width: 20px;
+    height: 22px;
+    padding: 0;
+}
+
+/* a list with something chosen: the blue of a chosen entry */
+.yayQUvZlsGE- .RyboHMgwn9g-.yMYyx7RJJc8- .DialogDropDown {
+    color: #fff !important;
+    background: linear-gradient(var(--s18-launch-top), var(--s18-launch)) !important;
+}
+
+.yayQUvZlsGE- #accessibility-features {
+    margin-top: 12px;
+}
+
+.yayQUvZlsGE- .IwvYaa2QPis- {
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.yayQUvZlsGE- .IwvYaa2QPis- :is(.BsjSXVzcCRM-, .KsW0Fshm0Z4-) {
+    box-sizing: border-box;
+    height: 24px;
+    min-height: 0;
+    margin: 0;
+    padding: 0 10px;
+    line-height: 24px;
+}
+
+/* names typed for tags and friends open a list under the field */
+.yayQUvZlsGE- .z4fNsCaK-Mc-.uph3qUbMHZg- .AM7G1wsT7RI- {
+    background: var(--s18-menu);
+    border: 1px solid var(--s18-menu-border);
+    border-radius: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
 /* ---- Panels for the list and grid views (js/layout.js) ---- */
 
 .s18-panel {
