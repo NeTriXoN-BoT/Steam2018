@@ -5,10 +5,13 @@ What Steam has added since then stays in place and works. It is drawn in the old
 
 ![Library with the page of a game](images/library.png)
 
+The pictures on this page are made with test pages: the players, play times and achievements in them are made up.
+
 ## What it covers
 
 - **Library**: narrow game list, Play box, achievements, DLC table, links and categories. VIEW buttons for details, list and grid. The small + adds columns such as last played, play time or size on disk, in the narrow list as well
 - **Downloads, settings, game properties, screenshots, backups, login, dialogs, menus**: laid out as they were then
+- **Newer windows** such as library filters, game notes, recordings and the export of clips: drawn with the old buttons, lists and menus
 - **Friends and chat** as of June 2018, with links, pictures, invitations and group chats
 - **Shop and community**: the narrow pages with the blue menu bar, dark menus and a matching search list
 - **Wishlist, cart, charts, news, categories**: layout and colours of the old shop
@@ -46,8 +49,12 @@ These are drawn to match. None of them is needed.
 
 Extendium, HLTB for Steam, ProtonDB, Player Count, Size on Disk, Game Renamer, Easy Restart / Reload for Steam, Taskbar Download progress
 
-## Where the look comes from
+## What comes from Valve
 
-Sizes, colours and wording follow the Steam client of June 2018 as closely as possible. Pictures belonging to Valve are not included; the few that are needed are loaded from Steam's own servers.
+Sizes, colours and wording follow the Steam client of June 2018 as closely as possible, and they are taken from it:
+
+- `css/friends-2018.css`, `css/store.css`, `css/community.css` and `css/narrow.css` carry values from the style files that Steam used in 2018, where today's differ from them.
+- The old wording in `js/layout.js` and `js/overlay.js` comes from Steam's own language files.
+- Pictures belonging to Valve are not included. The few that are needed are loaded from Steam's own servers.
 
 This is a fan project. It is not made, checked or supported by Valve. Steam and the Steam logo are trademarks of Valve Corporation.
