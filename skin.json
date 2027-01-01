@@ -78,6 +78,10 @@
             "TargetCss": "css/narrow.css"
         },
         {
+            "MatchRegexString": "https://store\\.steampowered\\.com/.*",
+            "TargetCss": "css/store-new.css"
+        },
+        {
             "MatchRegexString": "https://steamcommunity\\.com/.*",
             "TargetCss": "css/community.css"
         },

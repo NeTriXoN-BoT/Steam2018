@@ -11,6 +11,7 @@ What Steam has added since then stays in place and works. It is drawn in the old
 - **Downloads, settings, game properties, screenshots, backups, login, dialogs, menus**: laid out as they were then
 - **Friends and chat** as of June 2018, with links, pictures, invitations and group chats
 - **Shop and community**: the narrow pages with the blue menu bar, dark menus and a matching search list
+- **Wishlist, cart, charts, news, categories**: layout and colours of the old shop
 - **Workshop and Community Market**: the old width and colours, search and tags at the right; pictures of an item also appear when YouTube is blocked
 - **In-game overlay** (Shift+Tab): the old start screen with clock, play times and boxes, words at the bottom, the old web browser window
 - **Big Picture**: dark blue and teal, with the old start page of big tiles, usable with a controller
