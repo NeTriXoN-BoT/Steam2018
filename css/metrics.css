@@ -1503,6 +1503,8 @@ html[dir="rtl"] .Qz0frAUxmsA-::after {
 /* names of games and numbers with their unit are read from left to right: "4.2 GB" and "Good!", not "GB 4.2" and "!Good" */
 html[dir="rtl"] :is(.UKRxXJKPRQ4-, .uW-1BQoyNPM-, ._2a1N51LfkC0-, ._9VZ4D8zFSsU-, .sYRZ1aKuhKk-, .GTPWjQJhCws-, .jzhiXsy5C-8-, .mf0Opmkrs5Y-, ._36OzmTZ5Kwo-),
 html[dir="rtl"] ._1AOe7sZG5s0- > div,
+html[dir="rtl"] .s18-list-row > *,
+html[dir="rtl"] .s18-list-group > *,
 html[dir="rtl"] .YLKRbLP83xg- > span {
     unicode-bidi: plaintext;
     text-align: right;
