@@ -713,3 +713,102 @@ input[type="range"]:focus-visible, ._0hkFFtEKd8o- .GQmysqJfjG0-:focus-visible,
     outline: 1px dotted var(--s18-border-focus);
     outline-offset: 1px;
 }
+
+/* ---- The card next to a game under the mouse: the ground and the lines of a menu, no glow ---- */
+
+.Gh-km6u37dw- {
+    font-family: var(--s18-font);
+    background: linear-gradient(var(--s18-menu-top), var(--s18-menu) 140px) var(--s18-menu);
+    border: 1px solid var(--s18-menu-border);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .5);
+}
+
+.Gh-km6u37dw- .LF4RkzAfJk8- {
+    display: none;
+}
+
+.Gh-km6u37dw- .cHB7mF6FWdI- {
+    padding: 7px 9px 5px;
+}
+
+.Gh-km6u37dw- .f8-kRcMQZDY- {
+    margin: 0;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-shadow: none;
+}
+
+.Gh-km6u37dw- .WQSNLMBAcS4- {
+    padding: 3px 9px 7px;
+    background: none;
+}
+
+.Gh-km6u37dw- .re4ohiPMGBM- {
+    margin: 0;
+}
+
+.Gh-km6u37dw- :is(.LgJvkcFO7Kg-, .x-mHpamaz3s-) {
+    display: none;
+}
+
+.Gh-km6u37dw- .re4ohiPMGBM- .DsTCiJcfutU- {
+    color: var(--s18-ingame);
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: none;
+}
+
+.Gh-km6u37dw- .T22rEp1mxQc- {
+    min-height: 0;
+    margin: 0;
+    padding: 0 9px 6px;
+    color: var(--s18-label);
+    font-size: 11px;
+    text-transform: none;
+}
+
+.Gh-km6u37dw- .T22rEp1mxQc- .k7RpIA-pUaI- {
+    padding: 0;
+    color: var(--s18-text);
+}
+
+.Gh-km6u37dw- .eGkTudieMBU- ._01i--wSznN0- {
+    color: var(--s18-updating);
+}
+
+.Gh-km6u37dw- .PjuITIqHhZs- {
+    width: 100%;
+    margin: 0;
+    padding: 5px 9px 7px;
+    color: var(--s18-text);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: normal;
+    border-radius: 0;
+    border-top: 1px solid var(--s18-menu-border);
+}
+
+.Gh-km6u37dw- .PjuITIqHhZs- .UW02jJULOQ8- {
+    color: var(--s18-label);
+}
+
+.Gh-km6u37dw- ._2DCXwDq5l1U- {
+    align-self: stretch;
+    width: auto;
+    margin: 0 9px 7px;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+}
+
+.Gh-km6u37dw- ._2DCXwDq5l1U- .uKLmAQr6or0- {
+    width: 100%;
+}
+
+.Gh-km6u37dw- ._2DCXwDq5l1U- :is(.MlTbBnbpYgA-, .KUQZo3jhAVk-) {
+    margin: 2px 0;
+    color: var(--s18-updating);
+    font-size: 11px;
+}

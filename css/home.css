@@ -42,3 +42,235 @@
     color: var(--s18-label);
     font-family: var(--s18-font);
 }
+
+/* ---- Ground of the start page and of collections: that of the list and grid view ("CGamesListPanel") ---- */
+
+.O6-bj2KvXcU- :is(._4jbG0oe2QO4-, .rOIqmU9Ripo-),
+.Library > :is(._4jbG0oe2QO4-, .rOIqmU9Ripo-) {
+    background: linear-gradient(var(--s18-dialog), var(--s18-almost-black) 432px) var(--s18-almost-black) fixed !important;
+}
+
+.eEyAzyXoyfA- {
+    padding: 18px 18px 0;
+    border: 0;
+    border-radius: 0;
+}
+
+/* ---- Headings of the shelves and of a collection: the grey bar of the downloads page ---- */
+
+.UFY-KpUxpp8- {
+    border-radius: 0;
+}
+
+.MhmN-N-2kUI-,
+.eEyAzyXoyfA- .S1sm-CydlyA- {
+    height: 20px;
+    margin-bottom: 10px;
+    padding: 0 8px;
+    color: var(--s18-text);
+    font-size: 12px;
+    background: linear-gradient(90deg, var(--s18-border-disabled), transparent);
+    border: 0;
+}
+
+.MhmN-N-2kUI- .tG7qCineEyU-,
+.eEyAzyXoyfA- .S1sm-CydlyA- .UAe3NP5ClVg- {
+    background: none !important;
+}
+
+.MhmN-N-2kUI- .TgdDNgcqsfs- {
+    top: 3px;
+}
+
+.MhmN-N-2kUI- .HgAA6kqj8wo- .DialogDropDown {
+    height: 20px;
+    min-height: 0;
+    padding: 0 !important;
+    color: #fff;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.MhmN-N-2kUI- .HgAA6kqj8wo- .DialogDropDown_CurrentDisplay,
+.eEyAzyXoyfA- .S1sm-CydlyA- ._-5DvQLwqgoA- {
+    color: #fff;
+    font-family: var(--s18-font);
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: normal;
+    line-height: 20px;
+    text-transform: uppercase;
+}
+
+.MhmN-N-2kUI- .HgAA6kqj8wo- .eTbKA3iv-Tg-,
+.eEyAzyXoyfA- .S1sm-CydlyA- .twqiWHenKiY- {
+    color: var(--s18-label);
+    font-size: 12px;
+}
+
+/* open and close, scroll: plain arrows */
+.MhmN-N-2kUI- .zpLV94fNZcw-,
+.MhmN-N-2kUI- .zpLV94fNZcw-:hover {
+    width: 20px;
+    height: 20px;
+    background: none;
+    border-radius: 0;
+}
+
+.MhmN-N-2kUI- .zpLV94fNZcw- svg {
+    width: 9px;
+    height: 9px;
+    margin: 6px;
+}
+
+.MhmN-N-2kUI- .mKdoxb-zfGs- :is(.tcEmxHLqot4-, .gDJF5-pbbZo-) {
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    margin: 0;
+}
+
+.MhmN-N-2kUI- .mKdoxb-zfGs- svg {
+    width: 10px;
+    height: 10px;
+}
+
+.Ga0gQQGsqjc- ._8uPv4QfHqkk- {
+    color: var(--s18-label2);
+    font-family: var(--s18-font);
+    font-size: 11px;
+    font-weight: normal;
+}
+
+/* ---- Games: flat pictures with the shadow of the grid, a light edge above and below under the mouse ---- */
+
+._8yMpZzQWXLQ-:is(.z2w0io9VnaI-, .re--XmnlWwQ-, .cUWn6mHqcFQ-) {
+    border: 0;
+    border-radius: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .7);
+    transform: none !important;
+    transition: none;
+}
+
+.gk1GWMw9Zas- ._8yMpZzQWXLQ-:is(.z2w0io9VnaI-, .re--XmnlWwQ-, .cUWn6mHqcFQ-):hover {
+    filter: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .7), 0 -4px 4px -2px rgba(229, 228, 220, .45), 0 4px 4px -2px rgba(229, 228, 220, .45);
+}
+
+._8yMpZzQWXLQ- .v5XBFr0lxVs- {
+    display: none;
+}
+
+/* ---- Collections: a flat sheet of pictures with the name on a dark strip ---- */
+
+.wtOWS2NgsTY- {
+    overflow: hidden;
+    background: var(--s18-dialog);
+    border: 0;
+    border-radius: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .7);
+    transition: none;
+}
+
+.wtOWS2NgsTY-:hover {
+    overflow: visible;
+    background: var(--s18-dialog);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .7), 0 -4px 4px -2px rgba(229, 228, 220, .45), 0 4px 4px -2px rgba(229, 228, 220, .45);
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- {
+    overflow: hidden;
+    perspective: none;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- .uLbFNhoUMEU- {
+    display: none;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- ._4ByDzyItVCc- {
+    inset: 0 !important;
+    display: block;
+    mask-image: none;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- .ucQ3x1tYC3g- {
+    width: 100%;
+    margin: 0;
+    transform: none !important;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- .GBn9G-eD8p0- {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    transform: none !important;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- .eI0lRW-S0TA- {
+    width: auto !important;
+    margin: 0;
+    filter: brightness(.75) !important;
+    border: 0;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+.wtOWS2NgsTY-:hover .pHJzrOSjRdY- .eI0lRW-S0TA- {
+    filter: none !important;
+}
+
+.wtOWS2NgsTY- .pHJzrOSjRdY- .eI0lRW-S0TA- img {
+    display: block;
+    width: 100%;
+}
+
+.wtOWS2NgsTY- .H2XNQHgdejE- {
+    bottom: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 6px;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 7px 9px;
+    color: #fff;
+    font-family: var(--s18-font);
+    font-size: 13px !important;
+    font-weight: normal;
+    letter-spacing: normal !important;
+    text-align: start;
+    text-shadow: none;
+    text-transform: none;
+    background: rgba(22, 25, 28, .9);
+}
+
+.wtOWS2NgsTY- .H2XNQHgdejE- .Lxnj-N2Ior8- {
+    color: var(--s18-label);
+    font-size: 13px !important;
+}
+
+/* the one that makes a new collection */
+.wtOWS2NgsTY-._74Mly2HX940- {
+    align-items: center;
+    background: none;
+    border: 1px solid var(--s18-border);
+    box-shadow: none;
+}
+
+.wtOWS2NgsTY-._74Mly2HX940-:hover {
+    background: var(--s18-focus);
+}
+
+.wtOWS2NgsTY-._74Mly2HX940- .FlcH9NDFhPw- {
+    position: static;
+    margin: 0 0 24px;
+    color: var(--s18-label);
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.wtOWS2NgsTY-._74Mly2HX940- .H2XNQHgdejE- {
+    justify-content: center;
+    text-align: center;
+    background: none;
+}
