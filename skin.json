@@ -94,6 +94,14 @@
             "TargetJs": "js/workshop.js"
         },
         {
+            "MatchRegexString": "https://(?:store\\.steampowered|steamcommunity)\\.com/.*",
+            "TargetCss": "css/news-post.css"
+        },
+        {
+            "MatchRegexString": "^(?!https?:).*",
+            "TargetCss": "css/news-post.css"
+        },
+        {
             "MatchRegexString": "^SP Overlay",
             "TargetCss": "css/overlay.css",
             "TargetJs": "js/overlay.js"

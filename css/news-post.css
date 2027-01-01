@@ -1,0 +1,231 @@
+/* One news post, in the shop, in the community and in the library: the "newsPostBlock" of news.css from June 2018,
+   670 for the text and 238 at the right. Steam uses the same parts in all three places.
+   "#s18" is nowhere on the page: it only makes these rules count more than Steam's own, which come later. */
+
+:is(.FCDwJOWV1GM-, #s18) {
+    background: #1b2838;
+
+    /* the picture at the top stays, without the blurred copy behind it */
+    .PJL3cTty0Ls-,
+    .-wy0zbfIpXg-,
+    .V-UPj6R9FQU- {
+        display: none;
+    }
+
+    .ZUZG5K1lErM- {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 964px;
+        height: auto;
+        margin: 16px auto 0;
+        padding-inline: 12px;
+    }
+
+    .q7dZi0jYxLw- {
+        position: relative;
+        height: 220px;
+        overflow: hidden;
+    }
+
+    .q7dZi0jYxLw- .zU-vHqqb-eQ- {
+        inset: 0;
+        max-width: none;
+        height: 100%;
+        max-height: none;
+        background-position: center;
+    }
+
+    ._4OTq0--XlTY- {
+        box-sizing: border-box;
+        max-width: 964px;
+        min-height: 0;
+        margin: 0 auto;
+        padding-inline: 12px;
+        background: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .bD0kY0dKy3k- {
+        padding: 14px 0 0;
+    }
+
+    .HWbJ1A3y1Vk- {
+        padding-inline: 0 24px;
+    }
+
+    ._3wNjVve5vqc- {
+        color: #fff;
+        font-size: 24px;
+        font-weight: 300;
+        line-height: 29px;
+    }
+
+    .ay-K0NBOIuc- {
+        color: #8f98a0;
+        font-size: 14px;
+        font-weight: normal;
+        line-height: 19px;
+    }
+
+    .EventDetailsBody {
+        color: #c6d4df;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 19px;
+    }
+
+    .EventDetailsBody .JHqvAwJwrJY- {
+        color: inherit;
+    }
+
+    .EventDetailsBody a {
+        color: #c6d4df;
+        text-decoration: underline;
+    }
+
+    .EventDetailsBody a:hover {
+        color: #66c0f4;
+    }
+
+    .EventDetailsBody :is(h1, h2, h3) {
+        color: #67c1f5;
+        font-weight: 300;
+    }
+
+    /* what stands at the right */
+    :is(.iv48xfQdA94-, .kSHlVJTPUms-) {
+        color: #56707f;
+        font-size: 11px;
+        font-weight: normal;
+        letter-spacing: normal;
+    }
+
+    ._5q65CKymFcE- {
+        color: #c7d5e0;
+        font-size: 13px;
+        letter-spacing: normal;
+        text-transform: none;
+    }
+
+    .ghYXSqVPJ-U-,
+    .ghYXSqVPJ-U- img,
+    .rfhpla0PGMA- {
+        border-radius: 0;
+    }
+
+    .CarouselBtnLeft,
+    .CarouselBtnRight {
+        border-radius: 0;
+    }
+}
+
+/* several posts below one another: in the community and when a news item is opened in the library */
+
+:is(body.events_listing, #s18) {
+    background: #1b2838;
+
+    ._63S-hd0G758- {
+        background: #171a21;
+    }
+
+    .CI7Kfj6g0IA- {
+        display: none;
+    }
+}
+
+:is(.zMH1K8bigkM-, #s18) {
+    max-width: 670px;
+    background: rgba(0, 0, 0, .2);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+
+    .V-UPj6R9FQU-,
+    .zU-vHqqb-eQ-.u0Scnt9OeIA- {
+        display: none;
+    }
+
+    :is(.b5t8fHKcG3c-, .zU-vHqqb-eQ-) {
+        border-radius: 0;
+    }
+
+    .bD0kY0dKy3k- {
+        padding: 14px 16px 10px;
+        background: none;
+        border: 0;
+        box-shadow: none;
+    }
+
+    ._3wNjVve5vqc- {
+        margin-top: 4px;
+        color: #fff;
+        font-size: 24px;
+        font-weight: 300;
+        line-height: 29px;
+    }
+
+    a._3wNjVve5vqc-:hover {
+        color: #66c0f4;
+    }
+
+    .KwOhtU9RR3w- {
+        color: #67c1f5;
+        font-size: 11px;
+        font-weight: normal;
+        letter-spacing: normal;
+    }
+
+    :is(.Z-QZHH73ytw-, .wTXCXrhlyX8-) {
+        color: #8f98a0;
+        font-size: 11px;
+        font-weight: normal;
+    }
+
+    .JHqvAwJwrJY- {
+        color: #c6d4df;
+    }
+
+    /* thumbs, comments, share */
+    .hZ-dKtI-DOE- {
+        padding: 10px 16px;
+        background: rgba(0, 0, 0, .2);
+        border: 0;
+        box-shadow: none;
+    }
+
+    .hZ-dKtI-DOE- > div,
+    .hZ-dKtI-DOE- :is(._48uVrbfJQEM-, .Lt6SJZ-PR1A-),
+    .hZ-dKtI-DOE- .vmIVedNuofw- {
+        padding-block: 0;
+        background: none;
+        border-radius: 0;
+    }
+
+    :is(.OobKWZLrT2Q-, .zoD9wRMnlzg-) {
+        color: #67c1f5;
+        font-size: 14px;
+        font-weight: normal;
+    }
+
+    .yYL-OrX9PtQ- {
+        height: 30px;
+        color: #67c1f5;
+        background: rgba(103, 193, 245, .2);
+        border-radius: 2px;
+        box-shadow: none;
+    }
+
+    .yYL-OrX9PtQ- .x25qTcshK-4- {
+        color: #67c1f5;
+        font-weight: normal;
+    }
+
+    .yYL-OrX9PtQ-:hover {
+        background: linear-gradient(-60deg, #417a9b 5%, #67c1f5 95%);
+    }
+
+    .yYL-OrX9PtQ-:hover .x25qTcshK-4- {
+        color: #fff;
+    }
+}
