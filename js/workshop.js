@@ -4,6 +4,22 @@
     if (window.__s18Workshop) return;
     window.__s18Workshop = true;
 
+    // A screenshot or artwork in the pop-up of the community: Steam opens it without a scrollbar and makes it as small as it takes
+    // to fit. A tall one would become a strip, so the theme keeps a width, and the picture may scroll. Longer pages: community.css
+    const frame = (() => { try { return window.frameElement; } catch { return null; } })();
+    if (frame && frame.scrolling === "no" && document.documentElement.matches(".in_modal, .InsideModal")) {
+        let size = "";
+        const look = () => {
+            const now = `${window.parent.innerWidth}x${window.parent.innerHeight}`;
+            if (now !== size) { size = now; frame.scrolling = "no"; }
+            // a few pixels are only rounding; once there is a bar it stays, or it would come and go
+            if (document.body?.matches(".chromeless") && document.documentElement.scrollHeight > innerHeight + 8) frame.scrolling = "auto";
+        };
+        const watch = () => { new ResizeObserver(look).observe(document.body); addEventListener("resize", look); look(); };
+        if (document.body) watch();
+        else document.addEventListener("DOMContentLoaded", watch, { once: true });
+    }
+
     // stands in until YouTube's own player arrives, which then takes this place by itself
     function Player(target, { videoId, width, height } = {}) {
         const place = typeof target === "string" ? document.getElementById(target) : target;

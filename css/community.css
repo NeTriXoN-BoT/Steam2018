@@ -1019,9 +1019,35 @@ input.inputSplits {
 }
 
 /* Steam narrows this pop-up until a whole page would fit into it by its proportions. A long page, such as an item of the
-   workshop, became a strip with the layout for phones. It keeps the width it starts with */
+   workshop, became a strip with the layout for phones. It keeps the width it starts with, plus the scrollbar */
 #modalContent.modal_frame {
-    min-width: min(990px, 95vw);
+    min-width: min(1009px, 95vw);
+    max-height: calc(100vh - 4px);
+}
+
+#modalContentFrameContainer,
+#modalContentFrameContainer > iframe {
+    max-height: calc(100vh - 36px);
+}
+
+/* A long page inside: Steam opens it with scrolling="no", so its text scrolls instead of the frame. Screenshots and
+   artwork (.chromeless) keep Steam's own size, js/workshop.js lets those scroll that are too tall.
+   Steam divides width by height of the body to find the width: the border, out of sight below the window, tells it
+   that the page is long, otherwise the pop-up would become as wide as the window */
+html:is(.in_modal, .InsideModal):has(> body:not(.chromeless)) {
+    height: 100vh;
+    overflow: hidden;
+    contain: paint;
+}
+
+html:is(.in_modal, .InsideModal) > body:not(.chromeless) {
+    box-sizing: content-box;
+    max-height: 100vh;
+    margin: 0;
+    overflow: hidden auto !important;
+    border: 0 solid transparent;
+    border-bottom-width: 4000px;
+    background-clip: padding-box;
 }
 
 .breadcrumbs {
